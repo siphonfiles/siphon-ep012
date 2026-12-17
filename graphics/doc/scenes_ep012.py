@@ -329,10 +329,10 @@ def badge(ctx, t, d, year):
     """Small year badge over the story pictures (outside the camera move)."""
     a = fade_io(t, d, 0.25, 0.25)
     rgba(ctx, (0, 0, 0), 0.45 * a)
-    rrect(ctx, 64, 52, 230, 94, 14)
+    rrect(ctx, 64, 52, 250, 112, 14)
     ctx.fill()
     text(ctx, str(year), 92, 112, INK, a, face=MONO, size=48)
-    text(ctx, f"RUTH · {_AGE[year]}", 92, 138, AMBER, a, face=MONO, size=18, bold=False, tracking=4)
+    text(ctx, f"RUTH · {_AGE[year]}", 92, 146, AMBER, a, face=MONO, size=26, bold=False, tracking=3)
 
 
 def title_ep(ctx, t, d):
