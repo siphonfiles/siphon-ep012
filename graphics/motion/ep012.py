@@ -218,9 +218,23 @@ NO_BADGE = {"o4", "o5", "o6", "h7", "h8", "h9", "h11", "h12"}
 MAXSHOT = 5.0
 
 
+WRITTEN = [("thirty-four years", "34 years"), ("Forty percent? Ruth, nothing pays forty percent.", "40%? Ruth, nothing pays 40%."),
+           ("Eight point six billion dollars", "$8.6 billion"), ("twenty-three thousand complaints", "23,000 complaints"),
+           ("for thirty years", "for 30 years"), ("over sixty reported losing more than seven and a half billion dollars",
+            "over 60 reported losing more than $7.5 billion"), ("thirty-eight thousand five hundred dollars", "$38,500"),
+           ("I C three dot gov", "ic3.gov")]
+
+
+def written(textv):
+    for a, b in WRITTEN:
+        textv = textv.replace(a, b)
+    return textv
+
+
 def chunks(textv):
     """Caption chunks: whole sentences, split further at commas when long."""
     import re
+    textv = written(textv)
     parts = [p.strip() for p in re.split(r"(?<!Mrs\.)(?<!Mr\.)(?<=[.!?])\s+", textv) if p.strip()]
     out = []
     for p in parts:
