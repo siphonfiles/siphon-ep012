@@ -1,0 +1,15 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep plum and charcoal shadows, one warm tungsten lamp as the key light, a cold blue phone glow as the only other light, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, quiet melancholic mood, fine film grain. No text, no letters, no numbers, no logos, no labels, no brand marks, no faces visible.",
+ "images": [
+  {
+   "id": "b10_morning_coffee",
+   "seed": 12625,
+   "prompt": "Early morning golden light through lace curtains. The camera is directly behind a worn mustard-yellow velvet wingback armchair; an older woman in her sixties with short silver-grey hair and a soft cardigan sits in it, only the back of her head and shoulders visible above the chair, head tilted down, no part of her face visible. A coffee cup steams on a side table, and a faint cold blue phone glow lights her hair from below."
+  },
+  {
+   "id": "e2_phone_to_chest_away",
+   "seed": 12648,
+   "prompt": "The camera is directly behind an older woman in her sixties with short silver-grey hair and a soft cardigan standing in a dim living room facing a dark window, only the back of her head and her back visible, no part of her face visible, both elbows bent as she presses a glowing phone against her chest, the cold blue glow spilling around her sides onto the curtains. A warm lamp in the corner."
+  }
+ ]
+}
