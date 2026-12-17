@@ -1,0 +1,498 @@
+[
+  {
+    "id": "o1",
+    "voice": "claire",
+    "text": "Mom? Mom, it's me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.73,
+        "words_heard": 1.0,
+        "heard": "Mom, Mom, it's me.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "a1",
+    "voice": "claire",
+    "text": "You're not alone, Mom. Call me anytime.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "You're not alone, Mom. Call me anytime.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "a3",
+    "voice": "joan",
+    "text": "Come to book club on Thursday, Ruth. Please.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Come to Book Club on Thursday, Ruth. Please.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "voice": "joan",
+    "text": "Who's making you smile like that?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Who's making you smile like that?",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "voice": "ruth",
+    "text": "Just a friend.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Just a friend, less but less.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.13,
+        "words_heard": 1.0,
+        "heard": "Just a friend",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "voice": "claire",
+    "text": "Have you actually met him, Mom?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Have you actually met him, Mom?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "voice": "claire",
+    "text": "We're doing Christmas on video this year, Mom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "We're doing Christmas on video this year, Mom.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b6b",
+    "voice": "claire",
+    "text": "It's a boy, Mom! You're going to be a grandma!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.47,
+        "words_heard": 0.8,
+        "heard": "It's a boy, Mom! You're gonna be a grandma!",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.8,
+        "heard": "It's a boy-mom! You're gonna be a grandma!",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 211,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "It's a boy mom, you're going to be a grandma!",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "voice": "claire",
+    "text": "Mom, meet Leo.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.47,
+        "words_heard": 1.0,
+        "heard": "Mom meet Leo",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "voice": "joan",
+    "text": "Forty percent? Ruth, nothing pays forty percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.429,
+        "heard": "40%? Ruth. Nothing pays 40%.",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.429,
+        "heard": "40%. Ruth, nothing pays 40%.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.429,
+        "heard": "40%? Ruth, nothing pays 40%.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "c6b",
+    "voice": "claire",
+    "text": "Leo said his first word today. You should have heard it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Leo said his first word today. You should have heard it.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "voice": "banker",
+    "text": "Mrs. Hale, is anyone asking you to move this money?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Mrs. Hale, is anyone asking you to move this money?",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "voice": "ruth",
+    "text": "No. It's mine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "No, it's mine.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "voice": "claire",
+    "text": "Mom, Leo wants to play with you!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "Mom, Leo wants to play with you",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "voice": "claire",
+    "text": "You've cancelled on us three Sundays in a row.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "You've cancelled on us three Sundays in a row.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d6b",
+    "voice": "claire",
+    "text": "Happy birthday, Mom. We waited for you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "Happy birthday mom. We waited for you",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "voice": "claire",
+    "text": "Mom, he's not real. That photo belongs to someone else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Mom he's not real that photo belongs to someone else",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "voice": "joan",
+    "text": "Ruth, I'm calling the police.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "Ruth, I'm calling the police.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "voice": "ruth",
+    "text": "Please leave.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "Please leave",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "voice": "claire",
+    "text": "Mom, pick up. Please pick up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "Mom, pick up. Please pick up.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "e6b",
+    "voice": "claire",
+    "text": "Leo's party is on Saturday. He keeps asking for you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Leo's party is on Saturday. He keeps asking for you.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "voice": "claire",
+    "text": "Leo keeps asking why we can't visit Grandma's house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "Leo keeps asking why we can't visit grandma's house",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f4b",
+    "voice": "joan",
+    "text": "Ruth, it's Joan. I'm still here. Call me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Ruth it's Joan. I'm still here. Call me",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "voice": "claire",
+    "text": "Mom, please. Don't send anything else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.67,
+        "words_heard": 1.0,
+        "heard": "Mom, please, don't send anything else.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "g5b",
+    "voice": "claire",
+    "text": "Leo starts school on Monday. He made you a card.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Leo starts school on Monday. He made you a card.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "voice": "claire",
+    "text": "We found you, Mom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "We found you, Mom.  Antec-tion, spee-",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "We found you mom",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "voice": "ruth",
+    "text": "I'm sorry.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.27,
+        "words_heard": 1.0,
+        "heard": "I'm sorry.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "voice": "claire",
+    "text": "Don't be. You're coming home with us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "Don't be. You're coming home with us.",
+        "gen_s": 3.0
+      }
+    ]
+  }
+]
