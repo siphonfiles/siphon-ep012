@@ -13,12 +13,13 @@ OUT = "illustrations/ep012/img"; os.makedirs(OUT, exist_ok=True)
 REJECT = {"run-1/b1_friend_coat", "run-1/c6_friend_kitchen", "run-1/c1_daughter_baby_door", "run-1/c2_grandma_baby",
           "run-1/c6b_rattle", "run-1/d6_empty_sunday_chair", "run-1/b9_torn_ticket", "run-1/c4_bank_card",
           "run-1/d2_form_pulled_back", "run-1/b10_morning_coffee", "run-2/e2_phone_to_chest_away",
-          "run-3/c2_grandma_baby", "run-4/b10_morning_coffee"}
+          "run-3/c2_grandma_baby", "run-4/b10_morning_coffee",
+          "run-5/c2_grandma_baby", "run-5/b10b_morning_coffee"}
 SCREENS = {"a5_glasses_and_phone": {}, "b6_christmas_phone": {"full": 1}, "c8_gold_coins": {"full": 1},
            "e6_phone_vibrating": {"full": 1}, "e2_phone_to_chest_away": {"full": 1},
            "f3_calculator_bills": {"pt": (1360, 690), "full": 1, "thr": (140, 95)},
            "a6_night_glow": {}, "b6c_back_to_phone": {}, "c5_glow_on_hair": {},
-           "o3_chair_dark": {}, "g3_rain_brick_wall": {}, "h3_head_bowed": {}, "h2_boy_armrest": {}}
+           "o3_chair_dark": {}, "g3_rain_brick_wall": {}, "h3_head_bowed": {}, "h2_boy_armrest": {}, "c2b_grandma_baby": {"full": 1}, "b2_phone_to_chest": {}}
 BLUR = {"e1_daughter_photos": (410, 470, 700, 830), "f5b_chair_alone": (880, 0, 1470, 400)}
 src = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
@@ -40,7 +41,7 @@ def lamp(im):
     """Brightest warm blob = the lamp/candle; (x, y, r, mode) or None."""
     b, g, r = [im[..., i].astype(int) for i in range(3)]
     lum = (b + g + r) / 3
-    m = ((lum > 215) & (r > b + 25)).astype(np.uint8)
+    m = ((lum > 200) & (r > b + 20)).astype(np.uint8)
     n, lab, st, cen = cv2.connectedComponentsWithStats(m)
     if n < 2: return None
     i = 1 + int(np.argmax(st[1:, 4])); a = st[i, 4]
@@ -68,5 +69,6 @@ for k, p in sorted(src.items()):
     if k not in OUTSIDE or k == "e8_single_lamp":
         L = lamp(im)
         if L: lights[k] = L
+json.dump({"c2_grandma_baby": "c2b_grandma_baby"}, open("illustrations/ep012/subs.json", "w"))
 json.dump(lights, open("illustrations/ep012/lights.json", "w"), indent=1)
 print(len(src), "images,", len(lights), "lights")
