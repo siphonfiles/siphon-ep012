@@ -1,0 +1,73 @@
+name: tts-cast (family voices, ZONOS3 base voices + presets, CPU)
+# Each line of a lines.json in the voice named by its "voice" key (voices/cast/<voice>.json), with the official
+# ZONOS3 ggml CLI on CPU; each line checked with ASR and re-rendered on failure. Output: voice-tests branch, lines/<name>/.
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        description: "lines JSON in the repo"
+        default: sound/ep012/ep012_cast.json
+        required: true
+      name:
+        description: "output folder name"
+        default: ep012-cast
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          repository: Zyphra/ZONOS3-Mini
+          ref: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
+          path: zonos
+      - shell: bash
+        run: cd zonos && git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
+      - id: cbuild
+        uses: actions/cache@v4
+        with:
+          path: zonos/servers/ggml/build
+          key: zonos3-cli-77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74-v2
+      - if: steps.cbuild.outputs.cache-hit != 'true'
+        shell: bash
+        run: 'cd zonos/servers/ggml
+
+          cmake -B build -DCMAKE_BUILD_TYPE=Release > /dev/null
+
+          cmake --build build -j"$(nproc)" --target zonos3-cli spk-encoder-cli
+
+          '
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: zonos3-gguf-ptq-steer-spk-v2
+      - shell: bash
+        run: "sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null\npip install -q -U huggingface_hub faster-whisper soundfile numpy\nif [ ! -f models/gguf/spk-encoder.gguf ]; then\n  hf\
+          \ download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/steer.gguf gguf/spk-encoder.gguf --local-dir models\nfi\nls -la models/gguf zonos/servers/ggml/build/zonos3-cli zonos/servers/ggml/build/spk-encoder-cli\n"
+      - name: Render lines
+        env:
+          LINES: ${{ inputs.lines }}
+        run: |
+          ls zonos/assets/default_voices/English | head -40
+          python3 scripts/tts_cast.py "$LINES" out
+      - name: Publish to voice-tests
+        if: always()
+        env:
+          NAME: ${{ inputs.name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/pub && cp out/* /tmp/pub/ 2>/dev/null || true
+          if git fetch -q --depth 1 origin voice-tests; then git switch -q -c voice-tests FETCH_HEAD; else git switch -q --orphan voice-tests; fi
+          D="lines/${NAME}"; mkdir -p "$D" && cp /tmp/pub/* "$D"/
+          git add "$D" && git commit -qm "tts cast ${NAME} (run ${GITHUB_RUN_NUMBER})"
+          for i in 1 2 3 4 5 6; do git push -q origin voice-tests && break; sleep $((RANDOM%10+5)); git fetch -q --depth 20 origin voice-tests && git rebase -q FETCH_HEAD || { git rebase --abort; git reset --soft FETCH_HEAD; git commit -qm "tts cast ${NAME} retry"; }; done

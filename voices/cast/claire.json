@@ -1,0 +1,2 @@
+{"name": "Claire (daughter, 34-41, American)", "base_embedding": "assets/default_voices/English/Savannah_en-American_F_1.embedding.npy",
+ "controls": {"identity.age": 0.3, "room.clean": 3}, "words_per_second": 2.7}

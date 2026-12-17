@@ -1,0 +1,221 @@
+[
+ {
+  "id": "o1",
+  "voice": "claire",
+  "text": "Mom? Mom, it's me.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "a1",
+  "voice": "claire",
+  "text": "You're not alone, Mom. Call me anytime.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "a3",
+  "voice": "joan",
+  "text": "Come to book club on Thursday, Ruth. Please.",
+  "seed": 11
+ },
+ {
+  "id": "b1",
+  "voice": "joan",
+  "text": "Who's making you smile like that?",
+  "seed": 11
+ },
+ {
+  "id": "b2",
+  "voice": "ruth",
+  "text": "Just a friend.",
+  "seed": 11
+ },
+ {
+  "id": "b3",
+  "voice": "claire",
+  "text": "Have you actually met him, Mom?",
+  "seed": 11
+ },
+ {
+  "id": "b6",
+  "voice": "claire",
+  "text": "We're doing Christmas on video this year, Mom.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "b6b",
+  "voice": "claire",
+  "text": "It's a boy, Mom! You're going to be a grandma!",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.happy": 1.5
+  }
+ },
+ {
+  "id": "c1",
+  "voice": "claire",
+  "text": "Mom, meet Leo.",
+  "seed": 11
+ },
+ {
+  "id": "c6",
+  "voice": "joan",
+  "text": "Forty percent? Ruth, nothing pays forty percent.",
+  "seed": 11
+ },
+ {
+  "id": "c6b",
+  "voice": "claire",
+  "text": "Leo said his first word today. You should have heard it.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.happy": 1
+  }
+ },
+ {
+  "id": "d1",
+  "voice": "banker",
+  "text": "Mrs. Hale, is anyone asking you to move this money?",
+  "seed": 11
+ },
+ {
+  "id": "d2",
+  "voice": "ruth",
+  "text": "No. It's mine.",
+  "seed": 11
+ },
+ {
+  "id": "d3",
+  "voice": "claire",
+  "text": "Mom, Leo wants to play with you!",
+  "seed": 11
+ },
+ {
+  "id": "d6",
+  "voice": "claire",
+  "text": "You've cancelled on us three Sundays in a row.",
+  "seed": 11
+ },
+ {
+  "id": "d6b",
+  "voice": "claire",
+  "text": "Happy birthday, Mom. We waited for you.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "e1",
+  "voice": "claire",
+  "text": "Mom, he's not real. That photo belongs to someone else.",
+  "seed": 11,
+  "ctl": {
+   "emotions.angry": 1
+  }
+ },
+ {
+  "id": "e3",
+  "voice": "joan",
+  "text": "Ruth, I'm calling the police.",
+  "seed": 11
+ },
+ {
+  "id": "e4",
+  "voice": "ruth",
+  "text": "Please leave.",
+  "seed": 11
+ },
+ {
+  "id": "e6",
+  "voice": "claire",
+  "text": "Mom, pick up. Please pick up.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "e6b",
+  "voice": "claire",
+  "text": "Leo's party is on Saturday. He keeps asking for you.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "f4",
+  "voice": "claire",
+  "text": "Leo keeps asking why we can't visit Grandma's house.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "f4b",
+  "voice": "joan",
+  "text": "Ruth, it's Joan. I'm still here. Call me.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "g5",
+  "voice": "claire",
+  "text": "Mom, please. Don't send anything else.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "g5b",
+  "voice": "claire",
+  "text": "Leo starts school on Monday. He made you a card.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "h1",
+  "voice": "claire",
+  "text": "We found you, Mom.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "h3",
+  "voice": "ruth",
+  "text": "I'm sorry.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
+  "id": "h4",
+  "voice": "claire",
+  "text": "Don't be. You're coming home with us.",
+  "seed": 11
+ }
+]

@@ -1,0 +1,2 @@
+{"name": "Joan (friend, ~65, American)", "base_embedding": "assets/default_voices/English/Savannah_en-American_F_1.embedding.npy",
+ "controls": {"identity.age": 2.0, "texture.husky": 2, "pitch.pitch": -0.6, "room.clean": 3}, "words_per_second": 2.5}

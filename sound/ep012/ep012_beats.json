@@ -1,0 +1,669 @@
+[
+ {
+  "id": "o1",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom? Mom, it's me.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "o2",
+  "kind": "silent",
+  "dur": 2.6,
+  "note": "nobody answers; the phone on the armrest glows $0.00, then goes dark"
+ },
+ {
+  "id": "o3",
+  "kind": "vo",
+  "text": "Ruth never chose to give her money away. A man asked her to. He never existed."
+ },
+ {
+  "id": "o4",
+  "kind": "vo",
+  "text": "This is how seven years of her life went into one phone."
+ },
+ {
+  "id": "o5",
+  "kind": "card",
+  "dur": 3.2,
+  "text": "THE MAN WHO NEVER EXISTED"
+ },
+ {
+  "id": "o6",
+  "kind": "card",
+  "dur": 4.2,
+  "text": "A composite story. Every step follows scams reported to the FBI and the FTC."
+ },
+ {
+  "id": "o7",
+  "kind": "vo",
+  "text": "We'll go year by year, from the first message to the last dollar. And at every step, I'll show you what the FBI says is really happening."
+ },
+ {
+  "id": "y2019",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2019,
+  "title": "ALONE"
+ },
+ {
+  "id": "a1",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "You're not alone, Mom. Call me anytime.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "a2",
+  "kind": "silent",
+  "dur": 3.6,
+  "note": "Ruth in black looks at the empty second armchair and the wedding photo"
+ },
+ {
+  "id": "a3",
+  "kind": "cast",
+  "voice": "joan",
+  "text": "Come to book club on Thursday, Ruth. Please.",
+  "seed": 11
+ },
+ {
+  "id": "a4",
+  "kind": "silent",
+  "dur": 4.2,
+  "note": "phone screen: unknown number 'Hi Linda! Still on for Sunday?'"
+ },
+ {
+  "id": "a5",
+  "kind": "silent",
+  "dur": 4.6,
+  "note": "screen: Ruth 'Wrong number, dear.' / 'So sorry! You sound lovely though. I'm Daniel.'"
+ },
+ {
+  "id": "a6",
+  "kind": "silent",
+  "dur": 3.4,
+  "note": "night, 1:14 AM on the clock, Ruth smiling at the glowing phone"
+ },
+ {
+  "id": "a7",
+  "kind": "vo",
+  "text": "The FBI calls this a confidence or romance scam. You believe you're in a relationship, and you're tricked into sending money."
+ },
+ {
+  "id": "a8",
+  "kind": "vo",
+  "text": "The first contact is often a text, a social media message, or a dating app. Then the chat moves to a private messaging app, where nobody else can see it."
+ },
+ {
+  "id": "a9",
+  "kind": "vo",
+  "text": "Ruth had been married for thirty-four years. She had never used a dating app in her life. She didn't need one. The message found her."
+ },
+ {
+  "id": "y2020",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2020,
+  "title": "GOOD MORNING"
+ },
+ {
+  "id": "b1",
+  "kind": "cast",
+  "voice": "joan",
+  "text": "Who's making you smile like that?",
+  "seed": 11
+ },
+ {
+  "id": "b2",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Just a friend.",
+  "seed": 11
+ },
+ {
+  "id": "b3",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Have you actually met him, Mom?",
+  "seed": 11
+ },
+ {
+  "id": "b4",
+  "kind": "silent",
+  "dur": 4.2,
+  "note": "screen: video call 'Camera's broken. Bad signal out here on the rig.'"
+ },
+ {
+  "id": "b5",
+  "kind": "silent",
+  "dur": 4.4,
+  "note": "screen: photo of 'Daniel' in a hard hat + 'Two more months on the rig, then I'm yours.'"
+ },
+ {
+  "id": "b6",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "We're doing Christmas on video this year, Mom.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "b6b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "It's a boy, Mom! You're going to be a grandma!",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.happy": 1.5
+  }
+ },
+ {
+  "id": "b6c",
+  "kind": "silent",
+  "dur": 3.4,
+  "note": "Ruth smiles at the news for a second, then the chat pings and she looks back at it"
+ },
+ {
+  "id": "b7",
+  "kind": "vo",
+  "text": "Daniel said he was an engineer on an oil rig. Far away, always busy, never on camera."
+ },
+ {
+  "id": "b8",
+  "kind": "vo",
+  "text": "The FTC lists that exact story. Scammers say they're working on an oil rig, or in the military. And they say they can't meet you in person."
+ },
+ {
+  "id": "b9",
+  "kind": "vo",
+  "text": "That's the first sign. He can never meet, and never get on camera. There's always a reason."
+ },
+ {
+  "id": "b10",
+  "kind": "vo",
+  "text": "For months, Daniel asked for nothing. He just listened. Every single morning."
+ },
+ {
+  "id": "b11",
+  "kind": "vo",
+  "text": "The FBI calls this kind of fraud a sophisticated, long-term scam. Long-term is the point. Trust takes time, and they have plenty of it."
+ },
+ {
+  "id": "y2021",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2021,
+  "title": "THE APP"
+ },
+ {
+  "id": "c1",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, meet Leo.",
+  "seed": 11
+ },
+ {
+  "id": "c2",
+  "kind": "silent",
+  "dur": 3.2,
+  "note": "Ruth holds the baby; the phone buzzes in her other hand"
+ },
+ {
+  "id": "c3",
+  "kind": "silent",
+  "dur": 4.4,
+  "note": "screen: 'My uncle runs a trading app. I made forty percent this month.'"
+ },
+ {
+  "id": "c4",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "screen: 'Want me to show you? Start with a thousand.'"
+ },
+ {
+  "id": "c5",
+  "kind": "silent",
+  "dur": 4.2,
+  "note": "screen: VaultEdge chart going up, 'Balance $1,412'"
+ },
+ {
+  "id": "c6",
+  "kind": "cast",
+  "voice": "joan",
+  "text": "Forty percent? Ruth, nothing pays forty percent.",
+  "seed": 11
+ },
+ {
+  "id": "c6b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Leo said his first word today. You should have heard it.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.happy": 1
+  }
+ },
+ {
+  "id": "c7",
+  "kind": "vo",
+  "text": "This is the turn. According to the FBI, these scammers pose as insiders, and show their victims profits that do not exist."
+ },
+ {
+  "id": "c8",
+  "kind": "vo",
+  "text": "The FTC warns that a romance scammer may even offer to help you get started in cryptocurrency investing."
+ },
+ {
+  "id": "c9",
+  "kind": "vo",
+  "text": "The numbers go up. But they only exist on the screen."
+ },
+ {
+  "id": "c10",
+  "kind": "vo",
+  "text": "In 2025, investment fraud was the costliest crime the FBI tracked. Eight point six billion dollars in reported losses."
+ },
+ {
+  "id": "y2022",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2022,
+  "title": "MORE"
+ },
+ {
+  "id": "d1",
+  "kind": "cast",
+  "voice": "banker",
+  "text": "Mrs. Hale, is anyone asking you to move this money?",
+  "seed": 11
+ },
+ {
+  "id": "d2",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "No. It's mine.",
+  "seed": 11
+ },
+ {
+  "id": "d3",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, Leo wants to play with you!",
+  "seed": 11
+ },
+ {
+  "id": "d4",
+  "kind": "silent",
+  "dur": 4.4,
+  "note": "screen: 'Balance $186,000' + 'Loan available: $50,000'"
+ },
+ {
+  "id": "d5",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "screen: 'We're so close, my love. Our house by the sea.'"
+ },
+ {
+  "id": "d6",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "You've cancelled on us three Sundays in a row.",
+  "seed": 11
+ },
+ {
+  "id": "d6b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Happy birthday, Mom. We waited for you.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "d6c",
+  "kind": "silent",
+  "dur": 3.6,
+  "note": "a birthday cake with candles burning down; Ruth's face lit by the phone, not the candles"
+ },
+ {
+  "id": "d7",
+  "kind": "vo",
+  "text": "When the savings run out, the platform offers a loan, so she can invest even more. The FBI describes that exact move."
+ },
+ {
+  "id": "d8",
+  "kind": "vo",
+  "text": "Every dollar she sends goes to wallets the scammers control. The balance on the screen is a picture, not money."
+ },
+ {
+  "id": "d9",
+  "kind": "vo",
+  "text": "And notice the question from the bank. It was the right question. Ruth was already on the other side of it."
+ },
+ {
+  "id": "y2023",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2023,
+  "title": "STOP"
+ },
+ {
+  "id": "e1",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, he's not real. That photo belongs to someone else.",
+  "seed": 11,
+  "ctl": {
+   "emotions.angry": 1
+  }
+ },
+ {
+  "id": "e2",
+  "kind": "silent",
+  "dur": 4.4,
+  "note": "Ruth turns the phone away; screen: 'They don't want you to be happy. Only I see you.'"
+ },
+ {
+  "id": "e3",
+  "kind": "cast",
+  "voice": "joan",
+  "text": "Ruth, I'm calling the police.",
+  "seed": 11
+ },
+ {
+  "id": "e4",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Please leave.",
+  "seed": 11
+ },
+ {
+  "id": "e5",
+  "kind": "silent",
+  "dur": 3.2,
+  "note": "Joan goes; the door closes; the sofa is empty"
+ },
+ {
+  "id": "e6",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, pick up. Please pick up.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "e6b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Leo's party is on Saturday. He keeps asking for you.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "e7",
+  "kind": "vo",
+  "text": "By now, the people who love her sound like the enemy."
+ },
+ {
+  "id": "e8",
+  "kind": "vo",
+  "text": "That isn't weakness. It's the design. One voice is there every morning, and the people who ask hard questions start to feel like a threat."
+ },
+ {
+  "id": "e9",
+  "kind": "vo",
+  "text": "The FTC's advice is the opposite of what Daniel wants. Talk to someone you trust."
+ },
+ {
+  "id": "e10",
+  "kind": "vo",
+  "text": "In 2025, the FBI received more than twenty-three thousand complaints about confidence and romance scams."
+ },
+ {
+  "id": "y2024",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2024,
+  "title": "THE HOUSE"
+ },
+ {
+  "id": "f1",
+  "kind": "silent",
+  "dur": 4.6,
+  "note": "screen: 'Last step, my love. Pay the release fee and the two million is yours. Then I come home.'"
+ },
+ {
+  "id": "f2",
+  "kind": "silent",
+  "dur": 3.6,
+  "note": "a SOLD sign outside the window; boxes around the armchair"
+ },
+ {
+  "id": "f3",
+  "kind": "silent",
+  "dur": 4.6,
+  "note": "screen: Withdraw -> 'Withdrawal pending. Pay 20% tax first: $96,000.'"
+ },
+ {
+  "id": "f4",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Leo keeps asking why we can't visit Grandma's house.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "f4b",
+  "kind": "cast",
+  "voice": "joan",
+  "text": "Ruth, it's Joan. I'm still here. Call me.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "f4c",
+  "kind": "silent",
+  "dur": 3.4,
+  "note": "Ruth signs the sale papers on her knee; the pen stops for a moment, then signs"
+ },
+ {
+  "id": "f5",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "movers carry the sofa out; only the armchair is left"
+ },
+ {
+  "id": "f6",
+  "kind": "vo",
+  "text": "When victims try to take their money out, the FBI says, they're told to pay taxes and fees first."
+ },
+ {
+  "id": "f7",
+  "kind": "vo",
+  "text": "They pay. The balance never moves. And then the scammers may simply vanish."
+ },
+ {
+  "id": "f8",
+  "kind": "vo",
+  "text": "Ruth sold the house she'd lived in for thirty years. The fee came out of the sale."
+ },
+ {
+  "id": "y2025",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2025,
+  "title": "SILENCE"
+ },
+ {
+  "id": "g1",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "a small rented flat, the same armchair, the window faces a brick wall; a 'Happy 67th' card, nobody"
+ },
+ {
+  "id": "g2",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "screen: 'Message not delivered. This account no longer exists.'"
+ },
+ {
+  "id": "g3",
+  "kind": "silent",
+  "dur": 3.2,
+  "note": "Ruth stares at the phone; rain on the window"
+ },
+ {
+  "id": "g4",
+  "kind": "silent",
+  "dur": 4.6,
+  "note": "screen: 'Funds Recovery Unit: we can get your money back. Small fee.'"
+ },
+ {
+  "id": "g5",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, please. Don't send anything else.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3,
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "g5b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Leo starts school on Monday. He made you a card.",
+  "seed": 11,
+  "ctl": {
+   "room.clean": -3
+  }
+ },
+ {
+  "id": "g6",
+  "kind": "vo",
+  "text": "And then comes the second wave. The FBI warns that victims are targeted again, by fake recovery services that promise to bring the money back, for one more fee."
+ },
+ {
+  "id": "g7",
+  "kind": "vo",
+  "text": "In 2025, more than a million complaints reached the FBI's Internet Crime Complaint Center."
+ },
+ {
+  "id": "g8",
+  "kind": "vo",
+  "text": "People over sixty reported losing more than seven and a half billion dollars. On average, about thirty-eight thousand five hundred dollars each."
+ },
+ {
+  "id": "y2026",
+  "kind": "year",
+  "dur": 1.8,
+  "year": 2026,
+  "title": "TODAY"
+ },
+ {
+  "id": "h1",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "We found you, Mom.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1
+  }
+ },
+ {
+  "id": "h2",
+  "kind": "silent",
+  "dur": 3.4,
+  "note": "Leo (5) climbs onto the armrest"
+ },
+ {
+  "id": "h3",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "I'm sorry.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
+  "id": "h4",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Don't be. You're coming home with us.",
+  "seed": 11
+ },
+ {
+  "id": "h5",
+  "kind": "silent",
+  "dur": 4.0,
+  "note": "Ruth turns the phone face down; Leo takes her hand"
+ },
+ {
+  "id": "h6",
+  "kind": "silent",
+  "dur": 3.6,
+  "note": "close-up of the phone: 'VaultEdge \u00b7 Account balance: $0.00'"
+ },
+ {
+  "id": "h7",
+  "kind": "card",
+  "dur": 5.0,
+  "text": "In 2025, Americans reported losing $929,287,469 to romance scams."
+ },
+ {
+  "id": "h8",
+  "kind": "card",
+  "dur": 4.6,
+  "text": "$584 million of it was lost by people over 60."
+ },
+ {
+  "id": "h9",
+  "kind": "vo",
+  "text": "Ruth isn't one woman. She's thousands of them."
+ },
+ {
+  "id": "h10",
+  "kind": "vo",
+  "text": "If someone you've never met is teaching you how to invest, stop. And call someone you have met."
+ },
+ {
+  "id": "h10b",
+  "kind": "vo",
+  "text": "If it has already happened to you, or to someone you love, report it at I C three dot gov. And tell someone. That's where it stops."
+ },
+ {
+  "id": "h11",
+  "kind": "vo",
+  "text": "This is Siphon Files."
+ },
+ {
+  "id": "h12",
+  "kind": "card",
+  "dur": 20.0,
+  "text": "END SCREEN"
+ }
+]

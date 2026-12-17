@@ -1,0 +1,22 @@
+name: thumbnails ep010 (CPU)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  thumbs:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Make
+        env:
+          SIPHON_THEME: ep010pb
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq python3-cairo python3-numpy python3-pil fontconfig > /dev/null
+          mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f
+          /usr/bin/python3 thumbnails/make_ep010_v3.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add thumbnails/ep010 && git commit -qm "ep010 thumbnails v3" && (git push || (git pull --rebase && git push))

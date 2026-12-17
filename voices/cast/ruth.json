@@ -1,0 +1,3 @@
+{"name": "Ruth (61-68, American widow)", "base_embedding": "assets/default_voices/English/Imogen_en-British_F_1.embedding.npy",
+ "controls": {"accents_en.american": 1.5, "identity.age": 2.0, "texture.soft": 1.5, "room.clean": 3, "emotions.serene": 1},
+ "words_per_second": 2.4}

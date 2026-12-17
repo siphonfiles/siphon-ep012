@@ -1,0 +1,2 @@
+{"name": "Bank officer (phone, American man)", "base_embedding": "assets/default_voices/English/Wyatt_en-American_M_1.embedding.npy",
+ "controls": {"texture.authoritative": 1.5, "room.clean": -3, "emotions.serene": 1}, "words_per_second": 2.7}
