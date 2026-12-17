@@ -13,7 +13,7 @@ def flat(W,H,seed):
         d.rounded_rectangle([x,y,x+w,y+h],int(min(h,w)*.35),fill=(90,140,240) if mine else (225,228,236))
         y+=h+int(H*.035)
     return np.array(im)[:,:,::-1]
-def apply(path,out,thr=(215,190),seed=1,pick=None,full=False,pt=None):
+def apply(path,out,thr=(215,190),seed=1,pick=None,full=False,pt=None,rot=False):
     im=cv2.imread(path)
     b,g,r=[im[...,i].astype(int) for i in range(3)]
     for t0,t1 in [thr,(190,160),(170,140)]:
@@ -29,7 +29,7 @@ def apply(path,out,thr=(215,190),seed=1,pick=None,full=False,pt=None):
     (cx,cy),(w,h),ang=cv2.minAreaRect(hull)
     box=cv2.boxPoints(((cx,cy),(w,h),ang))
     # order box so long side is vertical in flat image
-    if w>h: box=np.roll(box,1,axis=0); w,h=h,w
+    if (w>h)!=bool(rot): box=np.roll(box,1,axis=0); w,h=h,w
     W,H=300,int(300*h/max(w,1)); H=max(150,min(H,900))
     F=flat(W,H,seed)
     src=np.float32([[0,H],[0,0],[W,0],[W,H]])

@@ -20,7 +20,7 @@ SCREENS = {"a5_glasses_and_phone": {}, "b6_christmas_phone": {"full": 1}, "c8_go
            "f3_calculator_bills": {"pt": (1360, 690), "full": 1, "thr": (140, 95)},
            "a6_night_glow": {}, "b6c_back_to_phone": {}, "c5_glow_on_hair": {},
            "o3_chair_dark": {}, "g3_rain_brick_wall": {}, "h3_head_bowed": {}, "h2_boy_armrest": {}, "c2b_grandma_baby": {"full": 1}, "b2_phone_to_chest": {}}
-BLUR = {"e1_daughter_photos": (410, 470, 700, 830), "f5b_chair_alone": (880, 0, 1470, 400)}
+BLUR = {"a1_doorway_daughter": (630, 560, 790, 760), "e1_daughter_photos": (410, 470, 700, 830), "f5b_chair_alone": [(880, 0, 1470, 400), (875, 20, 1035, 215), (1290, 55, 1460, 255), (975, 265, 1115, 395), (1190, 245, 1300, 375)]}
 src = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
     rn = os.path.basename(run)
@@ -29,12 +29,20 @@ for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rspli
             src[f[:-4]] = os.path.join(run, f)
 
 def blur(im, box):
+    # strong soft blur inside a feathered ellipse: the face is unreadable, with no hard edge
     x0, y0, x1, y1 = box
-    r = im[y0:y1, x0:x1]
-    s = cv2.resize(r, (max(1, (x1 - x0) // 24), max(1, (y1 - y0) // 24)), interpolation=cv2.INTER_AREA)
-    b = cv2.GaussianBlur(cv2.resize(s, (x1 - x0, y1 - y0)), (0, 0), 6)
-    m = np.zeros(im.shape[:2], np.float32); m[y0:y1, x0:x1] = 1; m = cv2.GaussianBlur(m, (0, 0), 8)[..., None]
-    full = im.copy(); full[y0:y1, x0:x1] = b
+    w, h = x1 - x0, y1 - y0
+    pad = max(w, h) // 2
+    X0, Y0 = max(0, x0 - pad), max(0, y0 - pad)
+    X1, Y1 = min(im.shape[1], x1 + pad), min(im.shape[0], y1 + pad)
+    r = im[Y0:Y1, X0:X1]
+    s = cv2.resize(r, (max(1, (X1 - X0) // 10), max(1, (Y1 - Y0) // 10)), interpolation=cv2.INTER_AREA)
+    s = cv2.GaussianBlur(s, (0, 0), 2.5)
+    b = cv2.resize(s, (X1 - X0, Y1 - Y0), interpolation=cv2.INTER_CUBIC)
+    m = np.zeros(im.shape[:2], np.float32)
+    cv2.ellipse(m, ((x0 + x1) // 2, (y0 + y1) // 2), (w // 2, h // 2), 0, 0, 360, 1.0, -1)
+    m = cv2.GaussianBlur(m, (0, 0), max(w, h) / 8)[..., None]
+    full = im.copy(); full[Y0:Y1, X0:X1] = b
     return (im * (1 - m) + full * m).astype(np.uint8)
 
 def lamp(im):
@@ -56,7 +64,9 @@ for k, p in sorted(src.items()):
     if k in SCREENS:
         tmp = "/tmp/_ep012_screen.png"
         screen(p, tmp, seed=sum(map(ord, k)), **SCREENS[k]); im = cv2.imread(tmp)
-    if k in BLUR: im = blur(im, BLUR[k])
+    if k in BLUR:
+        for bx in (BLUR[k] if isinstance(BLUR[k], list) else [BLUR[k]]):
+            im = blur(im, bx)
     cv2.imwrite(os.path.join(OUT, k + ".jpg"), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
     dp = os.path.join(R, "depth", k + "_depth.png")
     if os.path.exists(dp):
