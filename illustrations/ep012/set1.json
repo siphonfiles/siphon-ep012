@@ -1,0 +1,220 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep plum and charcoal shadows, one warm tungsten lamp as the key light, a cold blue phone glow as the only other light, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, quiet melancholic mood, fine film grain. No text, no letters, no numbers, no logos, no labels, no brand marks, no faces visible.",
+ "images": [
+  {
+   "id": "o1_flat_night",
+   "seed": 12000,
+   "prompt": "Night. a small bare rented flat with plain beige walls, a narrow window facing a close brick wall. an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible, sitting in a worn mustard-yellow velvet wingback armchair facing the window, a smartphone glowing on the armrest. the phone's screen faces away from the camera, only its cold blue glow is visible. Rain on the glass."
+  },
+  {
+   "id": "o3_chair_dark",
+   "seed": 12001,
+   "prompt": "a worn mustard-yellow velvet wingback armchair seen from behind in an almost completely dark room, an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sitting in it, the only light is the cold glow of a phone in her lap. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "o3_table_for_two",
+   "seed": 12002,
+   "prompt": "A small round restaurant table set for two with a candle burning, one chair occupied by nobody, the opposite chair empty, warm candlelight, dark background, no people."
+  },
+  {
+   "id": "o4_phone_in_hands",
+   "seed": 12003,
+   "prompt": "Close-up of an older woman's wrinkled hands holding an old smartphone in her lap on a cardigan, wedding ring on her finger. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "o7_case_files",
+   "seed": 12004,
+   "prompt": "Rows of grey metal filing cabinets in a dark government archive, one drawer pulled open with thick paper files, a desk lamp on, no people."
+  },
+  {
+   "id": "a1_doorway_daughter",
+   "seed": 12005,
+   "prompt": "Grey daytime. a young woman in her thirties with dark shoulder-length hair, seen only from behind, standing in a doorway with one hand on the door frame, looking into a small cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, a tall window with lace curtains where an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sits in a worn mustard-yellow velvet wingback armchair. Muted, sad light."
+  },
+  {
+   "id": "a2_empty_second_chair",
+   "seed": 12006,
+   "prompt": "a small cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, a tall window with lace curtains. Two armchairs side by side: a worn mustard-yellow velvet wingback armchair and an identical empty one next to it with a man's folded reading glasses on its seat. A silver picture frame on the side table turned away, only its back visible. Dusk."
+  },
+  {
+   "id": "a3_friend_tea",
+   "seed": 12007,
+   "prompt": "Afternoon. an older woman friend in her seventies with curly white hair, seen only from behind sits beside an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible on a sofa, gently touching her arm, two tea cups on a low table. Both from behind."
+  },
+  {
+   "id": "a4_phone_face_down",
+   "seed": 12008,
+   "prompt": "A smartphone lying face down on a lace doily on a small wooden side table, a cold blue glow leaking around its edges in a dim room, reading glasses beside it."
+  },
+  {
+   "id": "a5_glasses_and_phone",
+   "seed": 12009,
+   "prompt": "Over-the-shoulder view from behind: an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible holding a smartphone with reading glasses pushed up on her head, sitting in a worn mustard-yellow velvet wingback armchair, lamp light. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "a6_night_glow",
+   "seed": 12010,
+   "prompt": "Late night. an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sitting in a worn mustard-yellow velvet wingback armchair, her silver hair lit by the cold glow of a phone, a cup of tea gone cold on the side table, everything else dark. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "a7_mask_on_table",
+   "seed": 12011,
+   "prompt": "A white smiling theatre mask lying face up on a dark wooden table next to a smartphone, a single warm lamp, deep shadows."
+  },
+  {
+   "id": "a8_corridor_door",
+   "seed": 12012,
+   "prompt": "A dark hallway with a closed door at the end, a thin line of cold blue light under it, everything else in shadow."
+  },
+  {
+   "id": "a9_wedding_rings",
+   "seed": 12013,
+   "prompt": "Two worn gold wedding rings in a small porcelain dish on a windowsill, soft grey morning light, rain drops on the glass."
+  },
+  {
+   "id": "a9_notification_hallway",
+   "seed": 12014,
+   "prompt": "Seen from a dark hallway: a small cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, a tall window with lace curtains at night, empty except for a single phone lying on the arm of a worn mustard-yellow velvet wingback armchair, its glow the only light."
+  },
+  {
+   "id": "b1_friend_coat",
+   "seed": 12015,
+   "prompt": "an older woman friend in her seventies with curly white hair, seen only from behind, wearing a coat and holding a handbag, standing in a living room looking at an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible who sits in a worn mustard-yellow velvet wingback armchair smiling down at a phone. Both from behind. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "b2_phone_to_chest",
+   "seed": 12016,
+   "prompt": "Close-up from behind and slightly above: an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible pressing a smartphone against her chest with both hands, lamp light."
+  },
+  {
+   "id": "b3_kitchen_daughter",
+   "seed": 12017,
+   "prompt": "a young woman in her thirties with dark shoulder-length hair, seen only from behind, leaning against a kitchen counter with arms crossed, looking toward an open doorway where an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sits in a worn mustard-yellow velvet wingback armchair in the next room."
+  },
+  {
+   "id": "b4_oil_rig_night",
+   "seed": 12018,
+   "prompt": "An offshore oil rig at night on a dark open sea, its lights glowing through drifting fog, cold and remote, no people visible."
+  },
+  {
+   "id": "b5_hard_hat",
+   "seed": 12019,
+   "prompt": "A white construction hard hat resting on a metal desk under a single lamp, dark industrial room, no people."
+  },
+  {
+   "id": "b6_christmas_phone",
+   "seed": 12020,
+   "prompt": "A smartphone lying face down on a side table next to a small Christmas tree with warm fairy lights, cold blue glow around the phone's edges, cosy dark living room, no people."
+  },
+  {
+   "id": "b6b_baby_shoes",
+   "seed": 12021,
+   "prompt": "A pair of tiny knitted baby shoes on a wooden table beside a smartphone lying face down, warm lamp light."
+  },
+  {
+   "id": "b6c_back_to_phone",
+   "seed": 12022,
+   "prompt": "an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible in a worn mustard-yellow velvet wingback armchair beside a small Christmas tree with warm fairy lights, her head bent over the cold glow of a phone. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "b8_military_boots",
+   "seed": 12023,
+   "prompt": "A pair of military boots and a green duffel bag next to an empty airport gate seat, night, no people."
+  },
+  {
+   "id": "b9_torn_ticket",
+   "seed": 12024,
+   "prompt": "A paper plane ticket torn in half lying on a dark wooden table under a lamp, no readable text."
+  },
+  {
+   "id": "b10_morning_coffee",
+   "seed": 12025,
+   "prompt": "Early morning golden light through lace curtains. an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sits in a worn mustard-yellow velvet wingback armchair with a cup of coffee in one hand and a phone in the other. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "b11_hourglass",
+   "seed": 12026,
+   "prompt": "An antique hourglass on a windowsill, sand running, rain on the glass, dim light."
+  },
+  {
+   "id": "c1_daughter_baby_door",
+   "seed": 12027,
+   "prompt": "At a front door, a young woman in her thirties with dark shoulder-length hair, seen only from behind holding a swaddled newborn baby securely in her arms against her chest, the baby wrapped in a pale blue blanket, an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible stepping forward to greet her. Warm hallway light."
+  },
+  {
+   "id": "c2_grandma_baby",
+   "seed": 12028,
+   "prompt": "Seen from behind over her shoulder: an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sitting in a worn mustard-yellow velvet wingback armchair, cradling a swaddled newborn baby in a pale blue blanket in the crook of her left arm against her chest, a phone glowing in her right hand on the armrest. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "c3_hands_typing",
+   "seed": 12029,
+   "prompt": "Close-up of an older woman's wrinkled hands typing on a smartphone, a cardigan sleeve, cold glow, the phone's screen faces away from the camera."
+  },
+  {
+   "id": "c4_bank_card",
+   "seed": 12030,
+   "prompt": "A debit card lying on a floral tablecloth next to reading glasses and a phone lying face down, warm lamp light, no readable text or numbers."
+  },
+  {
+   "id": "c5_glow_on_hair",
+   "seed": 12031,
+   "prompt": "From behind: an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible leaning toward a phone in the dark, the cold glow brightening on her silver hair. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "c6_friend_kitchen",
+   "seed": 12032,
+   "prompt": "In a kitchen, an older woman friend in her seventies with curly white hair, seen only from behind turns toward an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible sitting at the table, one hand raised in disbelief, tea cups, warm light. Both from behind."
+  },
+  {
+   "id": "c6b_rattle",
+   "seed": 12033,
+   "prompt": "A baby rattle and soft toy on a living room carpet next to a phone lying face down glowing, warm light, no people."
+  },
+  {
+   "id": "c7_puppet_strings",
+   "seed": 12034,
+   "prompt": "a worn mustard-yellow velvet wingback armchair in a dark room seen from behind, thin glowing marionette strings descending from the darkness above toward it."
+  },
+  {
+   "id": "c8_gold_coins",
+   "seed": 12035,
+   "prompt": "A small pile of shiny gold coins on a dark table in the cold glow of a nearby phone, no symbols, no letters."
+  },
+  {
+   "id": "c10_complaint_archive",
+   "seed": 12036,
+   "prompt": "A long dark corridor of tall shelves stacked with thick paper case folders, one hanging lamp, no people."
+  },
+  {
+   "id": "d1_bank_counter",
+   "seed": 12037,
+   "prompt": "Inside a quiet bank: a bank clerk seen from behind at a marble counter, an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible on the other side holding a paper form, warm lamps, from behind."
+  },
+  {
+   "id": "d2_form_pulled_back",
+   "seed": 12038,
+   "prompt": "Close-up of an older woman's hand pulling a paper form back across a marble bank counter, a pen beside it, no readable text."
+  },
+  {
+   "id": "d3_toys_floor",
+   "seed": 12039,
+   "prompt": "a small cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, a tall window with lace curtains. Toddler toys scattered on the carpet and an empty play mat in the foreground, an older woman in her sixties with short silver-grey hair and a soft cardigan, seen only from directly behind, her face never visible in a worn mustard-yellow velvet wingback armchair in the background bent over a glowing phone. the phone's screen faces away from the camera, only its cold blue glow is visible."
+  },
+  {
+   "id": "d5_house_by_sea",
+   "seed": 12040,
+   "prompt": "A white house by the sea at dusk, soft warm windows, calm water, dreamy and unreal, no people."
+  },
+  {
+   "id": "d6_empty_sunday_chair",
+   "seed": 12041,
+   "prompt": "A family Sunday lunch table with plates served, one chair pulled out and empty with an untouched plate, warm light, blurred family silhouettes seen from behind at the other end."
+  },
+  {
+   "id": "d6b_birthday_cake",
+   "seed": 12042,
+   "prompt": "A birthday cake with lit candles on a dining table, blurred family silhouettes seen from behind waiting in the dim background, nobody in the chair in front of the cake."
+  }
+ ]
+}
