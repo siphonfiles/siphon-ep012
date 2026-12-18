@@ -1,0 +1,15 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige documentary drama, shot on 35mm film with a 40mm lens, real people with natural skin texture and real emotion, low-key moody lighting, a warm tungsten practical lamp and a cold blue phone glow, deep plum and charcoal shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions.",
+ "images": [
+  {
+   "id": "c6r_ruth_shows_phone",
+   "prompt": "Daytime in a warm old kitchen. Exactly two women only. On the left, Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, eagerly turns her smartphone toward the woman on the right, proud and excited. On the right, Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf, frowns sceptically with her arms crossed. Both faces visible. The phone's screen faces away from the camera.",
+   "seed": 18211
+  },
+  {
+   "id": "d3r_ruth_ignores_leo",
+   "prompt": "Daytime in a cosy family living room with faded floral wallpaper, toys scattered on the rug. Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, short chin-length silver-white bob, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan, her face a little thinner and tired, sits in a mustard-yellow velvet armchair staring down at her smartphone. On the floor in front of her, Leo, a one-year-old toddler boy with light brown curly hair in blue overalls, stands holding up a red wooden toy toward her with both hands, looking up at her face, waiting; she does not look at him. The phone's screen faces away from the camera.",
+   "seed": 18213
+  }
+ ]
+}
