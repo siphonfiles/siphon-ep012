@@ -1,0 +1,450 @@
+[
+  {
+    "id": "o1b",
+    "voice": "claire",
+    "text": "Mom, please. Open the door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "Mom, please, open the door.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "a1r",
+    "voice": "ruth",
+    "text": "I know, sweetheart. I'm fine. Really.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "I know, sweetheart. I'm fine. Really.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "a2",
+    "voice": "ruth",
+    "text": "Thirty-four years, George. And I still make two cups of tea.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.833,
+        "heard": "34 years, George, and I still make two cups of tea.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Thirty-four years, George, and I still make two cups of tea.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "a3r",
+    "voice": "ruth",
+    "text": "Maybe next week, Joan.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Maybe next week, Joan.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "a4d",
+    "voice": "daniel",
+    "text": "Hi Linda! Still on for Sunday?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Hi, Linda. Still on for Sunday.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "a5",
+    "voice": "ruth",
+    "text": "Wrong number, dear.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Wrong number, dear. Dear.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "a5d",
+    "voice": "daniel",
+    "text": "So sorry! You sound lovely, though. I'm Daniel.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "So sorry you sound lovely though, I'm Daniel",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b3r",
+    "voice": "ruth",
+    "text": "Not yet. He works so far away.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Not yet. He works so far away.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "b4d",
+    "voice": "daniel",
+    "text": "The camera's broken, sweetheart. The signal out here on the rig is terrible.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 9.33,
+        "words_heard": 1.0,
+        "heard": "The camera's broken, sweetheart.  The signal out here on the rig is terrible.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "b5d",
+    "voice": "daniel",
+    "text": "Two more months on the rig, Ruth. Then I'm yours.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Two more months on the rig, Ruth. Then I'm yours.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "b6r",
+    "voice": "ruth",
+    "text": "A grandson! Oh, Claire, that's wonderful!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "A grandson? Oh, Claire, that's wonderful!",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b10d",
+    "voice": "daniel",
+    "text": "Good morning, beautiful. Did you sleep well?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "Good morning, beautiful. Did you sleep well?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c1r",
+    "voice": "ruth",
+    "text": "Oh, look at him. Hello, Leo. Hello, my darling.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 0.889,
+        "heard": "I'll look at him. Hello Leo. Hello my darling",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "voice": "daniel",
+    "text": "My uncle runs a trading app. I made forty percent this month.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.67,
+        "words_heard": 0.833,
+        "heard": "My uncle runs a trading app.  I made 40% this month.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.67,
+        "words_heard": 0.833,
+        "heard": "My uncle runs a trading app.  I made 40% this month.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.833,
+        "heard": "My uncle runs a trading app.  I made 40% this month.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "voice": "daniel",
+    "text": "Want me to show you? Start with a thousand.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Want me to show you start with a thousand",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "c4r",
+    "voice": "ruth",
+    "text": "Just a thousand. Just to see.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "Just a thousand just to see.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "c6r",
+    "voice": "ruth",
+    "text": "It's real, Joan. I can see it right there on the screen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "It's real Joan. I can see it right there on the screen",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "d3r",
+    "voice": "ruth",
+    "text": "Not today, honey. I'm busy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Not today, honey. I'm busy.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "voice": "daniel",
+    "text": "We're so close, my love. Our house by the sea.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "We're so close, my love.  Our house by the sea.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "e1r",
+    "voice": "ruth",
+    "text": "You don't know him like I do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "You don't know him like I do.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "voice": "daniel",
+    "text": "They don't want you to be happy, Ruth. Only I see you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 1.0,
+        "heard": "They don't want you to be happy, Ruth. Only I see you.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "voice": "daniel",
+    "text": "Last step, my love. Pay the release fee, and the two million is yours. Then I come home.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.73,
+        "words_heard": 1.0,
+        "heard": "Last step my love, pay the release fee, and the two million is yours.  Then I come home.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "voice": "ruth",
+    "text": "Daniel? Daniel, please. Please answer me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "Daniel? Daniel please, please answer me.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "g5r",
+    "voice": "ruth",
+    "text": "I'm so ashamed, Claire.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "I'm so ashamed, Claire.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h4r",
+    "voice": "ruth",
+    "text": "I lost everything, Claire.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "I lost everything, Claire.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "h4c",
+    "voice": "claire",
+    "text": "You didn't lose us, Mom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "You didn't lose us, Mom. I'm one. Please?",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "You didn't lose us, Mom.",
+        "gen_s": 2.4
+      }
+    ]
+  }
+]
