@@ -16,7 +16,7 @@ OUT = "out"; os.makedirs(OUT, exist_ok=True)
 z = Client("Tongyi-MAI/Z-Image-Turbo", token=os.environ["HF_TOKEN"])
 log = []
 for j in jobs["images"]:
-    prompt = j["prompt"].strip() + jobs.get("style", STYLE)
+    prompt = j["prompt"].strip() + j.get("style", jobs.get("style", STYLE))
     t = time.time()
     try:
         g, used, _ = z.predict(prompt=prompt, resolution=jobs.get("resolution", "2048x1152 ( 16:9 )"), seed=j["seed"],
