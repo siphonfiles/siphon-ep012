@@ -1,98 +1,92 @@
 {
  "a1_doorway_daughter": [
-  417,
-  414,
-  130,
+  113,
+  339,
+  89,
   "flicker"
  ],
- "a2_empty_second_chair": [
-  405,
-  173,
-  220,
-  "flicker"
- ],
- "a3_friend_tea": [
-  786,
-  263,
-  70,
-  "slow"
- ],
- "a4_phone_face_down": [
-  737,
-  149,
-  220,
+ "a5_glasses_and_phone": [
+  430,
+  161,
+  199,
   "flicker"
  ],
  "a7_mask_on_table": [
-  1312,
-  89,
-  163,
+  1463,
+  100,
+  220,
   "flicker"
  ],
  "a8_corridor_door": [
-  256,
-  233,
-  133,
+  422,
+  140,
+  130,
   "flicker"
  ],
  "a9_notification_hallway": [
-  481,
-  319,
-  164,
-  "flicker"
+  1304,
+  196,
+  70,
+  "slow"
  ],
  "a9_wedding_rings": [
-  432,
-  512,
+  15,
+  128,
+  121,
+  "flicker"
+ ],
+ "b1_friend_coat": [
+  60,
+  522,
   70,
   "slow"
  ],
  "b2_phone_to_chest": [
-  593,
-  235,
-  135,
+  1652,
+  826,
+  73,
+  "slow"
+ ],
+ "b3_kitchen_daughter": [
+  163,
+  91,
+  113,
   "flicker"
  ],
  "b5_hard_hat": [
-  902,
-  162,
+  788,
+  254,
   220,
   "flicker"
  ],
  "b6_christmas_phone": [
-  492,
-  441,
-  70,
-  "slow"
+  910,
+  218,
+  93,
+  "flicker"
  ],
  "b6b_baby_shoes": [
-  309,
-  33,
-  220,
+  1558,
+  615,
+  173,
   "flicker"
  ],
  "b6c_back_to_phone": [
-  716,
-  243,
+  430,
+  120,
   70,
   "slow"
  ],
  "b8_military_boots": [
-  950,
-  182,
+  815,
+  79,
   70,
   "slow"
  ],
- "c10_complaint_archive": [
-  1096,
-  126,
-  174,
-  "flicker"
- ],
  "c1_daughter_baby_door": [
-  890,
-  57,
-  161,
+  349,
+  109,
+  206,
   "flicker"
  ],
  "c2b_grandma_baby": [
@@ -101,226 +95,172 @@
   70,
   "slow"
  ],
- "c4_bank_card": [
-  725,
-  28,
-  214,
-  "flicker"
- ],
- "c5_glow_on_hair": [
-  507,
-  263,
-  88,
-  "flicker"
- ],
  "c6_friend_kitchen": [
-  1254,
-  100,
-  159,
-  "flicker"
- ],
- "c6b_rattle": [
-  798,
-  154,
-  70,
-  "slow"
- ],
- "c8_gold_coins": [
-  805,
-  850,
-  70,
-  "slow"
- ],
- "d1_bank_counter": [
-  262,
-  353,
-  185,
-  "flicker"
- ],
- "d3_toys_floor": [
-  682,
-  181,
+  172,
+  98,
   220,
   "flicker"
  ],
+ "c6b_rattle": [
+  104,
+  249,
+  113,
+  "flicker"
+ ],
+ "c8_gold_coins": [
+  319,
+  54,
+  183,
+  "flicker"
+ ],
+ "d1_bank_counter": [
+  174,
+  138,
+  179,
+  "flicker"
+ ],
  "d6_empty_sunday_chair": [
-  593,
-  129,
-  194,
+  841,
+  170,
+  140,
   "flicker"
  ],
  "d6b_birthday_cake": [
-  1091,
-  629,
+  786,
+  857,
   70,
   "slow"
  ],
  "d6c_candles_down": [
-  955,
-  389,
-  117,
+  641,
+  406,
+  96,
   "flicker"
  ],
- "d7_statements_drawer": [
-  602,
-  356,
-  186,
-  "flicker"
+ "d8_empty_frame": [
+  392,
+  616,
+  70,
+  "slow"
  ],
  "e10_complaint_pile": [
-  1347,
-  555,
+  1497,
+  278,
   220,
+  "flicker"
+ ],
+ "e1_daughter_photos": [
+  246,
+  196,
+  153,
   "flicker"
  ],
  "e3_friend_coat_phone": [
-  661,
-  173,
-  84,
-  "slow"
+  100,
+  242,
+  118,
+  "flicker"
  ],
  "e4_hand_on_door": [
-  284,
-  475,
-  95,
+  493,
+  144,
+  190,
   "flicker"
- ],
- "e5_door_closing_sofa": [
-  25,
-  359,
-  70,
-  "slow"
  ],
  "e6_phone_vibrating": [
-  1142,
-  755,
+  1889,
+  255,
   70,
   "slow"
  ],
- "e6b_party_balloons": [
-  341,
-  187,
-  103,
-  "flicker"
- ],
- "f1_packed_suitcase": [
-  512,
-  129,
-  80,
+ "e8_single_lamp": [
+  629,
+  374,
+  70,
   "slow"
  ],
  "f2_boxes_around_chair": [
-  309,
-  324,
-  128,
+  377,
+  156,
+  124,
   "flicker"
  ],
  "f3_calculator_bills": [
-  934,
-  173,
-  220,
-  "flicker"
+  660,
+  82,
+  70,
+  "slow"
  ],
- "f4b_answering_machine": [
-  938,
-  77,
-  202,
-  "flicker"
+ "f4_toy_car_window": [
+  19,
+  50,
+  70,
+  "slow"
  ],
  "f6_vault_door": [
-  1525,
-  361,
-  102,
-  "flicker"
+  396,
+  267,
+  74,
+  "slow"
  ],
  "f8_keys_on_counter": [
-  381,
-  194,
+  369,
+  273,
   70,
   "slow"
- ],
- "g1_rented_flat": [
-  1269,
-  755,
-  70,
-  "slow"
- ],
- "g3_rain_brick_wall": [
-  120,
-  113,
-  187,
-  "flicker"
- ],
- "g4_lifebuoy": [
-  333,
-  115,
-  169,
-  "flicker"
  ],
  "g5_phone_rain": [
-  494,
-  617,
-  70,
-  "slow"
- ],
- "g5b_child_drawing": [
-  383,
-  285,
-  184,
-  "flicker"
- ],
- "g7_server_corridor": [
-  1759,
-  368,
+  372,
+  281,
   70,
   "slow"
  ],
  "h10_two_hands_phone": [
-  792,
-  63,
-  220,
+  240,
+  216,
+  100,
   "flicker"
  ],
  "h10b_open_door": [
-  941,
-  220,
-  126,
+  478,
+  298,
+  211,
   "flicker"
- ],
- "h1_family_doorway": [
-  586,
-  554,
-  98,
-  "flicker"
- ],
- "h2_boy_armrest": [
-  1696,
-  447,
-  70,
-  "slow"
  ],
  "h3_head_bowed": [
-  1776,
-  172,
-  105,
+  1393,
+  138,
+  124,
   "flicker"
  ],
  "h4_daughter_hug": [
-  274,
-  46,
-  220,
-  "flicker"
- ],
- "o3_table_for_two": [
-  987,
-  421,
+  213,
+  148,
   70,
   "slow"
  ],
+ "o3_chair_dark": [
+  1321,
+  125,
+  166,
+  "flicker"
+ ],
+ "o3_table_for_two": [
+  1000,
+  444,
+  70,
+  "slow"
+ ],
+ "o4_phone_in_hands": [
+  208,
+  261,
+  132,
+  "flicker"
+ ],
  "o7_case_files": [
-  869,
-  763,
-  220,
+  960,
+  301,
+  172,
   "flicker"
  ]
 }
