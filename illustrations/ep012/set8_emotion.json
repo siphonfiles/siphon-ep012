@@ -1,0 +1,105 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige documentary drama, shot on 35mm film with a 40mm lens, real people with natural skin texture and real emotion, low-key moody lighting, a warm tungsten practical lamp and a cold blue phone glow, deep plum and charcoal shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions.",
+ "images": [
+  {
+   "id": "o1b_door_knock",
+   "prompt": "Night, a dim apartment building corridor with a numbered brown door. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater stands at the door, one fist raised knocking, her other hand pressed flat on the door, her face close to it, pleading and frightened, tears in her eyes, a single ceiling light.",
+   "seed": 18000
+  },
+  {
+   "id": "o2_phone_armrest_glow",
+   "prompt": "Night, close-up of a smartphone lying on the worn arm of a mustard-yellow velvet armchair, its screen glowing cold blue, a pair of reading glasses beside it, an old woman's hand resting near it, dark room. The phone's screen is tilted away from the camera.",
+   "seed": 18001
+  },
+  {
+   "id": "a1r_ruth_fine",
+   "prompt": "Grey daytime in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Close medium shot of Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, wearing black under the cardigan, recently widowed, sitting in the armchair holding a cup of tea, forcing a brave small smile toward someone off-camera, her eyes glistening with tears she is holding back.",
+   "seed": 18002
+  },
+  {
+   "id": "a2_two_cups",
+   "prompt": "Early morning in a warm old kitchen. Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, wearing black under the cardigan stands at the counter having poured two cups of tea out of habit, looking down at the second cup, realising, her hand over her mouth, eyes filling with tears, soft window light.",
+   "seed": 18003
+  },
+  {
+   "id": "a3r_ruth_maybe",
+   "prompt": "Afternoon in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Close medium shot of Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, gently shaking her head with a tired, polite smile, looking down at her teacup, lonely, warm lamp light.",
+   "seed": 18004
+  },
+  {
+   "id": "a5d_ruth_smiles_phone",
+   "prompt": "Night in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse sits in the armchair wearing reading glasses, looking down at her smartphone with a surprised, shy little smile, the first smile in a long time. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18005
+  },
+  {
+   "id": "a6b_ruth_laughing",
+   "prompt": "Late night in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, a clock on the wall. Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse sits in the armchair wrapped in a knitted blanket, laughing softly with her hand over her mouth while reading her smartphone, eyes bright. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18006
+  },
+  {
+   "id": "b3r_ruth_defensive",
+   "prompt": "Daytime in a warm old kitchen. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, with a hopeful light in her eyes sits at the kitchen table, holding her phone close, looking away from her daughter with an embarrassed, defensive half-smile, cheeks flushed. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18007
+  },
+  {
+   "id": "b4d_ruth_dark_call",
+   "prompt": "Night in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse holds her smartphone up at arm's length as if on a video call, waiting, her face falling into disappointment, lips pressed together. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18008
+  },
+  {
+   "id": "b5d_ruth_touches_photo",
+   "prompt": "Evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Close medium shot of Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, with a hopeful light in her eyes, tenderly touching the screen of her phone with one fingertip as if touching someone's face, smiling softly, eyes moist. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18009
+  },
+  {
+   "id": "b6r_ruth_joy",
+   "prompt": "Christmas evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, a decorated Christmas tree with warm lights. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse holds a smartphone in a video call, her other hand over her mouth, crying tears of joy, laughing, overwhelmed with happiness. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18010
+  },
+  {
+   "id": "c4r_ruth_card",
+   "prompt": "Night, a kitchen table. Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse sits with her bank card in one hand and her smartphone in the other, biting her lip, hesitant but excited, reading glasses on. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18011
+  },
+  {
+   "id": "c6r_ruth_shows_phone",
+   "prompt": "Daytime in a warm old kitchen. Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, with a hopeful light in her eyes eagerly holds up her smartphone toward Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf, who frowns sceptically with her arms crossed. Ruth is excited and proud. The phone's screen faces away from the camera. Both faces visible.",
+   "seed": 18012
+  },
+  {
+   "id": "d3r_ruth_ignores_leo",
+   "prompt": "Daytime in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, toys on the rug. Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired sits in the armchair staring at her smartphone, while Leo, a one-year-old toddler boy with light brown curly hair in blue overalls, stands at her knee holding up a toy and tugging at her cardigan; she does not look at him. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18013
+  },
+  {
+   "id": "e1r_ruth_snatches",
+   "prompt": "Daytime in a warm old kitchen. Ruth, a 65-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes pulls her smartphone back from Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater, angry and hurt, eyes wet, while Claire reaches out pleading. Both faces visible.",
+   "seed": 18014
+  },
+  {
+   "id": "f1b_ruth_hopeful",
+   "prompt": "Night in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, half packed. Ruth, a 66-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes reads her smartphone with desperate hope, both hands around the phone, lips parted, eyes shining. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 18015
+  },
+  {
+   "id": "g3b_ruth_window_rain",
+   "prompt": "Night in a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed stands at the rain-streaked window pressing her phone to her ear, crying, her free hand flat against the wet glass, heavy rain running down the window.",
+   "seed": 18016
+  },
+  {
+   "id": "g5r_ruth_ashamed",
+   "prompt": "Night in a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair, rain on the window. Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed sits in the armchair holding a phone to her ear, covering her eyes with her other hand, ashamed, crying quietly.",
+   "seed": 18017
+  },
+  {
+   "id": "h4r_ruth_sobbing",
+   "prompt": "Morning in a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed sobs while Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater kneels in front of the armchair holding Ruth's face gently in both hands, looking at her with love. Both faces visible.",
+   "seed": 18018
+  },
+  {
+   "id": "h4c_family_embrace",
+   "prompt": "Morning light in a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater and Leo, a five-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt, wrap their arms around Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin and pale in the armchair; Ruth weeps and smiles at the same time, holding them close. All faces visible.",
+   "seed": 18019
+  }
+ ]
+}
