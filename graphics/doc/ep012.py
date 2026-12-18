@@ -1,5 +1,5 @@
 """Episode 012 (documentary): "The Man Who Never Existed" - a composite romance-then-investment scam, 2019-2026.
-Thomas only as the narrating voice, never on screen. The family speaks over illustrations (people seen from behind),
+Thomas only as the narrating voice, never on screen. The family speaks over photoreal stills (generated, fictional people, faces visible),
 the scammer's chat and the fake app are drawn in code (ILLUSTRATIVE), the FBI/FTC facts are cards with sources.
 No subtitles in the picture; the captions are separate SRT files.
 

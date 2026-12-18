@@ -14,6 +14,37 @@ BLUE = (0.36, 0.56, 0.98)
 SCREEN = (0.075, 0.07, 0.085)
 BUBBLE_IN = (0.18, 0.16, 0.20)
 TAG = "ILLUSTRATIVE"
+import os as _os
+_IMGD = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "illustrations", "ep012", "img")
+_PHOTOS = {}
+
+
+def _photo(name):
+    """A generated (fictional) photo shown on the phone, cached as a cairo surface; None if missing."""
+    if name not in _PHOTOS:
+        f = _os.path.join(_IMGD, name + ".png")
+        _PHOTOS[name] = cairo.ImageSurface.create_from_png(f) if _os.path.exists(f) else None
+    return _PHOTOS[name]
+
+
+def _draw_photo(ctx, name, x, y, w, h, a, radius=24, circle=False):
+    s = _photo(name)
+    if s is None:
+        return False
+    sw, sh = s.get_width(), s.get_height()
+    k = max(w / sw, h / sh)
+    ctx.save()
+    if circle:
+        ctx.arc(x + w / 2, y + h / 2, w / 2, 0, 2 * math.pi)
+    else:
+        rrect(ctx, x, y, w, h, radius)
+    ctx.clip()
+    ctx.translate(x + (w - sw * k) / 2, y + (h - sh * k) / 2)
+    ctx.scale(k, k)
+    ctx.set_source_surface(s, 0, 0)
+    ctx.paint_with_alpha(a)
+    ctx.restore()
+    return True
 
 # phone position / tilt / backdrop per variant: (centre x, tilt degrees, glow side)
 _PHONE = [(W / 2, 0.0, 0), (640, -3.0, 1), (1280, 3.0, -1), (W / 2, 2.0, 1), (700, 0.0, -1), (1220, -2.0, 1),
@@ -80,10 +111,11 @@ def _header(ctx, a, name, sub=None, initial=None, col=AMBER):
     rgba(ctx, (0.11, 0.10, 0.12), a)
     ctx.rectangle(0, 60, PW, 110)
     ctx.fill()
-    rgba(ctx, col, a)
-    ctx.arc(70, 115, 32, 0, 2 * math.pi)
-    ctx.fill()
-    text(ctx, initial or name[:1], 70, 128, BG, a, align="center", size=34)
+    if not (name == "Daniel" and _draw_photo(ctx, "daniel_profile_sq", 38, 83, 64, 64, a, circle=True)):
+        rgba(ctx, col, a)
+        ctx.arc(70, 115, 32, 0, 2 * math.pi)
+        ctx.fill()
+        text(ctx, initial or name[:1], 70, 128, BG, a, align="center", size=34)
     text(ctx, name, 120, 112, INK, a, size=40)
     if sub:
         text(ctx, sub, 120, 150, GREY, a, face=MONO, size=22, bold=False)
@@ -213,10 +245,11 @@ def video_call(ctx, t, d, v=0):
     ctx.fill()
     text(ctx, "Daniel", PW / 2, 200, INK, a, align="center", size=40)
     text(ctx, "camera off", PW / 2, 244, GREY, a, align="center", face=MONO, size=22, bold=False, tracking=3)
-    for r in range(120, 0, -12):
-        rgba(ctx, GREY, a * 0.05)
-        ctx.arc(PW / 2, 440, r, 0, 2 * math.pi)
-        ctx.fill()
+    if not _draw_photo(ctx, "daniel_profile_sq", PW / 2 - 120, 320, 240, 240, a * 0.85, circle=True):
+        for r in range(120, 0, -12):
+            rgba(ctx, GREY, a * 0.05)
+            ctx.arc(PW / 2, 440, r, 0, 2 * math.pi)
+            ctx.fill()
     rgba(ctx, GREY, a * 0.6)
     ctx.set_line_width(5)
     ctx.move_to(PW / 2 - 60, 380)
@@ -231,31 +264,15 @@ def video_call(ctx, t, d, v=0):
 
 
 def photo_message(ctx, t, d, v=0):
-    """A chat photo: a silhouette in a hard hat (nobody real), with the promise under it."""
+    """A chat photo: the generated (fictional) Daniel on an oil rig, with the promise under it."""
     a = _phone_open(ctx, t, d, v)
     _header(ctx, a, "Daniel", "Chatly · online")
     q = ease_out(prog(t, 0.3, 0.5))
     x0, y0, w, h = 40, 220, PW - 80, 420
-    g = cairo.LinearGradient(0, y0, 0, y0 + h)
-    g.add_color_stop_rgba(0, 0.35, 0.45, 0.6, a * q)
-    g.add_color_stop_rgba(1, 0.75, 0.55, 0.35, a * q)
-    ctx.set_source(g)
-    rrect(ctx, x0, y0, w, h, 24)
-    ctx.fill()
-    # silhouette
-    rgba(ctx, (0.08, 0.07, 0.09), a * q)
-    cx = x0 + w / 2
-    ctx.arc(cx, y0 + 220, 58, 0, 2 * math.pi)
-    ctx.fill()
-    ctx.move_to(cx - 150, y0 + h)
-    ctx.curve_to(cx - 140, y0 + 300, cx + 140, y0 + 300, cx + 150, y0 + h)
-    ctx.close_path()
-    ctx.fill()
-    rgba(ctx, (0.95, 0.95, 0.92), a * q)   # hard hat
-    ctx.arc(cx, y0 + 185, 70, math.pi, 2 * math.pi)
-    ctx.fill()
-    ctx.rectangle(cx - 88, y0 + 180, 176, 14)
-    ctx.fill()
+    if not _draw_photo(ctx, "daniel_rig_photo_4x3", x0, y0, w, h, a * q):
+        rgba(ctx, (0.3, 0.3, 0.35), a * q)
+        rrect(ctx, x0, y0, w, h, 24)
+        ctx.fill()
     _bubble(ctx, 680, "Two more months on the rig, then I'm yours.", False, a, ease_out(prog(t, 1.4, 0.4)))
     _phone_close(ctx, a)
 

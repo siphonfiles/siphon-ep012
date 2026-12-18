@@ -21,12 +21,20 @@ SCREENS = {"a5_glasses_and_phone": {}, "b6_christmas_phone": {"full": 1}, "c8_go
            "a6_night_glow": {}, "b6c_back_to_phone": {}, "c5_glow_on_hair": {},
            "o3_chair_dark": {}, "g3_rain_brick_wall": {}, "h3_head_bowed": {}, "h2_boy_armrest": {}, "c2b_grandma_baby": {"full": 1}, "b2_phone_to_chest": {}}
 BLUR = {"a1_doorway_daughter": (630, 560, 790, 760), "e1_daughter_photos": (410, 470, 700, 830), "f5b_chair_alone": [(880, 0, 1470, 400), (875, 20, 1035, 215), (1290, 55, 1460, 255), (975, 265, 1115, 395), (1190, 245, 1300, 375)]}
+# from run 6 (photoreal, faces visible): the old screen fixes and face blurs no longer apply
+NEW_RUN = 6
+SCREENS6 = {}
+BLUR6 = {}
+# crops (x0, y0, x1, y1) of the generated Daniel photos shown on the phone
+DANIEL = {"daniel_profile": ("daniel_profile_sq", None), "daniel_rig_photo": ("daniel_rig_photo_4x3", None)}
 src = {}
+srun = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
     rn = os.path.basename(run)
     for f in sorted(os.listdir(run)):
         if f.endswith(".png") and f"{rn}/{f[:-4]}" not in REJECT:
             src[f[:-4]] = os.path.join(run, f)
+            srun[f[:-4]] = int(rn.split("-")[1])
 
 def blur(im, box):
     # strong soft blur inside a feathered ellipse: the face is unreadable, with no hard edge
@@ -61,10 +69,30 @@ OUTSIDE = {"b4_oil_rig_night", "d5_house_by_sea", "d9_bank_door_night", "e8_sing
 lights = {}
 for k, p in sorted(src.items()):
     im = cv2.imread(p)
-    if k in SCREENS:
+    if k in DANIEL:
+        name, box = DANIEL[k]
+        h, w = im.shape[:2]
+        if box is None:
+            if name.endswith("_sq"):
+                box = ((w - h) // 2, 0, (w + h) // 2, h)
+            else:
+                cw = h * 4 // 3; box = ((w - cw) // 2, 0, (w + cw) // 2, h)
+        c = im[box[1]:box[3], box[0]:box[2]]
+        side = 512 if name.endswith("_sq") else 960
+        c = cv2.resize(c, (side, side if name.endswith("_sq") else side * 3 // 4), interpolation=cv2.INTER_AREA)
+        cv2.imwrite(os.path.join(OUT, name + ".png"), c)
+        continue
+    new = srun.get(k, 0) >= NEW_RUN
+    if new:
+        if k in SCREENS6:
+            tmp = "/tmp/_ep012_screen.png"
+            screen(p, tmp, seed=sum(map(ord, k)), **SCREENS6[k]); im = cv2.imread(tmp)
+        for bx in BLUR6.get(k, []):
+            im = blur(im, bx)
+    elif k in SCREENS:
         tmp = "/tmp/_ep012_screen.png"
         screen(p, tmp, seed=sum(map(ord, k)), **SCREENS[k]); im = cv2.imread(tmp)
-    if k in BLUR:
+    if not new and k in BLUR:
         for bx in (BLUR[k] if isinstance(BLUR[k], list) else [BLUR[k]]):
             im = blur(im, bx)
     cv2.imwrite(os.path.join(OUT, k + ".jpg"), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
@@ -79,6 +107,7 @@ for k, p in sorted(src.items()):
     if k not in OUTSIDE or k == "e8_single_lamp":
         L = lamp(im)
         if L: lights[k] = L
-json.dump({"c2_grandma_baby": "c2b_grandma_baby"}, open("illustrations/ep012/subs.json", "w"))
+json.dump({} if srun.get("c2_grandma_baby", 0) >= NEW_RUN else {"c2_grandma_baby": "c2b_grandma_baby"},
+          open("illustrations/ep012/subs.json", "w"))
 json.dump(lights, open("illustrations/ep012/lights.json", "w"), indent=1)
 print(len(src), "images,", len(lights), "lights")
