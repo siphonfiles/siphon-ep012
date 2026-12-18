@@ -1,5 +1,10 @@
 [
  {
+  "id": "o2",
+  "text": "Inside, the phone on the armrest is still glowing. The account balance reads zero.",
+  "seed": 1
+ },
+ {
   "id": "o3",
   "text": "Ruth never chose to give her money away. A man asked her to. He never existed.",
   "seed": 1
@@ -10,8 +15,23 @@
   "seed": 1
  },
  {
+  "id": "o6",
+  "text": "This is a composite story. Every step of it follows scams reported to the FBI and the FTC.",
+  "seed": 1
+ },
+ {
   "id": "o7",
   "text": "We'll go year by year, from the first message to the last dollar. And at every step, I'll show you what the FBI says is really happening.",
+  "seed": 1
+ },
+ {
+  "id": "a4",
+  "text": "Then, one Tuesday night, a message arrives from a number she doesn't know.",
+  "seed": 1
+ },
+ {
+  "id": "a6",
+  "text": "She answers. He answers back. At fourteen minutes past one in the morning, Ruth is still smiling at her phone.",
   "seed": 1
  },
  {
@@ -27,6 +47,21 @@
  {
   "id": "a9",
   "text": "Ruth had been married for thirty-four years. She had never used a dating app in her life. She didn't need one. The message found her.",
+  "seed": 1
+ },
+ {
+  "id": "b4",
+  "text": "Every time she asks to see his face, something goes wrong.",
+  "seed": 1
+ },
+ {
+  "id": "b5",
+  "text": "Instead, he sends photos.",
+  "seed": 1
+ },
+ {
+  "id": "b6c",
+  "text": "For one second, she is only a grandmother. Then the phone pings, and her eyes go back to the screen.",
   "seed": 1
  },
  {
@@ -55,6 +90,16 @@
   "seed": 1
  },
  {
+  "id": "c2",
+  "text": "She holds her grandson for the very first time. And in her other hand, the phone is buzzing.",
+  "seed": 1
+ },
+ {
+  "id": "c5",
+  "text": "A week later, the app shows one thousand, four hundred and twelve dollars. It works. Or so it seems.",
+  "seed": 1
+ },
+ {
   "id": "c7",
   "text": "This is the turn. According to the FBI, these scammers pose as insiders, and show their victims profits that do not exist.",
   "seed": 1
@@ -75,6 +120,16 @@
   "seed": 1
  },
  {
+  "id": "d4",
+  "text": "The balance reaches one hundred and eighty-six thousand dollars. Then the app offers her a loan.",
+  "seed": 1
+ },
+ {
+  "id": "d6c",
+  "text": "The candles burn down on the cake. Ruth's face is lit by her phone, not by the candles.",
+  "seed": 1
+ },
+ {
   "id": "d7",
   "text": "When the savings run out, the platform offers a loan, so she can invest even more. The FBI describes that exact move.",
   "seed": 1
@@ -87,6 +142,11 @@
  {
   "id": "d9",
   "text": "And notice the question from the bank. It was the right question. Ruth was already on the other side of it.",
+  "seed": 1
+ },
+ {
+  "id": "e5",
+  "text": "Joan leaves. The door closes. And a friendship of a lifetime goes quiet.",
   "seed": 1
  },
  {
@@ -110,6 +170,26 @@
   "seed": 1
  },
  {
+  "id": "f2",
+  "text": "To pay it, Ruth puts her house up for sale.",
+  "seed": 1
+ },
+ {
+  "id": "f3",
+  "text": "She tries to withdraw her money. The app wants twenty percent in tax first. Ninety-six thousand dollars.",
+  "seed": 1
+ },
+ {
+  "id": "f4c",
+  "text": "She signs the papers on her knee. The pen stops, just for a moment. Then she signs.",
+  "seed": 1
+ },
+ {
+  "id": "f5",
+  "text": "The movers carry everything out. Only her armchair is left.",
+  "seed": 1
+ },
+ {
   "id": "f6",
   "text": "When victims try to take their money out, the FBI says, they're told to pay taxes and fees first.",
   "seed": 1
@@ -125,6 +205,21 @@
   "seed": 1
  },
  {
+  "id": "g1",
+  "text": "A small rented flat. The same armchair. On her sixty-seventh birthday, the window looks out on a brick wall.",
+  "seed": 1
+ },
+ {
+  "id": "g2",
+  "text": "She writes to Daniel. The message doesn't go through. The account no longer exists.",
+  "seed": 1
+ },
+ {
+  "id": "g4",
+  "text": "Three days later, a new message. A recovery unit says it can get her money back. For a small fee.",
+  "seed": 1
+ },
+ {
   "id": "g6",
   "text": "And then comes the second wave. The FBI warns that victims are targeted again, by fake recovery services that promise to bring the money back, for one more fee.",
   "seed": 1
@@ -137,6 +232,31 @@
  {
   "id": "g8",
   "text": "People over sixty reported losing more than seven and a half billion dollars. On average, about thirty-eight thousand five hundred dollars each.",
+  "seed": 1
+ },
+ {
+  "id": "h2",
+  "text": "Leo climbs up onto the arm of her chair, the way he used to.",
+  "seed": 1
+ },
+ {
+  "id": "h5",
+  "text": "Ruth turns the phone face down. Leo takes her hand.",
+  "seed": 1
+ },
+ {
+  "id": "h6",
+  "text": "On the screen, the number is the same as it always was. Zero.",
+  "seed": 1
+ },
+ {
+  "id": "h7",
+  "text": "In 2025, Americans reported losing nine hundred and twenty-nine million dollars to romance scams. And those are only the losses that were reported.",
+  "seed": 1
+ },
+ {
+  "id": "h8",
+  "text": "Five hundred and eighty-four million of it was lost by people over sixty.",
   "seed": 1
  },
  {

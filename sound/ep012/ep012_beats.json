@@ -11,10 +11,19 @@
   }
  },
  {
+  "id": "o1b",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "Mom, please. Open the door.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
   "id": "o2",
-  "kind": "silent",
-  "dur": 2.6,
-  "note": "nobody answers; the phone on the armrest glows $0.00, then goes dark"
+  "kind": "vo",
+  "text": "Inside, the phone on the armrest is still glowing. The account balance reads zero."
  },
  {
   "id": "o3",
@@ -29,14 +38,13 @@
  {
   "id": "o5",
   "kind": "card",
-  "dur": 3.2,
+  "dur": 2.2,
   "text": "THE MAN WHO NEVER EXISTED"
  },
  {
   "id": "o6",
-  "kind": "card",
-  "dur": 4.2,
-  "text": "A composite story. Every step follows scams reported to the FBI and the FTC."
+  "kind": "vo",
+  "text": "This is a composite story. Every step of it follows scams reported to the FBI and the FTC."
  },
  {
   "id": "o7",
@@ -61,10 +69,24 @@
   }
  },
  {
+  "id": "a1r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "I know, sweetheart. I'm fine. Really.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
   "id": "a2",
-  "kind": "silent",
-  "dur": 3.6,
-  "note": "Ruth in black looks at the empty second armchair and the wedding photo"
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Thirty-four years, George. And I still make two cups of tea.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
  },
  {
   "id": "a3",
@@ -74,22 +96,54 @@
   "seed": 11
  },
  {
+  "id": "a3r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Maybe next week, Joan.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
   "id": "a4",
-  "kind": "silent",
-  "dur": 4.2,
-  "note": "phone screen: unknown number 'Hi Linda! Still on for Sunday?'"
+  "kind": "vo",
+  "text": "Then, one Tuesday night, a message arrives from a number she doesn't know."
+ },
+ {
+  "id": "a4d",
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "Hi Linda! Still on for Sunday?",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "a5",
-  "kind": "silent",
-  "dur": 4.6,
-  "note": "screen: Ruth 'Wrong number, dear.' / 'So sorry! You sound lovely though. I'm Daniel.'"
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Wrong number, dear.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "a5d",
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "So sorry! You sound lovely, though. I'm Daniel.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "a6",
-  "kind": "silent",
-  "dur": 3.4,
-  "note": "night, 1:14 AM on the clock, Ruth smiling at the glowing phone"
+  "kind": "vo",
+  "text": "She answers. He answers back. At fourteen minutes past one in the morning, Ruth is still smiling at her phone."
  },
  {
   "id": "a7",
@@ -135,16 +189,41 @@
   "seed": 11
  },
  {
+  "id": "b3r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Not yet. He works so far away.",
+  "seed": 11
+ },
+ {
   "id": "b4",
-  "kind": "silent",
-  "dur": 4.2,
-  "note": "screen: video call 'Camera's broken. Bad signal out here on the rig.'"
+  "kind": "vo",
+  "text": "Every time she asks to see his face, something goes wrong."
+ },
+ {
+  "id": "b4d",
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "The camera's broken, sweetheart. The signal out here on the rig is terrible.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "b5",
-  "kind": "silent",
-  "dur": 4.4,
-  "note": "screen: photo of 'Daniel' in a hard hat + 'Two more months on the rig, then I'm yours.'"
+  "kind": "vo",
+  "text": "Instead, he sends photos."
+ },
+ {
+  "id": "b5d",
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "Two more months on the rig, Ruth. Then I'm yours.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "b6",
@@ -168,10 +247,19 @@
   }
  },
  {
+  "id": "b6r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "A grandson! Oh, Claire, that's wonderful!",
+  "seed": 11,
+  "ctl": {
+   "emotions.happy": 1.5
+  }
+ },
+ {
   "id": "b6c",
-  "kind": "silent",
-  "dur": 3.4,
-  "note": "Ruth smiles at the news for a second, then the chat pings and she looks back at it"
+  "kind": "vo",
+  "text": "For one second, she is only a grandmother. Then the phone pings, and her eyes go back to the screen."
  },
  {
   "id": "b7",
@@ -194,6 +282,16 @@
   "text": "For months, Daniel asked for nothing. He just listened. Every single morning."
  },
  {
+  "id": "b10d",
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "Good morning, beautiful. Did you sleep well?",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
   "id": "b11",
   "kind": "vo",
   "text": "The FBI calls this kind of fraud a sophisticated, long-term scam. Long-term is the point. Trust takes time, and they have plenty of it."
@@ -213,34 +311,64 @@
   "seed": 11
  },
  {
+  "id": "c1r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Oh, look at him. Hello, Leo. Hello, my darling.",
+  "seed": 11,
+  "ctl": {
+   "emotions.happy": 1.5
+  }
+ },
+ {
   "id": "c2",
-  "kind": "silent",
-  "dur": 3.2,
-  "note": "Ruth holds the baby; the phone buzzes in her other hand"
+  "kind": "vo",
+  "text": "She holds her grandson for the very first time. And in her other hand, the phone is buzzing."
  },
  {
   "id": "c3",
-  "kind": "silent",
-  "dur": 4.4,
-  "note": "screen: 'My uncle runs a trading app. I made forty percent this month.'"
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "My uncle runs a trading app. I made forty percent this month.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "c4",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "screen: 'Want me to show you? Start with a thousand.'"
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "Want me to show you? Start with a thousand.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c4r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Just a thousand. Just to see.",
+  "seed": 11
  },
  {
   "id": "c5",
-  "kind": "silent",
-  "dur": 4.2,
-  "note": "screen: VaultEdge chart going up, 'Balance $1,412'"
+  "kind": "vo",
+  "text": "A week later, the app shows one thousand, four hundred and twelve dollars. It works. Or so it seems."
  },
  {
   "id": "c6",
   "kind": "cast",
   "voice": "joan",
   "text": "Forty percent? Ruth, nothing pays forty percent.",
+  "seed": 11
+ },
+ {
+  "id": "c6r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "It's real, Joan. I can see it right there on the screen.",
   "seed": 11
  },
  {
@@ -303,16 +431,26 @@
   "seed": 11
  },
  {
+  "id": "d3r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Not today, honey. I'm busy.",
+  "seed": 11
+ },
+ {
   "id": "d4",
-  "kind": "silent",
-  "dur": 4.4,
-  "note": "screen: 'Balance $186,000' + 'Loan available: $50,000'"
+  "kind": "vo",
+  "text": "The balance reaches one hundred and eighty-six thousand dollars. Then the app offers her a loan."
  },
  {
   "id": "d5",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "screen: 'We're so close, my love. Our house by the sea.'"
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "We're so close, my love. Our house by the sea.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "d6",
@@ -333,9 +471,8 @@
  },
  {
   "id": "d6c",
-  "kind": "silent",
-  "dur": 3.6,
-  "note": "a birthday cake with candles burning down; Ruth's face lit by the phone, not the candles"
+  "kind": "vo",
+  "text": "The candles burn down on the cake. Ruth's face is lit by her phone, not by the candles."
  },
  {
   "id": "d7",
@@ -370,10 +507,24 @@
   }
  },
  {
+  "id": "e1r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "You don't know him like I do.",
+  "seed": 11,
+  "ctl": {
+   "emotions.angry": 1
+  }
+ },
+ {
   "id": "e2",
-  "kind": "silent",
-  "dur": 4.4,
-  "note": "Ruth turns the phone away; screen: 'They don't want you to be happy. Only I see you.'"
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "They don't want you to be happy, Ruth. Only I see you.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "e3",
@@ -391,9 +542,8 @@
  },
  {
   "id": "e5",
-  "kind": "silent",
-  "dur": 3.2,
-  "note": "Joan goes; the door closes; the sofa is empty"
+  "kind": "vo",
+  "text": "Joan leaves. The door closes. And a friendship of a lifetime goes quiet."
  },
  {
   "id": "e6",
@@ -446,21 +596,23 @@
  },
  {
   "id": "f1",
-  "kind": "silent",
-  "dur": 4.6,
-  "note": "screen: 'Last step, my love. Pay the release fee and the two million is yours. Then I come home.'"
+  "kind": "cast",
+  "voice": "daniel",
+  "text": "Last step, my love. Pay the release fee, and the two million is yours. Then I come home.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "f2",
-  "kind": "silent",
-  "dur": 3.6,
-  "note": "a SOLD sign outside the window; boxes around the armchair"
+  "kind": "vo",
+  "text": "To pay it, Ruth puts her house up for sale."
  },
  {
   "id": "f3",
-  "kind": "silent",
-  "dur": 4.6,
-  "note": "screen: Withdraw -> 'Withdrawal pending. Pay 20% tax first: $96,000.'"
+  "kind": "vo",
+  "text": "She tries to withdraw her money. The app wants twenty percent in tax first. Ninety-six thousand dollars."
  },
  {
   "id": "f4",
@@ -484,15 +636,13 @@
  },
  {
   "id": "f4c",
-  "kind": "silent",
-  "dur": 3.4,
-  "note": "Ruth signs the sale papers on her knee; the pen stops for a moment, then signs"
+  "kind": "vo",
+  "text": "She signs the papers on her knee. The pen stops, just for a moment. Then she signs."
  },
  {
   "id": "f5",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "movers carry the sofa out; only the armchair is left"
+  "kind": "vo",
+  "text": "The movers carry everything out. Only her armchair is left."
  },
  {
   "id": "f6",
@@ -518,27 +668,28 @@
  },
  {
   "id": "g1",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "a small rented flat, the same armchair, the window faces a brick wall; a 'Happy 67th' card, nobody"
+  "kind": "vo",
+  "text": "A small rented flat. The same armchair. On her sixty-seventh birthday, the window looks out on a brick wall."
  },
  {
   "id": "g2",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "screen: 'Message not delivered. This account no longer exists.'"
+  "kind": "vo",
+  "text": "She writes to Daniel. The message doesn't go through. The account no longer exists."
  },
  {
   "id": "g3",
-  "kind": "silent",
-  "dur": 3.2,
-  "note": "Ruth stares at the phone; rain on the window"
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "Daniel? Daniel, please. Please answer me.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
  },
  {
   "id": "g4",
-  "kind": "silent",
-  "dur": 4.6,
-  "note": "screen: 'Funds Recovery Unit: we can get your money back. Small fee.'"
+  "kind": "vo",
+  "text": "Three days later, a new message. A recovery unit says it can get her money back. For a small fee."
  },
  {
   "id": "g5",
@@ -549,6 +700,16 @@
   "ctl": {
    "room.clean": -3,
    "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "g5r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "I'm so ashamed, Claire.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
   }
  },
  {
@@ -595,9 +756,8 @@
  },
  {
   "id": "h2",
-  "kind": "silent",
-  "dur": 3.4,
-  "note": "Leo (5) climbs onto the armrest"
+  "kind": "vo",
+  "text": "Leo climbs up onto the arm of her chair, the way he used to."
  },
  {
   "id": "h3",
@@ -617,28 +777,44 @@
   "seed": 11
  },
  {
+  "id": "h4r",
+  "kind": "cast",
+  "voice": "ruth",
+  "text": "I lost everything, Claire.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
+  "id": "h4c",
+  "kind": "cast",
+  "voice": "claire",
+  "text": "You didn't lose us, Mom.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
   "id": "h5",
-  "kind": "silent",
-  "dur": 4.0,
-  "note": "Ruth turns the phone face down; Leo takes her hand"
+  "kind": "vo",
+  "text": "Ruth turns the phone face down. Leo takes her hand."
  },
  {
   "id": "h6",
-  "kind": "silent",
-  "dur": 3.6,
-  "note": "close-up of the phone: 'VaultEdge \u00b7 Account balance: $0.00'"
+  "kind": "vo",
+  "text": "On the screen, the number is the same as it always was. Zero."
  },
  {
   "id": "h7",
-  "kind": "card",
-  "dur": 5.0,
-  "text": "In 2025, Americans reported losing $929,287,469 to romance scams."
+  "kind": "vo",
+  "text": "In 2025, Americans reported losing nine hundred and twenty-nine million dollars to romance scams. And those are only the losses that were reported."
  },
  {
   "id": "h8",
-  "kind": "card",
-  "dur": 4.6,
-  "text": "$584 million of it was lost by people over 60."
+  "kind": "vo",
+  "text": "Five hundred and eighty-four million of it was lost by people over sixty."
  },
  {
   "id": "h9",

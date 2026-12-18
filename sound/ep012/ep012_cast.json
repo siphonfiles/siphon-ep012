@@ -10,6 +10,15 @@
   }
  },
  {
+  "id": "o1b",
+  "voice": "claire",
+  "text": "Mom, please. Open the door.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
   "id": "a1",
   "voice": "claire",
   "text": "You're not alone, Mom. Call me anytime.",
@@ -19,10 +28,64 @@
   }
  },
  {
+  "id": "a1r",
+  "voice": "ruth",
+  "text": "I know, sweetheart. I'm fine. Really.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "a2",
+  "voice": "ruth",
+  "text": "Thirty-four years, George. And I still make two cups of tea.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
   "id": "a3",
   "voice": "joan",
   "text": "Come to book club on Thursday, Ruth. Please.",
   "seed": 11
+ },
+ {
+  "id": "a3r",
+  "voice": "ruth",
+  "text": "Maybe next week, Joan.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "a4d",
+  "voice": "daniel",
+  "text": "Hi Linda! Still on for Sunday?",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "a5",
+  "voice": "ruth",
+  "text": "Wrong number, dear.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "a5d",
+  "voice": "daniel",
+  "text": "So sorry! You sound lovely, though. I'm Daniel.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "b1",
@@ -41,6 +104,30 @@
   "voice": "claire",
   "text": "Have you actually met him, Mom?",
   "seed": 11
+ },
+ {
+  "id": "b3r",
+  "voice": "ruth",
+  "text": "Not yet. He works so far away.",
+  "seed": 11
+ },
+ {
+  "id": "b4d",
+  "voice": "daniel",
+  "text": "The camera's broken, sweetheart. The signal out here on the rig is terrible.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "b5d",
+  "voice": "daniel",
+  "text": "Two more months on the rig, Ruth. Then I'm yours.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
  },
  {
   "id": "b6",
@@ -62,15 +149,72 @@
   }
  },
  {
+  "id": "b6r",
+  "voice": "ruth",
+  "text": "A grandson! Oh, Claire, that's wonderful!",
+  "seed": 11,
+  "ctl": {
+   "emotions.happy": 1.5
+  }
+ },
+ {
+  "id": "b10d",
+  "voice": "daniel",
+  "text": "Good morning, beautiful. Did you sleep well?",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
   "id": "c1",
   "voice": "claire",
   "text": "Mom, meet Leo.",
   "seed": 11
  },
  {
+  "id": "c1r",
+  "voice": "ruth",
+  "text": "Oh, look at him. Hello, Leo. Hello, my darling.",
+  "seed": 11,
+  "ctl": {
+   "emotions.happy": 1.5
+  }
+ },
+ {
+  "id": "c3",
+  "voice": "daniel",
+  "text": "My uncle runs a trading app. I made forty percent this month.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c4",
+  "voice": "daniel",
+  "text": "Want me to show you? Start with a thousand.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c4r",
+  "voice": "ruth",
+  "text": "Just a thousand. Just to see.",
+  "seed": 11
+ },
+ {
   "id": "c6",
   "voice": "joan",
   "text": "Forty percent? Ruth, nothing pays forty percent.",
+  "seed": 11
+ },
+ {
+  "id": "c6r",
+  "voice": "ruth",
+  "text": "It's real, Joan. I can see it right there on the screen.",
   "seed": 11
  },
  {
@@ -102,6 +246,21 @@
   "seed": 11
  },
  {
+  "id": "d3r",
+  "voice": "ruth",
+  "text": "Not today, honey. I'm busy.",
+  "seed": 11
+ },
+ {
+  "id": "d5",
+  "voice": "daniel",
+  "text": "We're so close, my love. Our house by the sea.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
   "id": "d6",
   "voice": "claire",
   "text": "You've cancelled on us three Sundays in a row.",
@@ -123,6 +282,24 @@
   "seed": 11,
   "ctl": {
    "emotions.angry": 1
+  }
+ },
+ {
+  "id": "e1r",
+  "voice": "ruth",
+  "text": "You don't know him like I do.",
+  "seed": 11,
+  "ctl": {
+   "emotions.angry": 1
+  }
+ },
+ {
+  "id": "e2",
+  "voice": "daniel",
+  "text": "They don't want you to be happy, Ruth. Only I see you.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
   }
  },
  {
@@ -158,6 +335,15 @@
   }
  },
  {
+  "id": "f1",
+  "voice": "daniel",
+  "text": "Last step, my love. Pay the release fee, and the two million is yours. Then I come home.",
+  "seed": 11,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
   "id": "f4",
   "voice": "claire",
   "text": "Leo keeps asking why we can't visit Grandma's house.",
@@ -176,6 +362,15 @@
   }
  },
  {
+  "id": "g3",
+  "voice": "ruth",
+  "text": "Daniel? Daniel, please. Please answer me.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
   "id": "g5",
   "voice": "claire",
   "text": "Mom, please. Don't send anything else.",
@@ -183,6 +378,15 @@
   "ctl": {
    "room.clean": -3,
    "emotions.sad": 1.5
+  }
+ },
+ {
+  "id": "g5r",
+  "voice": "ruth",
+  "text": "I'm so ashamed, Claire.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
   }
  },
  {
@@ -217,5 +421,23 @@
   "voice": "claire",
   "text": "Don't be. You're coming home with us.",
   "seed": 11
+ },
+ {
+  "id": "h4r",
+  "voice": "ruth",
+  "text": "I lost everything, Claire.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 2
+  }
+ },
+ {
+  "id": "h4c",
+  "voice": "claire",
+  "text": "You didn't lose us, Mom.",
+  "seed": 11,
+  "ctl": {
+   "emotions.sad": 1.5
+  }
  }
 ]
