@@ -18,6 +18,7 @@
 | 2026-12-18 | **Ep. 012 urcat ca UNLISTED:** YouTube `vlK3Ec-h40A` (https://youtu.be/vlK3Ec-h40A), 4K `ep012doc-render-9` (fișierul ales de proprietar); titlu „Romance Scam: 7 Years With a Man Who Never Existed”, descriere (capitole + S1–S2), 12 tag-uri, thumbnail unic „HE NEVER / EXISTED.”, playlist „Scams & Heists, Investigated”, nu e pentru copii, fără promovare plătită, AI use = Yes, English (UK), Education, locuri/concepte automate oprite, ecran de final importat din ep. 011 (abonare + video), subtitrare EN din fișierul nostru + titlu și subtitrare publicate în 14 limbi. Public doar la cererea proprietarului |
 
 | 2026-12-18 | **Ep. 012 făcut PUBLIC (Proprietarul, 17:04: „fa-l public”):** YouTube `vlK3Ec-h40A`, vizibilitatea schimbată din Unlisted în Public în Studio, „Changes saved”; restul setărilor neschimbate |
+| 2026-12-18 | **Short publicat (Proprietarul, 17:13: „short-uri epice pentru toate video-urile”):** https://youtube.com/shorts/W7ryIoMaWhw, vertical 1080x1920 din teaserul episodului (fără generări HF), titlu-cârlig + subtitrări arse Anton, final „THE FULL STORY”; Public, Related video = episodul, AI use = Yes, English (UK). Generatorul: `siphon-core/shorts/make_short.py` |
 ---
 
 
