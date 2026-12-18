@@ -27,14 +27,18 @@ SCREENS6 = {}
 BLUR6 = {}
 # crops (x0, y0, x1, y1) of the generated Daniel photos shown on the phone
 DANIEL = {"daniel_profile": ("daniel_profile_sq", (400, 0, 1300, 900)), "daniel_rig_photo": ("daniel_rig_photo_4x3", None)}
+# run-12: chosen fixes saved under _v1 names
+RENAME12 = {"a2_two_cups_v1": "a2_two_cups", "b6r_ruth_joy_v1": "b6r_ruth_joy", "g3b_ruth_window_rain_v1": "g3b_ruth_window_rain"}
 src = {}
 srun = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
     rn = os.path.basename(run)
     for f in sorted(os.listdir(run)):
         if f.endswith(".png") and f"{rn}/{f[:-4]}" not in REJECT:
-            src[f[:-4]] = os.path.join(run, f)
-            srun[f[:-4]] = int(rn.split("-")[1])
+            if f[:-4].endswith(("_v1", "_v2")) and f[:-4] not in RENAME12: continue
+            kk = RENAME12.get(f[:-4], f[:-4])
+            src[kk] = os.path.join(run, f)
+            srun[kk] = int(rn.split("-")[1])
 
 def blur(im, box):
     # strong soft blur inside a feathered ellipse: the face is unreadable, with no hard edge
