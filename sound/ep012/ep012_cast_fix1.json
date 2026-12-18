@@ -1,0 +1,56 @@
+[
+ {
+  "id": "a5_s23",
+  "voice": "ruth",
+  "text": "Wrong number, dear.",
+  "seed": 23,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c3_s23",
+  "voice": "daniel",
+  "text": "My uncle runs a trading app. I made forty percent this month.",
+  "seed": 23,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "a5_s37",
+  "voice": "ruth",
+  "text": "Wrong number, dear.",
+  "seed": 37,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c3_s37",
+  "voice": "daniel",
+  "text": "My uncle runs a trading app. I made forty percent this month.",
+  "seed": 37,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "a5_s51",
+  "voice": "ruth",
+  "text": "Wrong number, dear.",
+  "seed": 51,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ },
+ {
+  "id": "c3_s51",
+  "voice": "daniel",
+  "text": "My uncle runs a trading app. I made forty percent this month.",
+  "seed": 51,
+  "ctl": {
+   "emotions.serene": 1
+  }
+ }
+]

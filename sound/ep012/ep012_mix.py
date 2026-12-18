@@ -21,11 +21,15 @@ from heist_tracks import piano_note  # noqa: E402
 
 rng = np.random.default_rng(12)
 
-GAP_CAST = 0.7      # after a family line
-GAP_VO = 0.38        # between Thomas lines
-GAP_SWITCH = 0.6     # scene <-> narration
-PRE_YEAR = 0.7       # breath before a year card
-DOOR_IDS = {"o1", "h1"}   # heard through the door / at the door
+GAP_CAST = 0.42     # after a family line (v2: a real conversation, no dead air)
+GAP_VO = 0.34        # between Thomas lines
+GAP_SWITCH = 0.5     # scene <-> narration
+PRE_YEAR = 0.35      # breath before a year card
+DOOR_IDS = {"o1", "o1b", "h1"}
+PING_IDS = {"a4d", "a5d", "b4d", "b5d", "b10d", "c3", "c4", "d5", "e2", "f1"}
+# v2 (owner, 18 Dec 2026): the piano is only in a few moments, not under the whole video
+MUSIC_CUES = [("open", "o1", "o6"), (2020, "c1", "c3"), (2022, "d6b", "d7"), (2024, "f4c", "f6"),
+              (2025, "g3", "g6"), (2026, "h1", "h7"), ("end", "h9", None)]   # heard through the door / at the door
 VOICEMAIL = {"e6"}
 
 
@@ -212,12 +216,12 @@ def main():
         elif k == "card" and b["id"] == "h12":
             dur = 20.0
         elif k == "year":
-            dur = 2.4
+            dur = 1.8
         elif k == "silent":
             dur = float(b.get("dur", 2.0)) + 1.0     # room to breathe: the silence is the story here
         else:
             dur = float(b.get("dur", 2.0))
-        lead = 0.35 if b["id"] in ("o1",) else 0.0
+        lead = 0.35 if b["id"] in ("o1",) or b["id"] in PING_IDS else 0.0
         seq.append(dict(b, year=year if b["id"][0] != "o" else 2026, start=t, vstart=t + lead,
                         vend=t + lead + dur if clip is not None else None, clip=clip, dur=dur + lead))
         t += dur + lead
@@ -246,8 +250,12 @@ def main():
             put(sfx, whoosh(1.0), b["start"] - 0.35)
         if bid in ("o1", "h1"):
             put(sfx, knock(3), b["start"] - 0.95)
-        if bid in ("a4", "a5", "b4", "b5", "c3", "c4", "d4", "d5", "e2", "f1", "f3", "g2", "g4", "b6c"):
-            put(sfx, ping(), b["start"] + (0.9 if bid == "b6c" else 0.15))
+        if bid in PING_IDS:
+            put(sfx, ping(), b["start"])
+        if bid in ("g2", "g4"):
+            put(sfx, ping(), b["start"] + 0.05)
+        if bid == "b6c":
+            put(sfx, ping(), b["start"] + 1.6)
         if bid == "c2":
             put(sfx, buzz(1.6), b["start"] + 0.4)
         if bid == "e5":
@@ -255,28 +263,22 @@ def main():
         if bid == "h5":
             put(sfx, door_close() * 0.25, b["start"] + 0.8)
 
-    # rain under the flat years (2025 and 2026 until the cards)
-    r0 = next(b["start"] for b in seq if b["id"] == "y2025")
-    r1 = next(b["start"] for b in seq if b["id"] == "h7")
-    put(sfx, rain_bed(r1 - r0), r0)
-    o_end = next(b["start"] for b in seq if b["id"] == "o5")
-    put(sfx, rain_bed(o_end), 0.0, 0.8)
-    # a clock ticks in the quiet night of 2019
-    a6 = next(b for b in seq if b["id"] == "a6")
-    put(sfx, tick_clock(a6["end"] - a6["start"]), a6["start"])
+    # rain only where it is on screen (g3 rain on the window, g5 phone in the rain), with fades
+    r0 = next(b["start"] for b in seq if b["id"] == "g3")
+    r1 = next(b["start"] for b in seq if b["id"] == "g5b")
+    rb = rain_bed(r1 - r0)
+    f = int(0.8 * SR)
+    rb[:f] *= np.linspace(0, 1, f)
+    rb[-f:] *= np.linspace(1, 0, f)
+    put(sfx, rb, r0)
 
-    # music: one section per year, crossfaded
-    sections = []
-    starts = [("open", 0.0)] + [(b["year"], b["start"] - 0.4) for b in seq if b["kind"] == "year"]
-    h7 = next(b for b in seq if b["id"] == "h7")
-    h9 = next(b for b in seq if b["id"] == "h9")
-    for j, (key, s0) in enumerate(starts):
-        s1 = starts[j + 1][1] if j + 1 < len(starts) else h7["start"]
-        sections.append((key, s0, s1))
-    sections.append(("end", h9["start"] - 0.5, total))
-    for j, (key, s0, s1) in enumerate(sections):
+    # music: only the cues in MUSIC_CUES
+    st = {b["id"]: b["start"] for b in seq}
+    for j, (key, b0, b1) in enumerate(MUSIC_CUES):
+        s0 = st[b0] - 0.3
+        s1 = st[b1] if b1 else total
         x = piano_section(s1 - s0 + 1.5, key, 30 + j)
-        fi, fo = int(1.2 * SR), int(1.5 * SR)
+        fi, fo = int(1.5 * SR), int(2.5 * SR)
         x[:fi] *= np.linspace(0, 1, fi)
         x[-fo:] *= np.linspace(1, 0, fo)
         if key == "end":
