@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Ibu?
+00:00:01,950 --> 00:00:03,446
+Bu? Bu, ini aku.
 
 2
-00:00:02,302 --> 00:00:03,446
-Ibu, ini aku.
+00:00:03,866 --> 00:00:06,068
+Bu, tolong. Buka pintunya.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth tidak pernah memilih untuk memberikan uangnya.
+00:00:06,568 --> 00:00:09,336
+Di dalam, ponsel di sandaran kursi masih menyala.
 
 4
-00:00:10,372 --> 00:00:11,549
-Seorang pria memintanya.
+00:00:09,336 --> 00:00:11,052
+Saldo rekeningnya nol.
 
 5
-00:00:11,549 --> 00:00:12,601
-Pria itu tidak pernah ada.
+00:00:11,392 --> 00:00:13,836
+Ruth tidak pernah memilih untuk memberikan uangnya.
 
 6
-00:00:12,981 --> 00:00:15,868
-Beginilah tujuh tahun hidupnya lenyap ke dalam satu ponsel.
+00:00:13,836 --> 00:00:16,097
+Seorang pria memintanya. Pria itu tidak pernah ada.
 
 7
-00:00:23,748 --> 00:00:24,954
-Kita akan bergerak tahun demi tahun,
+00:00:16,437 --> 00:00:19,324
+Beginilah tujuh tahun hidupnya masuk ke dalam satu ponsel.
 
 8
-00:00:24,954 --> 00:00:27,256
-dari pesan pertama sampai dolar terakhir.
+00:00:22,174 --> 00:00:23,913
+Ini adalah kisah gabungan.
 
 9
-00:00:27,256 --> 00:00:28,242
-Dan di setiap langkah,
+00:00:23,913 --> 00:00:28,126
+Setiap langkahnya mengikuti penipuan yang dilaporkan ke FBI dan FTC.
 
 10
-00:00:28,242 --> 00:00:31,092
-saya akan menunjukkan apa yang sebenarnya terjadi menurut FBI.
+00:00:28,466 --> 00:00:31,976
+Kita akan menelusuri tahun demi tahun, dari pesan pertama hingga dolar terakhir.
 
 11
-00:00:34,722 --> 00:00:36,076
-Ibu tidak sendirian.
+00:00:31,976 --> 00:00:35,810
+Dan di setiap langkah, saya akan menunjukkan apa yang sebenarnya terjadi menurut FBI.
 
 12
-00:00:36,076 --> 00:00:37,061
-Telepon aku kapan saja.
+00:00:38,450 --> 00:00:40,789
+Ibu tidak sendirian. Telepon aku kapan saja.
 
 13
-00:00:42,611 --> 00:00:45,329
-Datanglah ke klub buku hari Kamis, Ruth.
+00:00:41,209 --> 00:00:43,904
+Ibu tahu, sayang. Ibu baik-baik saja. Sungguh.
 
 14
-00:00:45,329 --> 00:00:45,858
-Tolong.
+00:00:44,324 --> 00:00:45,682
+34 tahun, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-FBI menyebut ini penipuan kepercayaan atau penipuan asmara.
+00:00:45,682 --> 00:00:48,317
+Dan aku masih membuat dua cangkir teh.
 
 16
-00:01:04,994 --> 00:01:06,988
-Anda percaya sedang menjalin hubungan,
+00:00:48,737 --> 00:00:51,984
+Datanglah ke klub buku hari Kamis, Ruth. Tolong.
 
 17
-00:01:06,988 --> 00:01:09,035
-lalu Anda ditipu untuk mengirim uang.
+00:00:52,404 --> 00:00:54,049
+Mungkin minggu depan, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-Kontak pertama sering berupa SMS, pesan media sosial,
+00:00:54,549 --> 00:00:58,501
+Lalu, suatu Selasa malam, datang pesan dari nomor yang tidak ia kenal.
 
 19
-00:01:12,540 --> 00:01:13,402
-atau aplikasi kencan.
+00:00:59,271 --> 00:01:02,134
+Hai Linda! Hari Minggu jadi?
 
 20
-00:01:13,402 --> 00:01:15,934
-Lalu obrolan pindah ke aplikasi pesan pribadi,
+00:01:02,554 --> 00:01:04,003
+Salah sambung, Nak.
 
 21
-00:01:15,934 --> 00:01:17,496
-tempat tak seorang pun bisa melihatnya.
+00:01:04,773 --> 00:01:10,455
+Maaf sekali! Tapi Anda kedengarannya menyenangkan. Saya Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth sudah menikah selama 34 tahun.
+00:01:10,955 --> 00:01:12,908
+Ia membalas. Pria itu membalas lagi.
 
 23
-00:01:19,960 --> 00:01:22,579
-Seumur hidup ia tak pernah memakai aplikasi kencan.
+00:01:12,908 --> 00:01:16,880
+Pukul 1:14 dini hari, Ruth masih tersenyum pada ponselnya.
 
 24
-00:01:22,579 --> 00:01:23,770
-Ia tidak membutuhkannya.
+00:01:17,220 --> 00:01:19,785
+FBI menyebut ini penipuan kepercayaan atau penipuan asmara.
 
 25
-00:01:23,770 --> 00:01:25,080
-Pesan itulah yang menemukannya.
+00:01:19,785 --> 00:01:23,846
+Anda mengira sedang menjalin hubungan, lalu ditipu agar mengirim uang.
 
 26
-00:01:28,710 --> 00:01:30,632
-Siapa yang membuat Ibu tersenyum begitu?
+00:01:24,186 --> 00:01:28,174
+Kontak pertama sering berupa SMS, pesan media sosial, atau aplikasi kencan.
 
 27
-00:01:31,332 --> 00:01:32,224
-Cuma teman.
+00:01:28,174 --> 00:01:32,268
+Lalu obrolan pindah ke aplikasi pesan pribadi, tempat tak ada orang lain yang bisa melihat.
 
 28
-00:01:32,924 --> 00:01:34,649
-Ibu pernah benar-benar bertemu dia?
+00:01:32,608 --> 00:01:34,674
+Ruth sudah menikah selama 34 tahun.
 
 29
-00:01:46,449 --> 00:01:48,841
-Tahun ini kita Natalan lewat video, Bu.
+00:01:34,674 --> 00:01:37,272
+Ia tidak pernah memakai aplikasi kencan seumur hidupnya.
 
 30
-00:01:49,541 --> 00:01:50,296
-Anaknya laki-laki, Bu!
+00:01:37,272 --> 00:01:39,811
+Ia tidak perlu. Pesan itulah yang menemukannya.
 
 31
-00:01:50,296 --> 00:01:51,664
-Ibu akan jadi nenek!
+00:01:42,451 --> 00:01:44,373
+Siapa yang membuat Ibu tersenyum begitu?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel bilang ia insinyur di anjungan minyak lepas pantai.
+00:01:44,793 --> 00:01:45,686
+Cuma teman.
 
 33
-00:01:59,390 --> 00:02:01,536
-Jauh, selalu sibuk, tak pernah di depan kamera.
+00:01:46,106 --> 00:01:47,831
+Ibu sudah pernah bertemu dia?
 
 34
-00:02:01,916 --> 00:02:03,667
-FTC menyebut cerita yang persis sama.
+00:01:48,251 --> 00:01:50,831
+Belum. Dia bekerja jauh sekali.
 
 35
-00:02:03,667 --> 00:02:06,096
-Penipu mengaku bekerja di anjungan minyak
+00:01:51,331 --> 00:01:54,625
+Setiap kali ia minta melihat wajahnya, selalu ada yang salah.
 
 36
-00:02:06,096 --> 00:02:07,170
-atau di militer.
+00:01:55,395 --> 00:01:59,145
+Kameranya rusak, sayang.
 
 37
-00:02:07,170 --> 00:02:09,599
-Dan mereka bilang tidak bisa bertemu langsung.
+00:01:59,145 --> 00:02:04,183
+Sinyal di anjungan ini buruk sekali.
 
 38
-00:02:09,979 --> 00:02:11,275
-Itu tanda pertama.
+00:02:04,683 --> 00:02:06,626
+Sebagai gantinya, ia mengirim foto.
 
 39
-00:02:11,275 --> 00:02:13,807
-Ia tak pernah bisa bertemu, tak pernah mau tampil di kamera.
+00:02:07,396 --> 00:02:11,552
+Dua bulan lagi di anjungan, Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Selalu ada alasan.
+00:02:11,552 --> 00:02:13,441
+Setelah itu aku milikmu.
 
 41
-00:02:15,600 --> 00:02:17,600
-Berbulan-bulan Daniel tidak meminta apa pun.
+00:02:13,861 --> 00:02:16,254
+Natal tahun ini kita lewat video, Bu.
 
 42
-00:02:17,600 --> 00:02:18,520
-Ia hanya mendengarkan.
+00:02:16,674 --> 00:02:18,797
+Laki-laki, Bu! Ibu akan jadi nenek!
 
 43
-00:02:18,520 --> 00:02:19,655
-Setiap pagi.
+00:02:19,217 --> 00:02:22,798
+Cucu laki-laki! Oh, Claire, luar biasa!
 
 44
-00:02:20,035 --> 00:02:23,261
-FBI menyebut jenis penipuan ini skema yang canggih
+00:02:23,298 --> 00:02:25,550
+Selama satu detik, ia hanyalah seorang nenek.
 
 45
-00:02:23,261 --> 00:02:24,249
-dan berjangka panjang.
+00:02:25,550 --> 00:02:28,607
+Lalu ponsel berbunyi, dan matanya kembali ke layar.
 
 46
-00:02:24,249 --> 00:02:25,763
-Jangka panjang itulah intinya.
+00:02:28,947 --> 00:02:31,423
+Daniel mengaku sebagai insinyur di anjungan minyak.
 
 47
-00:02:25,763 --> 00:02:28,726
-Kepercayaan butuh waktu, dan mereka punya banyak.
+00:02:31,423 --> 00:02:33,569
+Jauh, selalu sibuk, tak pernah di depan kamera.
 
 48
-00:02:32,356 --> 00:02:33,574
-Ibu, kenalkan, ini Leo.
+00:02:33,909 --> 00:02:35,647
+FTC menyebut cerita yang persis sama.
 
 49
-00:02:55,074 --> 00:02:55,580
-40%?
+00:02:35,647 --> 00:02:39,181
+Penipu mengaku bekerja di anjungan minyak atau di militer.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, tidak ada yang memberi 40%.
+00:02:39,181 --> 00:02:41,592
+Dan mereka bilang tidak bisa bertemu langsung.
 
 51
-00:02:59,192 --> 00:03:00,695
-Hari ini Leo mengucapkan kata pertamanya.
+00:02:41,932 --> 00:02:43,228
+Itu tanda pertama.
 
 52
-00:03:00,695 --> 00:03:01,948
-Sayang Ibu tidak mendengarnya.
+00:02:43,228 --> 00:02:45,760
+Ia tak pernah bisa bertemu, dan tak pernah mau muncul di kamera.
 
 53
-00:03:02,548 --> 00:03:03,491
-Inilah titik baliknya.
+00:02:45,760 --> 00:02:47,173
+Selalu ada alasan.
 
 54
-00:03:03,491 --> 00:03:06,484
-Menurut FBI, para penipu ini berpura-pura sebagai orang dalam
+00:02:47,513 --> 00:02:49,487
+Selama berbulan-bulan, Daniel tidak meminta apa pun.
 
 55
-00:03:06,484 --> 00:03:09,201
-dan menunjukkan kepada korban keuntungan yang tidak ada.
+00:02:49,487 --> 00:02:51,568
+Ia hanya mendengarkan. Setiap pagi.
 
 56
-00:03:09,581 --> 00:03:15,289
-FTC memperingatkan bahwa penipu asmara bahkan bisa menawarkan bantuan untuk mulai berinvestasi kripto.
+00:02:52,338 --> 00:02:55,416
+Selamat pagi, cantik. Tidurmu nyenyak?
 
 57
-00:03:15,669 --> 00:03:16,745
-Angkanya naik.
+00:02:55,916 --> 00:03:00,163
+FBI menyebut penipuan seperti ini canggih dan berjangka panjang.
 
 58
-00:03:16,745 --> 00:03:18,777
-Tapi angka itu hanya ada di layar.
+00:03:00,163 --> 00:03:01,666
+Jangka panjang, itulah intinya.
 
 59
-00:03:19,157 --> 00:03:19,812
-Pada 2025,
+00:03:01,666 --> 00:03:04,607
+Kepercayaan butuh waktu, dan mereka punya banyak waktu.
 
 60
-00:03:19,812 --> 00:03:24,475
-penipuan investasi adalah kejahatan paling merugikan yang dicatat FBI.
+00:03:07,247 --> 00:03:08,465
+Bu, kenalkan, ini Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-Kerugian yang dilaporkan 8,6 miliar dolar.
+00:03:08,885 --> 00:03:12,410
+Oh, lihat dia. Halo, Leo. Halo, sayangku.
 
 62
-00:03:30,723 --> 00:03:34,844
-Bu Hale, apakah ada yang meminta Ibu memindahkan uang ini?
+00:03:12,910 --> 00:03:15,333
+Ia menggendong cucunya untuk pertama kali.
 
 63
-00:03:35,544 --> 00:03:35,888
-Tidak.
+00:03:15,333 --> 00:03:17,601
+Dan di tangannya yang lain, ponsel bergetar.
 
 64
-00:03:35,888 --> 00:03:37,033
-Ini uang saya.
+00:03:18,371 --> 00:03:21,326
+Pamanku punya aplikasi trading.
 
 65
-00:03:37,733 --> 00:03:39,549
-Ibu, Leo mau main sama Ibu!
+00:03:21,326 --> 00:03:24,387
+Bulan ini aku untung 40 persen.
 
 66
-00:03:51,149 --> 00:03:54,025
-Ibu sudah tiga Minggu berturut-turut membatalkan janji.
+00:03:25,157 --> 00:03:29,141
+Mau kutunjukkan? Mulai dengan seribu.
 
 67
-00:03:54,725 --> 00:03:55,970
-Selamat ulang tahun, Bu.
+00:03:29,561 --> 00:03:31,235
+Seribu saja. Sekadar mencoba.
 
 68
-00:03:55,970 --> 00:03:57,090
-Kami menunggu Ibu.
+00:03:31,735 --> 00:03:36,343
+Seminggu kemudian, aplikasi menunjukkan $1,412. Berhasil.
 
 69
-00:04:02,540 --> 00:04:05,619
-Saat tabungan habis, platform menawarkan pinjaman,
+00:03:36,343 --> 00:03:37,879
+Atau tampaknya begitu.
 
 70
-00:04:05,619 --> 00:04:07,246
-supaya ia bisa berinvestasi lebih banyak lagi.
+00:03:38,299 --> 00:03:41,717
+40 persen? Ruth, tidak ada yang memberi 40 persen.
 
 71
-00:04:07,246 --> 00:04:09,221
-FBI menggambarkan langkah yang persis sama.
+00:03:42,137 --> 00:03:43,131
+Ini nyata, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Setiap dolar yang ia kirim masuk ke dompet yang dikuasai penipu.
+00:03:43,131 --> 00:03:45,553
+Aku bisa lihat sendiri di layar.
 
 73
-00:04:12,782 --> 00:04:15,432
-Saldo di layar hanyalah gambar, bukan uang.
+00:03:45,973 --> 00:03:47,476
+Leo mengucapkan kata pertamanya hari ini.
 
 74
-00:04:15,812 --> 00:04:17,729
-Dan perhatikan pertanyaan dari bank itu.
+00:03:47,476 --> 00:03:48,729
+Ibu harusnya dengar.
 
 75
-00:04:17,729 --> 00:04:19,041
-Itu pertanyaan yang tepat.
+00:03:49,229 --> 00:03:50,172
+Inilah titik baliknya.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth sudah berada di seberangnya.
+00:03:50,172 --> 00:03:53,165
+Menurut FBI, para penipu ini menyamar sebagai orang dalam,
 
 77
-00:04:24,740 --> 00:04:26,227
-Ibu, dia tidak nyata.
+00:03:53,165 --> 00:03:55,882
+dan menunjukkan kepada korban keuntungan yang tidak ada.
 
 78
-00:04:26,227 --> 00:04:28,966
-Foto itu milik orang lain.
+00:03:56,222 --> 00:04:01,930
+FTC memperingatkan, penipu asmara bahkan bisa menawarkan bantuan agar Anda mulai berinvestasi kripto.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, aku akan menelepon polisi.
+00:04:02,270 --> 00:04:03,346
+Angkanya naik.
 
 80
-00:04:38,036 --> 00:04:38,822
-Tolong pergi.
+00:04:03,346 --> 00:04:05,378
+Tapi hanya ada di layar.
 
 81
-00:04:43,972 --> 00:04:44,782
-Ibu, angkat teleponnya.
+00:04:05,718 --> 00:04:11,063
+Pada 2025, penipuan investasi adalah kejahatan paling merugikan yang dicatat FBI.
 
 82
-00:04:44,782 --> 00:04:45,717
-Tolong angkat.
+00:04:11,063 --> 00:04:13,654
+$8.6 miliar kerugian yang dilaporkan.
 
 83
-00:04:46,417 --> 00:04:48,186
-Pesta Leo hari Sabtu.
+00:04:16,294 --> 00:04:20,415
+Bu Hale, apakah ada yang meminta Ibu memindahkan uang ini?
 
 84
-00:04:48,186 --> 00:04:49,758
-Ia terus menanyakan Ibu.
+00:04:20,835 --> 00:04:22,324
+Tidak. Ini uang saya.
 
 85
-00:04:50,358 --> 00:04:53,476
-Kini orang-orang yang menyayanginya terdengar seperti musuh.
+00:04:22,744 --> 00:04:24,560
+Bu, Leo mau main sama Ibu!
 
 86
-00:04:53,856 --> 00:04:55,004
-Itu bukan kelemahan.
+00:04:24,980 --> 00:04:26,861
+Jangan hari ini, sayang. Ibu sibuk.
 
 87
-00:04:55,004 --> 00:04:55,922
-Memang dirancang begitu.
+00:04:27,361 --> 00:04:29,804
+Saldonya mencapai $186,000.
 
 88
-00:04:55,922 --> 00:04:57,816
-Hanya satu suara yang hadir setiap pagi,
+00:04:29,804 --> 00:04:32,415
+Lalu aplikasinya menawarkan pinjaman.
 
 89
-00:04:57,816 --> 00:05:01,603
-dan orang yang mengajukan pertanyaan sulit mulai terasa seperti ancaman.
+00:04:33,185 --> 00:04:37,589
+Kita sudah sangat dekat, cintaku. Rumah kita di tepi laut.
 
 90
-00:05:01,983 --> 00:05:04,869
-Saran FTC adalah kebalikan dari keinginan Daniel.
+00:04:38,009 --> 00:04:40,886
+Ibu sudah membatalkan tiga hari Minggu berturut-turut.
 
 91
-00:05:04,869 --> 00:05:06,258
-Bicaralah dengan orang yang Anda percayai.
+00:04:41,306 --> 00:04:43,670
+Selamat ulang tahun, Bu. Kami menunggu Ibu.
 
 92
-00:05:06,638 --> 00:05:09,532
-Pada 2025, FBI menerima lebih dari 23.000
+00:04:44,170 --> 00:04:46,088
+Lilin di atas kue meleleh.
 
 93
-00:05:09,532 --> 00:05:13,243
-pengaduan penipuan kepercayaan dan asmara.
+00:04:46,088 --> 00:04:49,022
+Wajah Ruth diterangi ponselnya, bukan lilin.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo terus bertanya kenapa kita tak bisa ke rumah Nenek.
+00:04:49,362 --> 00:04:52,442
+Ketika tabungannya habis, platform menawarkan pinjaman,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, ini Joan.
+00:04:52,442 --> 00:04:54,068
+agar ia bisa berinvestasi lebih banyak lagi.
 
 96
-00:05:37,977 --> 00:05:38,919
-Aku masih di sini.
+00:04:54,068 --> 00:04:56,044
+FBI menggambarkan langkah yang persis sama.
 
 97
-00:05:38,919 --> 00:05:39,422
-Telepon aku.
+00:04:56,384 --> 00:04:59,564
+Setiap dolar yang ia kirim masuk ke dompet yang dikendalikan penipu.
 
 98
-00:05:49,922 --> 00:05:53,138
-Saat korban mencoba menarik uangnya, kata FBI,
+00:04:59,564 --> 00:05:02,214
+Saldo di layar hanyalah gambar, bukan uang.
 
 99
-00:05:53,138 --> 00:05:55,535
-mereka disuruh membayar pajak dan biaya lebih dulu.
+00:05:02,554 --> 00:05:04,471
+Dan perhatikan pertanyaan dari bank.
 
 100
-00:05:55,915 --> 00:05:56,437
-Mereka membayar.
+00:05:04,471 --> 00:05:05,783
+Itu pertanyaan yang tepat.
 
 101
-00:05:56,437 --> 00:05:57,828
-Saldonya tak pernah bergerak.
+00:05:05,783 --> 00:05:07,852
+Ruth sudah berada di sisi seberangnya.
 
 102
-00:05:57,828 --> 00:06:00,146
-Lalu para penipu bisa begitu saja menghilang.
+00:05:10,492 --> 00:05:11,979
+Bu, dia tidak nyata.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth menjual rumah yang ia tinggali selama 30 tahun.
+00:05:11,979 --> 00:05:14,718
+Foto itu milik orang lain.
 
 104
-00:06:03,211 --> 00:06:04,833
-Biayanya diambil dari hasil penjualan itu.
+00:05:15,138 --> 00:05:16,848
+Kalian tidak mengenalnya seperti aku.
 
 105
-00:06:29,263 --> 00:06:30,060
-Ibu, tolong.
+00:05:17,618 --> 00:05:20,876
+Mereka tidak mau kamu bahagia, Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-Jangan kirim apa-apa lagi.
+00:05:20,876 --> 00:05:22,162
+Hanya aku yang melihatmu.
 
 107
-00:06:32,420 --> 00:06:34,092
-Leo mulai sekolah hari Senin.
+00:05:22,582 --> 00:05:24,602
+Ruth, aku akan menelepon polisi.
 
 108
-00:06:34,092 --> 00:06:35,227
-Ia membuatkan kartu untuk Ibu.
+00:05:25,022 --> 00:05:25,809
+Tolong pergi.
 
 109
-00:06:35,827 --> 00:06:37,633
-Lalu datang gelombang kedua.
+00:05:26,309 --> 00:05:28,080
+Joan pergi. Pintu tertutup.
 
 110
-00:06:37,633 --> 00:06:40,314
-FBI memperingatkan bahwa korban diincar lagi
+00:05:28,080 --> 00:05:30,645
+Dan persahabatan seumur hidup pun hening.
 
 111
-00:06:40,314 --> 00:06:43,984
-oleh layanan pemulihan palsu yang menjanjikan uangnya kembali,
+00:05:31,065 --> 00:05:32,810
+Bu, angkat. Tolong angkat.
 
 112
-00:06:43,984 --> 00:06:44,975
-dengan satu biaya lagi.
+00:05:33,230 --> 00:05:34,998
+Pesta Leo hari Sabtu.
 
 113
-00:06:45,355 --> 00:06:45,850
-Pada 2025,
+00:05:34,998 --> 00:05:36,570
+Dia terus menanyakan Ibu.
 
 114
-00:06:45,850 --> 00:06:50,857
-lebih dari satu juta pengaduan masuk ke Internet Crime Complaint Center milik FBI.
+00:05:37,070 --> 00:05:40,188
+Kini, orang-orang yang menyayanginya terdengar seperti musuh.
 
 115
-00:06:51,237 --> 00:06:56,035
-Orang berusia di atas 60 melaporkan kerugian lebih dari 7,5 miliar dolar.
+00:05:40,528 --> 00:05:42,636
+Itu bukan kelemahan. Itu memang dirancang begitu.
 
 116
-00:06:56,035 --> 00:06:58,789
-Rata-rata sekitar 38.500 dolar per orang.
+00:05:42,636 --> 00:05:44,515
+Satu suara selalu ada setiap pagi,
 
 117
-00:07:02,419 --> 00:07:04,094
-Kami menemukan Ibu.
+00:05:44,515 --> 00:05:48,275
+dan orang yang bertanya hal sulit mulai terasa seperti ancaman.
 
 118
-00:07:09,444 --> 00:07:10,164
-Maafkan aku.
+00:05:48,615 --> 00:05:51,501
+Nasihat FTC adalah kebalikan dari keinginan Daniel.
 
 119
-00:07:10,864 --> 00:07:11,334
-Tidak perlu.
+00:05:51,501 --> 00:05:52,891
+Bicaralah dengan orang yang Anda percayai.
 
 120
-00:07:11,334 --> 00:07:12,743
-Ibu pulang bersama kami.
+00:05:53,231 --> 00:05:59,836
+Pada 2025, FBI menerima lebih dari 23,000 pengaduan tentang penipuan kepercayaan dan asmara.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth bukan satu orang perempuan.
+00:06:02,826 --> 00:06:04,759
+Langkah terakhir, cintaku.
 
 122
-00:07:34,636 --> 00:07:36,113
-Ia ribuan perempuan.
+00:06:04,759 --> 00:06:09,642
+Bayar biaya pencairan, dan 2 juta itu milikmu.
 
 123
-00:07:36,493 --> 00:07:40,011
-Jika seseorang yang tak pernah Anda temui mengajari Anda berinvestasi,
+00:06:09,642 --> 00:06:11,372
+Lalu aku pulang.
 
 124
-00:07:40,011 --> 00:07:40,314
-berhentilah.
+00:06:11,872 --> 00:06:14,236
+Untuk membayarnya, Ruth menjual rumahnya.
 
 125
-00:07:40,314 --> 00:07:42,134
-Dan teleponlah orang yang benar-benar Anda kenal.
+00:06:14,576 --> 00:06:17,102
+Ia mencoba menarik uangnya.
 
 126
-00:07:42,514 --> 00:07:46,036
-Jika ini sudah terjadi pada Anda, atau pada orang yang Anda sayangi,
+00:06:17,102 --> 00:06:20,813
+Aplikasinya minta pajak 20 persen dulu. $96,000.
 
 127
-00:07:46,036 --> 00:07:47,311
-laporkan di ic3.gov.
+00:06:21,233 --> 00:06:24,082
+Leo terus bertanya kenapa kita tidak bisa ke rumah Nenek.
 
 128
-00:07:47,311 --> 00:07:48,343
-Dan ceritakan kepada seseorang.
+00:06:24,502 --> 00:06:26,952
+Ruth, ini Joan. Aku masih di sini. Teleponlah aku.
 
 129
-00:07:48,343 --> 00:07:49,679
-Di situlah semuanya berhenti.
+00:06:27,452 --> 00:06:29,522
+Ia menandatangani dokumen di atas lututnya.
 
 130
-00:07:50,059 --> 00:07:51,298
+00:06:29,522 --> 00:06:31,592
+Penanya berhenti, hanya sesaat.
+
+131
+00:06:31,592 --> 00:06:32,533
+Lalu ia menandatangani.
+
+132
+00:06:32,873 --> 00:06:34,668
+Petugas pindahan mengangkut semuanya.
+
+133
+00:06:34,668 --> 00:06:36,126
+Hanya kursinya yang tersisa.
+
+134
+00:06:36,466 --> 00:06:38,863
+Ketika korban mencoba menarik uangnya,
+
+135
+00:06:38,863 --> 00:06:42,079
+kata FBI, mereka disuruh membayar pajak dan biaya lebih dulu.
+
+136
+00:06:42,419 --> 00:06:44,363
+Mereka membayar. Saldonya tak pernah bergerak.
+
+137
+00:06:44,363 --> 00:06:46,650
+Lalu para penipu bisa begitu saja menghilang.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth menjual rumah yang ia tinggali selama 30 tahun.
+
+139
+00:06:49,675 --> 00:06:51,297
+Biayanya diambil dari hasil penjualan.
+
+140
+00:06:54,017 --> 00:06:56,512
+Sebuah flat sewaan kecil. Kursi yang sama.
+
+141
+00:06:56,512 --> 00:07:00,287
+Di ulang tahunnya yang ke-67, jendelanya menghadap tembok bata.
+
+142
+00:07:00,627 --> 00:07:01,805
+Ia menulis kepada Daniel.
+
+143
+00:07:01,805 --> 00:07:03,545
+Pesannya tidak terkirim.
+
+144
+00:07:03,545 --> 00:07:05,172
+Akunnya sudah tidak ada.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel? Daniel, tolong. Tolong jawab aku.
+
+146
+00:07:09,243 --> 00:07:11,086
+Tiga hari kemudian, pesan baru.
+
+147
+00:07:11,086 --> 00:07:13,793
+Sebuah unit pemulihan mengaku bisa mengembalikan uangnya.
+
+148
+00:07:13,793 --> 00:07:14,714
+Dengan biaya kecil.
+
+149
+00:07:15,134 --> 00:07:17,591
+Bu, tolong. Jangan kirim apa-apa lagi.
+
+150
+00:07:18,011 --> 00:07:19,587
+Ibu malu sekali, Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Leo mulai sekolah hari Senin. Dia membuatkan kartu untuk Ibu.
+
+152
+00:07:23,314 --> 00:07:25,120
+Lalu datanglah gelombang kedua.
+
+153
+00:07:25,120 --> 00:07:27,801
+FBI memperingatkan bahwa korban diincar lagi,
+
+154
+00:07:27,801 --> 00:07:31,471
+oleh jasa pemulihan palsu yang berjanji mengembalikan uang,
+
+155
+00:07:31,471 --> 00:07:32,462
+dengan satu biaya lagi.
+
+156
+00:07:32,802 --> 00:07:38,304
+Pada 2025, lebih dari satu juta pengaduan masuk ke Pusat Pengaduan Kejahatan Internet FBI.
+
+157
+00:07:38,644 --> 00:07:43,442
+Orang berusia di atas 60 melaporkan kerugian lebih dari $7.5 miliar.
+
+158
+00:07:43,442 --> 00:07:46,196
+Rata-rata sekitar $38,500 per orang.
+
+159
+00:07:48,836 --> 00:07:50,511
+Kami menemukan Ibu.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo memanjat ke sandaran kursinya, seperti dulu.
+
+161
+00:07:54,720 --> 00:07:55,439
+Maafkan Ibu.
+
+162
+00:07:55,859 --> 00:07:57,738
+Tidak usah. Ibu pulang bersama kami.
+
+163
+00:07:58,158 --> 00:07:59,927
+Ibu kehilangan segalanya, Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Ibu tidak kehilangan kami, Bu.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth menelungkupkan ponselnya.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo menggenggam tangannya.
+
+167
+00:08:06,388 --> 00:08:09,840
+Di layar, angkanya sama seperti selalu.
+
+168
+00:08:09,840 --> 00:08:10,154
+Nol.
+
+169
+00:08:10,494 --> 00:08:15,444
+Pada 2025, warga Amerika melaporkan kerugian $929 juta akibat penipuan asmara.
+
+170
+00:08:15,444 --> 00:08:19,176
+Dan itu hanya kerugian yang dilaporkan.
+
+171
+00:08:19,516 --> 00:08:23,610
+$584 juta di antaranya diderita orang berusia di atas 60.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth bukan satu orang perempuan. Ia ribuan perempuan.
+
+173
+00:08:27,061 --> 00:08:30,901
+Jika seseorang yang belum pernah Anda temui mengajari Anda berinvestasi, berhentilah.
+
+174
+00:08:30,901 --> 00:08:32,701
+Dan telepon seseorang yang Anda kenal.
+
+175
+00:08:33,041 --> 00:08:37,818
+Jika ini sudah terjadi pada Anda, atau orang yang Anda sayangi, laporkan di ic3.gov.
+
+176
+00:08:37,818 --> 00:08:40,206
+Dan ceritakan kepada seseorang. Di situlah semuanya berhenti.
+
+177
+00:08:40,546 --> 00:08:41,786
 Ini Siphon Files.

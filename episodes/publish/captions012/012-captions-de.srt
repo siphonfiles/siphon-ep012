@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Mama?
+00:00:01,950 --> 00:00:03,446
+Mama? Mama, ich bin's.
 
 2
-00:00:02,302 --> 00:00:03,446
-Mama, ich bin's.
+00:00:03,866 --> 00:00:06,068
+Mama, bitte. Mach die Tür auf.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth hat nie beschlossen, ihr Geld wegzugeben.
+00:00:06,568 --> 00:00:09,336
+Drinnen leuchtet das Handy auf der Sessellehne noch.
 
 4
-00:00:10,372 --> 00:00:11,549
-Ein Mann hat sie darum gebeten.
+00:00:09,336 --> 00:00:11,052
+Der Kontostand zeigt null.
 
 5
-00:00:11,549 --> 00:00:12,601
-Es hat ihn nie gegeben.
+00:00:11,392 --> 00:00:13,836
+Ruth hat nie beschlossen, ihr Geld wegzugeben.
 
 6
-00:00:12,981 --> 00:00:15,868
-So verschwanden sieben Jahre ihres Lebens in einem einzigen Handy.
+00:00:13,836 --> 00:00:16,097
+Ein Mann hat sie darum gebeten. Es gab ihn nie.
 
 7
-00:00:23,748 --> 00:00:24,954
-Wir gehen Jahr für Jahr vor,
+00:00:16,437 --> 00:00:19,324
+So landeten sieben Jahre ihres Lebens in einem einzigen Handy.
 
 8
-00:00:24,954 --> 00:00:27,256
-von der ersten Nachricht bis zum letzten Dollar.
+00:00:22,174 --> 00:00:23,913
+Das ist eine zusammengesetzte Geschichte.
 
 9
-00:00:27,256 --> 00:00:28,242
-Und bei jedem Schritt
+00:00:23,913 --> 00:00:28,126
+Jeder Schritt folgt Betrugsfällen, die dem FBI und der FTC gemeldet wurden.
 
 10
-00:00:28,242 --> 00:00:31,092
-zeige ich, was laut FBI wirklich passiert.
+00:00:28,466 --> 00:00:31,976
+Wir gehen Jahr für Jahr vor, von der ersten Nachricht bis zum letzten Dollar.
 
 11
-00:00:34,722 --> 00:00:36,076
-Du bist nicht allein, Mama.
+00:00:31,976 --> 00:00:35,810
+Und bei jedem Schritt zeige ich, was laut FBI wirklich passiert.
 
 12
-00:00:36,076 --> 00:00:37,061
-Ruf mich jederzeit an.
+00:00:38,450 --> 00:00:40,789
+Du bist nicht allein, Mama. Ruf mich jederzeit an.
 
 13
-00:00:42,611 --> 00:00:45,329
-Komm am Donnerstag in den Buchclub, Ruth.
+00:00:41,209 --> 00:00:43,904
+Ich weiß, Schatz. Mir geht's gut. Wirklich.
 
 14
-00:00:45,329 --> 00:00:45,858
-Bitte.
+00:00:44,324 --> 00:00:45,682
+34 Jahre, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-Das FBI nennt das Vertrauens- oder Liebesbetrug.
+00:00:45,682 --> 00:00:48,317
+Und ich koche immer noch zwei Tassen Tee.
 
 16
-00:01:04,994 --> 00:01:06,988
-Man glaubt, in einer Beziehung zu sein,
+00:00:48,737 --> 00:00:51,984
+Komm am Donnerstag zum Buchclub, Ruth. Bitte.
 
 17
-00:01:06,988 --> 00:01:09,035
-und wird dazu gebracht, Geld zu schicken.
+00:00:52,404 --> 00:00:54,049
+Vielleicht nächste Woche, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-Der erste Kontakt ist oft eine SMS, eine Nachricht in sozialen Medien
+00:00:54,549 --> 00:00:58,501
+Dann, an einem Dienstagabend, kommt eine Nachricht von einer unbekannten Nummer.
 
 19
-00:01:12,540 --> 00:01:13,402
-oder eine Dating-App.
+00:00:59,271 --> 00:01:02,134
+Hi Linda! Bleibt's bei Sonntag?
 
 20
-00:01:13,402 --> 00:01:15,934
-Dann wandert der Chat in eine private Messenger-App,
+00:01:02,554 --> 00:01:04,003
+Falsch verbunden, mein Lieber.
 
 21
-00:01:15,934 --> 00:01:17,496
-wo niemand sonst ihn sehen kann.
+00:01:04,773 --> 00:01:10,455
+Oh, Entschuldigung! Sie klingen aber nett. Ich bin Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth war 34 Jahre lang verheiratet.
+00:01:10,955 --> 00:01:12,908
+Sie antwortet. Er antwortet zurück.
 
 23
-00:01:19,960 --> 00:01:22,579
-Sie hatte nie eine Dating-App benutzt.
+00:01:12,908 --> 00:01:16,880
+Um 1:14 Uhr nachts lächelt Ruth immer noch ihr Handy an.
 
 24
-00:01:22,579 --> 00:01:23,770
-Sie brauchte keine.
+00:01:17,220 --> 00:01:19,785
+Das FBI nennt das Vertrauens- oder Liebesbetrug.
 
 25
-00:01:23,770 --> 00:01:25,080
-Die Nachricht hat sie gefunden.
+00:01:19,785 --> 00:01:23,846
+Man glaubt, in einer Beziehung zu sein, und wird dazu gebracht, Geld zu schicken.
 
 26
-00:01:28,710 --> 00:01:30,632
-Wer bringt dich so zum Lächeln?
+00:01:24,186 --> 00:01:28,174
+Der erste Kontakt ist oft eine SMS, eine Nachricht in sozialen Medien oder eine Dating-App.
 
 27
-00:01:31,332 --> 00:01:32,224
-Nur ein Freund.
+00:01:28,174 --> 00:01:32,268
+Dann wechselt der Chat in eine private Messenger-App, wo niemand sonst mitliest.
 
 28
-00:01:32,924 --> 00:01:34,649
-Hast du ihn je getroffen, Mama?
+00:01:32,608 --> 00:01:34,674
+Ruth war 34 Jahre verheiratet gewesen.
 
 29
-00:01:46,449 --> 00:01:48,841
-Dieses Jahr feiern wir Weihnachten per Video, Mama.
+00:01:34,674 --> 00:01:37,272
+Sie hatte noch nie eine Dating-App benutzt.
 
 30
-00:01:49,541 --> 00:01:50,296
-Es wird ein Junge, Mama!
+00:01:37,272 --> 00:01:39,811
+Das musste sie auch nicht. Die Nachricht hat sie gefunden.
 
 31
-00:01:50,296 --> 00:01:51,664
-Du wirst Oma!
+00:01:42,451 --> 00:01:44,373
+Wer bringt dich so zum Lächeln?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel sagte, er sei Ingenieur auf einer Bohrinsel.
+00:01:44,793 --> 00:01:45,686
+Nur ein Freund.
 
 33
-00:01:59,390 --> 00:02:01,536
-Weit weg, immer beschäftigt, nie vor der Kamera.
+00:01:46,106 --> 00:01:47,831
+Hast du ihn schon mal getroffen, Mama?
 
 34
-00:02:01,916 --> 00:02:03,667
-Die FTC nennt genau diese Geschichte.
+00:01:48,251 --> 00:01:50,831
+Noch nicht. Er arbeitet so weit weg.
 
 35
-00:02:03,667 --> 00:02:06,096
-Betrüger sagen, sie arbeiten auf einer Bohrinsel
+00:01:51,331 --> 00:01:54,625
+Jedes Mal, wenn sie sein Gesicht sehen will, geht etwas schief.
 
 36
-00:02:06,096 --> 00:02:07,170
-oder beim Militär.
+00:01:55,395 --> 00:01:59,145
+Die Kamera ist kaputt, Liebling.
 
 37
-00:02:07,170 --> 00:02:09,599
-Und sie sagen, sie können dich nicht persönlich treffen.
+00:01:59,145 --> 00:02:04,183
+Der Empfang hier auf der Plattform ist furchtbar.
 
 38
-00:02:09,979 --> 00:02:11,275
-Das ist das erste Warnzeichen.
+00:02:04,683 --> 00:02:06,626
+Stattdessen schickt er Fotos.
 
 39
-00:02:11,275 --> 00:02:13,807
-Er kann sich nie treffen und nie vor die Kamera.
+00:02:07,396 --> 00:02:11,552
+Noch zwei Monate auf der Plattform, Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Es gibt immer einen Grund.
+00:02:11,552 --> 00:02:13,441
+Dann gehöre ich dir.
 
 41
-00:02:15,600 --> 00:02:17,600
-Monatelang verlangte Daniel nichts.
+00:02:13,861 --> 00:02:16,254
+Dieses Jahr feiern wir Weihnachten per Video, Mama.
 
 42
-00:02:17,600 --> 00:02:18,520
-Er hörte nur zu.
+00:02:16,674 --> 00:02:18,797
+Es wird ein Junge, Mama! Du wirst Oma!
 
 43
-00:02:18,520 --> 00:02:19,655
-Jeden einzelnen Morgen.
+00:02:19,217 --> 00:02:22,798
+Ein Enkel! Ach, Claire, wie wunderbar!
 
 44
-00:02:20,035 --> 00:02:23,261
-Das FBI nennt diese Art von Betrug eine raffinierte,
+00:02:23,298 --> 00:02:25,550
+Eine Sekunde lang ist sie nur Großmutter.
 
 45
-00:02:23,261 --> 00:02:24,249
-langfristige Masche.
+00:02:25,550 --> 00:02:28,607
+Dann piept das Handy, und ihr Blick geht zurück zum Bildschirm.
 
 46
-00:02:24,249 --> 00:02:25,763
-Langfristig ist genau der Punkt.
+00:02:28,947 --> 00:02:31,423
+Daniel sagte, er sei Ingenieur auf einer Ölbohrinsel.
 
 47
-00:02:25,763 --> 00:02:28,726
-Vertrauen braucht Zeit, und davon haben sie genug.
+00:02:31,423 --> 00:02:33,569
+Weit weg, immer beschäftigt, nie vor der Kamera.
 
 48
-00:02:32,356 --> 00:02:33,574
-Mama, das ist Leo.
+00:02:33,909 --> 00:02:35,647
+Die FTC nennt genau diese Geschichte.
 
 49
-00:02:55,074 --> 00:02:55,580
-40 %?
+00:02:35,647 --> 00:02:39,181
+Betrüger sagen, sie arbeiten auf einer Ölbohrinsel oder beim Militär.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, nichts bringt 40 %.
+00:02:39,181 --> 00:02:41,592
+Und sie sagen, sie können dich nicht persönlich treffen.
 
 51
-00:02:59,192 --> 00:03:00,695
-Leo hat heute sein erstes Wort gesagt.
+00:02:41,932 --> 00:02:43,228
+Das ist das erste Warnzeichen.
 
 52
-00:03:00,695 --> 00:03:01,948
-Du hättest es hören sollen.
+00:02:43,228 --> 00:02:45,760
+Er kann sich nie treffen und nie vor die Kamera.
 
 53
-00:03:02,548 --> 00:03:03,491
-Das ist die Wende.
+00:02:45,760 --> 00:02:47,173
+Es gibt immer einen Grund.
 
 54
-00:03:03,491 --> 00:03:06,484
-Laut FBI geben sich diese Betrüger als Insider aus
+00:02:47,513 --> 00:02:49,487
+Monatelang verlangte Daniel nichts.
 
 55
-00:03:06,484 --> 00:03:09,201
-und zeigen ihren Opfern Gewinne, die es nicht gibt.
+00:02:49,487 --> 00:02:51,568
+Er hörte nur zu. Jeden einzelnen Morgen.
 
 56
-00:03:09,581 --> 00:03:15,289
-Die FTC warnt, dass ein Liebesbetrüger sogar anbieten kann, dir beim Einstieg in Kryptowährungen zu helfen.
+00:02:52,338 --> 00:02:55,416
+Guten Morgen, meine Schöne. Hast du gut geschlafen?
 
 57
-00:03:15,669 --> 00:03:16,745
-Die Zahlen steigen.
+00:02:55,916 --> 00:03:00,163
+Das FBI nennt diese Art von Betrug raffiniert und langfristig angelegt.
 
 58
-00:03:16,745 --> 00:03:18,777
-Aber sie existieren nur auf dem Bildschirm.
+00:03:00,163 --> 00:03:01,666
+Langfristig ist genau der Punkt.
 
 59
-00:03:19,157 --> 00:03:19,812
-2025
+00:03:01,666 --> 00:03:04,607
+Vertrauen braucht Zeit, und davon haben sie genug.
 
 60
-00:03:19,812 --> 00:03:24,475
-war Anlagebetrug das teuerste Delikt, das das FBI erfasste.
+00:03:07,247 --> 00:03:08,465
+Mama, das ist Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-8,6 Milliarden Dollar gemeldete Verluste.
+00:03:08,885 --> 00:03:12,410
+Ach, schau ihn dir an. Hallo, Leo. Hallo, mein Schatz.
 
 62
-00:03:30,723 --> 00:03:34,844
-Frau Hale, bittet Sie jemand, dieses Geld zu überweisen?
+00:03:12,910 --> 00:03:15,333
+Zum ersten Mal hält sie ihren Enkel im Arm.
 
 63
-00:03:35,544 --> 00:03:35,888
-Nein.
+00:03:15,333 --> 00:03:17,601
+Und in der anderen Hand vibriert das Handy.
 
 64
-00:03:35,888 --> 00:03:37,033
-Es ist meins.
+00:03:18,371 --> 00:03:21,326
+Mein Onkel betreibt eine Trading-App.
 
 65
-00:03:37,733 --> 00:03:39,549
-Mama, Leo will mit dir spielen!
+00:03:21,326 --> 00:03:24,387
+Ich habe diesen Monat 40 Prozent gemacht.
 
 66
-00:03:51,149 --> 00:03:54,025
-Du hast uns drei Sonntage hintereinander abgesagt.
+00:03:25,157 --> 00:03:29,141
+Soll ich's dir zeigen? Fang mit tausend an.
 
 67
-00:03:54,725 --> 00:03:55,970
-Alles Gute zum Geburtstag, Mama.
+00:03:29,561 --> 00:03:31,235
+Nur tausend. Nur zum Ausprobieren.
 
 68
-00:03:55,970 --> 00:03:57,090
-Wir haben auf dich gewartet.
+00:03:31,735 --> 00:03:36,343
+Eine Woche später zeigt die App $1,412. Es funktioniert.
 
 69
-00:04:02,540 --> 00:04:05,619
-Wenn die Ersparnisse aufgebraucht sind, bietet die Plattform einen Kredit an,
+00:03:36,343 --> 00:03:37,879
+So scheint es jedenfalls.
 
 70
-00:04:05,619 --> 00:04:07,246
-damit sie noch mehr investieren kann.
+00:03:38,299 --> 00:03:41,717
+40 Prozent? Ruth, nichts bringt 40 Prozent.
 
 71
-00:04:07,246 --> 00:04:09,221
-Das FBI beschreibt genau diesen Schritt.
+00:03:42,137 --> 00:03:43,131
+Es ist echt, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Jeder Dollar, den sie schickt, landet in Wallets der Betrüger.
+00:03:43,131 --> 00:03:45,553
+Ich sehe es doch da auf dem Bildschirm.
 
 73
-00:04:12,782 --> 00:04:15,432
-Der Kontostand auf dem Bildschirm ist ein Bild, kein Geld.
+00:03:45,973 --> 00:03:47,476
+Leo hat heute sein erstes Wort gesagt.
 
 74
-00:04:15,812 --> 00:04:17,729
-Und achte auf die Frage der Bank.
+00:03:47,476 --> 00:03:48,729
+Das hättest du hören sollen.
 
 75
-00:04:17,729 --> 00:04:19,041
-Es war die richtige Frage.
+00:03:49,229 --> 00:03:50,172
+Das ist die Wende.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth war schon auf der anderen Seite.
+00:03:50,172 --> 00:03:53,165
+Laut FBI geben sich diese Betrüger als Insider aus,
 
 77
-00:04:24,740 --> 00:04:26,227
-Mama, er ist nicht echt.
+00:03:53,165 --> 00:03:55,882
+und zeigen ihren Opfern Gewinne, die es nicht gibt.
 
 78
-00:04:26,227 --> 00:04:28,966
-Das Foto gehört jemand anderem.
+00:03:56,222 --> 00:04:01,930
+Die FTC warnt, dass ein Liebesbetrüger sogar anbieten kann, dir beim Einstieg in Krypto-Investments zu helfen.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, ich rufe die Polizei.
+00:04:02,270 --> 00:04:03,346
+Die Zahlen steigen.
 
 80
-00:04:38,036 --> 00:04:38,822
-Bitte geh.
+00:04:03,346 --> 00:04:05,378
+Aber sie existieren nur auf dem Bildschirm.
 
 81
-00:04:43,972 --> 00:04:44,782
-Mama, geh ran.
+00:04:05,718 --> 00:04:11,063
+2025 war Anlagebetrug das teuerste Verbrechen, das das FBI erfasste.
 
 82
-00:04:44,782 --> 00:04:45,717
-Bitte geh ran.
+00:04:11,063 --> 00:04:13,654
+$8.6 Milliarden gemeldete Verluste.
 
 83
-00:04:46,417 --> 00:04:48,186
-Leos Party ist am Samstag.
+00:04:16,294 --> 00:04:20,415
+Frau Hale, verlangt jemand von Ihnen, dieses Geld zu überweisen?
 
 84
-00:04:48,186 --> 00:04:49,758
-Er fragt ständig nach dir.
+00:04:20,835 --> 00:04:22,324
+Nein. Es ist meins.
 
 85
-00:04:50,358 --> 00:04:53,476
-Inzwischen klingen die Menschen, die sie lieben, wie der Feind.
+00:04:22,744 --> 00:04:24,560
+Mama, Leo will mit dir spielen!
 
 86
-00:04:53,856 --> 00:04:55,004
-Das ist keine Schwäche.
+00:04:24,980 --> 00:04:26,861
+Heute nicht, Schatz. Ich hab zu tun.
 
 87
-00:04:55,004 --> 00:04:55,922
-Es ist so gewollt.
+00:04:27,361 --> 00:04:29,804
+Der Kontostand erreicht $186,000.
 
 88
-00:04:55,922 --> 00:04:57,816
-Eine einzige Stimme ist jeden Morgen da,
+00:04:29,804 --> 00:04:32,415
+Dann bietet die App ihr einen Kredit an.
 
 89
-00:04:57,816 --> 00:05:01,603
-und wer unbequeme Fragen stellt, wirkt plötzlich wie eine Bedrohung.
+00:04:33,185 --> 00:04:37,589
+Wir sind so nah dran, meine Liebe. Unser Haus am Meer.
 
 90
-00:05:01,983 --> 00:05:04,869
-Der Rat der FTC ist das Gegenteil von dem, was Daniel will.
+00:04:38,009 --> 00:04:40,886
+Du hast uns drei Sonntage hintereinander abgesagt.
 
 91
-00:05:04,869 --> 00:05:06,258
-Sprich mit jemandem, dem du vertraust.
+00:04:41,306 --> 00:04:43,670
+Alles Gute zum Geburtstag, Mama. Wir haben auf dich gewartet.
 
 92
-00:05:06,638 --> 00:05:09,532
-2025 gingen beim FBI über 23.000
+00:04:44,170 --> 00:04:46,088
+Die Kerzen auf dem Kuchen brennen herunter.
 
 93
-00:05:09,532 --> 00:05:13,243
-Beschwerden über Vertrauens- und Liebesbetrug ein.
+00:04:46,088 --> 00:04:49,022
+Ruths Gesicht leuchtet im Licht des Handys, nicht der Kerzen.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo fragt immer, warum wir nicht zu Omas Haus können.
+00:04:49,362 --> 00:04:52,442
+Als die Ersparnisse aufgebraucht sind, bietet die Plattform einen Kredit an,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, hier ist Joan.
+00:04:52,442 --> 00:04:54,068
+damit sie noch mehr investieren kann.
 
 96
-00:05:37,977 --> 00:05:38,919
-Ich bin noch da.
+00:04:54,068 --> 00:04:56,044
+Das FBI beschreibt genau diesen Schachzug.
 
 97
-00:05:38,919 --> 00:05:39,422
-Ruf mich an.
+00:04:56,384 --> 00:04:59,564
+Jeder Dollar, den sie schickt, landet in Wallets, die die Betrüger kontrollieren.
 
 98
-00:05:49,922 --> 00:05:53,138
-Wenn Opfer ihr Geld abheben wollen, so das FBI,
+00:04:59,564 --> 00:05:02,214
+Der Kontostand auf dem Bildschirm ist ein Bild, kein Geld.
 
 99
-00:05:53,138 --> 00:05:55,535
-sollen sie zuerst Steuern und Gebühren zahlen.
+00:05:02,554 --> 00:05:04,471
+Und achte auf die Frage der Bank.
 
 100
-00:05:55,915 --> 00:05:56,437
-Sie zahlen.
+00:05:04,471 --> 00:05:05,783
+Es war die richtige Frage.
 
 101
-00:05:56,437 --> 00:05:57,828
-Der Kontostand bewegt sich nie.
+00:05:05,783 --> 00:05:07,852
+Ruth war schon auf der anderen Seite.
 
 102
-00:05:57,828 --> 00:06:00,146
-Und dann können die Betrüger einfach verschwinden.
+00:05:10,492 --> 00:05:11,979
+Mama, er ist nicht echt.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth verkaufte das Haus, in dem sie 30 Jahre gelebt hatte.
+00:05:11,979 --> 00:05:14,718
+Das Foto gehört jemand anderem.
 
 104
-00:06:03,211 --> 00:06:04,833
-Die Gebühr kam aus dem Verkauf.
+00:05:15,138 --> 00:05:16,848
+Ihr kennt ihn nicht so wie ich.
 
 105
-00:06:29,263 --> 00:06:30,060
-Mama, bitte.
+00:05:17,618 --> 00:05:20,876
+Sie wollen nicht, dass du glücklich bist, Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-Schick nichts mehr.
+00:05:20,876 --> 00:05:22,162
+Nur ich sehe dich.
 
 107
-00:06:32,420 --> 00:06:34,092
-Leo kommt am Montag in die Schule.
+00:05:22,582 --> 00:05:24,602
+Ruth, ich rufe die Polizei.
 
 108
-00:06:34,092 --> 00:06:35,227
-Er hat dir eine Karte gemacht.
+00:05:25,022 --> 00:05:25,809
+Bitte geh.
 
 109
-00:06:35,827 --> 00:06:37,633
-Und dann kommt die zweite Welle.
+00:05:26,309 --> 00:05:28,080
+Joan geht. Die Tür fällt zu.
 
 110
-00:06:37,633 --> 00:06:40,314
-Das FBI warnt, dass Opfer erneut ins Visier geraten,
+00:05:28,080 --> 00:05:30,645
+Und eine Freundschaft fürs Leben verstummt.
 
 111
-00:06:40,314 --> 00:06:43,984
-durch falsche Rückholdienste, die versprechen, das Geld zurückzuholen,
+00:05:31,065 --> 00:05:32,810
+Mama, geh ran. Bitte geh ran.
 
 112
-00:06:43,984 --> 00:06:44,975
-gegen eine weitere Gebühr.
+00:05:33,230 --> 00:05:34,998
+Leos Party ist am Samstag.
 
 113
-00:06:45,355 --> 00:06:45,850
-2025
+00:05:34,998 --> 00:05:36,570
+Er fragt ständig nach dir.
 
 114
-00:06:45,850 --> 00:06:50,857
-gingen über eine Million Beschwerden beim Internet Crime Complaint Center des FBI ein.
+00:05:37,070 --> 00:05:40,188
+Inzwischen klingen die Menschen, die sie lieben, wie der Feind.
 
 115
-00:06:51,237 --> 00:06:56,035
-Menschen über 60 meldeten Verluste von über 7,5 Milliarden Dollar.
+00:05:40,528 --> 00:05:42,636
+Das ist keine Schwäche. Das ist der Plan.
 
 116
-00:06:56,035 --> 00:06:58,789
-Im Schnitt etwa 38.500 Dollar pro Person.
+00:05:42,636 --> 00:05:44,515
+Eine Stimme ist jeden Morgen da,
 
 117
-00:07:02,419 --> 00:07:04,094
-Wir haben dich gefunden, Mama.
+00:05:44,515 --> 00:05:48,275
+und wer unbequeme Fragen stellt, wirkt plötzlich wie eine Bedrohung.
 
 118
-00:07:09,444 --> 00:07:10,164
-Es tut mir leid.
+00:05:48,615 --> 00:05:51,501
+Der Rat der FTC ist das Gegenteil von dem, was Daniel will.
 
 119
-00:07:10,864 --> 00:07:11,334
-Muss es nicht.
+00:05:51,501 --> 00:05:52,891
+Sprich mit jemandem, dem du vertraust.
 
 120
-00:07:11,334 --> 00:07:12,743
-Du kommst mit uns nach Hause.
+00:05:53,231 --> 00:05:59,836
+2025 erhielt das FBI mehr als 23,000 Beschwerden über Vertrauens- und Liebesbetrug.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth ist nicht eine Frau.
+00:06:02,826 --> 00:06:04,759
+Letzter Schritt, meine Liebe.
 
 122
-00:07:34,636 --> 00:07:36,113
-Sie ist Tausende.
+00:06:04,759 --> 00:06:09,642
+Zahl die Freigabegebühr, und die 2 Millionen gehören dir.
 
 123
-00:07:36,493 --> 00:07:40,011
-Wenn jemand, den du nie getroffen hast, dir beibringt zu investieren,
+00:06:09,642 --> 00:06:11,372
+Dann komme ich nach Hause.
 
 124
-00:07:40,011 --> 00:07:40,314
-hör auf.
+00:06:11,872 --> 00:06:14,236
+Um sie zu bezahlen, verkauft Ruth ihr Haus.
 
 125
-00:07:40,314 --> 00:07:42,134
-Und ruf jemanden an, den du wirklich kennst.
+00:06:14,576 --> 00:06:17,102
+Sie versucht, ihr Geld abzuheben.
 
 126
-00:07:42,514 --> 00:07:46,036
-Wenn es dir oder jemandem, den du liebst, schon passiert ist,
+00:06:17,102 --> 00:06:20,813
+Die App will zuerst 20 Prozent Steuern. $96,000.
 
 127
-00:07:46,036 --> 00:07:47,311
-melde es auf ic3.gov.
+00:06:21,233 --> 00:06:24,082
+Leo fragt ständig, warum wir nicht zu Omas Haus fahren können.
 
 128
-00:07:47,311 --> 00:07:48,343
-Und erzähl es jemandem.
+00:06:24,502 --> 00:06:26,952
+Ruth, hier ist Joan. Ich bin noch da. Ruf mich an.
 
 129
-00:07:48,343 --> 00:07:49,679
-Dort hört es auf.
+00:06:27,452 --> 00:06:29,522
+Sie unterschreibt die Papiere auf dem Knie.
 
 130
-00:07:50,059 --> 00:07:51,298
+00:06:29,522 --> 00:06:31,592
+Der Stift stockt, nur einen Moment.
+
+131
+00:06:31,592 --> 00:06:32,533
+Dann unterschreibt sie.
+
+132
+00:06:32,873 --> 00:06:34,668
+Die Möbelpacker tragen alles hinaus.
+
+133
+00:06:34,668 --> 00:06:36,126
+Nur ihr Sessel bleibt.
+
+134
+00:06:36,466 --> 00:06:38,863
+Wenn Opfer versuchen, ihr Geld abzuheben,
+
+135
+00:06:38,863 --> 00:06:42,079
+sagt das FBI, sollen sie zuerst Steuern und Gebühren zahlen.
+
+136
+00:06:42,419 --> 00:06:44,363
+Sie zahlen. Der Kontostand bewegt sich nie.
+
+137
+00:06:44,363 --> 00:06:46,650
+Und dann können die Betrüger einfach verschwinden.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth verkaufte das Haus, in dem sie 30 Jahre gelebt hatte.
+
+139
+00:06:49,675 --> 00:06:51,297
+Die Gebühr ging vom Verkaufserlös ab.
+
+140
+00:06:54,017 --> 00:06:56,512
+Eine kleine Mietwohnung. Derselbe Sessel.
+
+141
+00:06:56,512 --> 00:07:00,287
+An ihrem 67. Geburtstag schaut das Fenster auf eine Backsteinmauer.
+
+142
+00:07:00,627 --> 00:07:01,805
+Sie schreibt Daniel.
+
+143
+00:07:01,805 --> 00:07:03,545
+Die Nachricht kommt nicht an.
+
+144
+00:07:03,545 --> 00:07:05,172
+Das Konto existiert nicht mehr.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel? Daniel, bitte. Bitte antworte mir.
+
+146
+00:07:09,243 --> 00:07:11,086
+Drei Tage später eine neue Nachricht.
+
+147
+00:07:11,086 --> 00:07:13,793
+Eine Rückholstelle sagt, sie könne ihr Geld zurückholen.
+
+148
+00:07:13,793 --> 00:07:14,714
+Gegen eine kleine Gebühr.
+
+149
+00:07:15,134 --> 00:07:17,591
+Mama, bitte. Schick nichts mehr.
+
+150
+00:07:18,011 --> 00:07:19,587
+Ich schäme mich so, Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Leo kommt am Montag in die Schule. Er hat dir eine Karte gemacht.
+
+152
+00:07:23,314 --> 00:07:25,120
+Und dann kommt die zweite Welle.
+
+153
+00:07:25,120 --> 00:07:27,801
+Das FBI warnt, dass Opfer erneut ins Visier geraten,
+
+154
+00:07:27,801 --> 00:07:31,471
+durch falsche Rückholdienste, die versprechen, das Geld zurückzuholen,
+
+155
+00:07:31,471 --> 00:07:32,462
+gegen eine weitere Gebühr.
+
+156
+00:07:32,802 --> 00:07:38,304
+2025 gingen beim Internet Crime Complaint Center des FBI mehr als eine Million Beschwerden ein.
+
+157
+00:07:38,644 --> 00:07:43,442
+Menschen über 60 meldeten Verluste von mehr als $7.5 Milliarden.
+
+158
+00:07:43,442 --> 00:07:46,196
+Im Schnitt etwa $38,500 pro Person.
+
+159
+00:07:48,836 --> 00:07:50,511
+Wir haben dich gefunden, Mama.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo klettert auf die Sessellehne, so wie früher.
+
+161
+00:07:54,720 --> 00:07:55,439
+Es tut mir leid.
+
+162
+00:07:55,859 --> 00:07:57,738
+Muss es nicht. Du kommst mit uns nach Hause.
+
+163
+00:07:58,158 --> 00:07:59,927
+Ich habe alles verloren, Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Uns hast du nicht verloren, Mama.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth dreht das Handy mit dem Bildschirm nach unten.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo nimmt ihre Hand.
+
+167
+00:08:06,388 --> 00:08:09,840
+Auf dem Bildschirm steht dieselbe Zahl wie immer.
+
+168
+00:08:09,840 --> 00:08:10,154
+Null.
+
+169
+00:08:10,494 --> 00:08:15,444
+2025 meldeten Amerikaner Verluste von $929 Millionen durch Liebesbetrug.
+
+170
+00:08:15,444 --> 00:08:19,176
+Und das sind nur die gemeldeten Verluste.
+
+171
+00:08:19,516 --> 00:08:23,610
+$584 Millionen davon verloren Menschen über 60.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth ist nicht eine Frau. Sie ist Tausende.
+
+173
+00:08:27,061 --> 00:08:30,901
+Wenn dir jemand, den du nie getroffen hast, das Investieren beibringt, hör auf.
+
+174
+00:08:30,901 --> 00:08:32,701
+Und ruf jemanden an, den du kennst.
+
+175
+00:08:33,041 --> 00:08:37,818
+Wenn es dir oder jemandem, den du liebst, schon passiert ist, melde es auf ic3.gov.
+
+176
+00:08:37,818 --> 00:08:40,206
+Und erzähl es jemandem. Genau dort hört es auf.
+
+177
+00:08:40,546 --> 00:08:41,786
 Das ist Siphon Files.

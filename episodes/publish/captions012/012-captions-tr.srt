@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Anne?
+00:00:01,950 --> 00:00:03,446
+Anne? Anne, benim.
 
 2
-00:00:02,302 --> 00:00:03,446
-Anne, benim.
+00:00:03,866 --> 00:00:06,068
+Anne, lütfen. Kapıyı aç.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth parasını vermeyi hiç seçmedi.
+00:00:06,568 --> 00:00:09,336
+İçeride, koltuğun kolundaki telefon hâlâ yanıyor.
 
 4
-00:00:10,372 --> 00:00:11,549
-Bir adam ondan istedi.
+00:00:09,336 --> 00:00:11,052
+Hesap bakiyesi sıfır.
 
 5
-00:00:11,549 --> 00:00:12,601
-O adam hiç var olmadı.
+00:00:11,392 --> 00:00:13,836
+Ruth parasını vermeyi hiç seçmedi.
 
 6
-00:00:12,981 --> 00:00:15,868
-Hayatının yedi yılı tek bir telefonun içinde böyle kayboldu.
+00:00:13,836 --> 00:00:16,097
+Bir adam istedi. O adam hiç var olmadı.
 
 7
-00:00:23,748 --> 00:00:24,954
-Yıl yıl ilerleyeceğiz,
+00:00:16,437 --> 00:00:19,324
+Hayatının yedi yılı tek bir telefona işte böyle girdi.
 
 8
-00:00:24,954 --> 00:00:27,256
-ilk mesajdan son dolara kadar.
+00:00:22,174 --> 00:00:23,913
+Bu, birleştirilmiş bir hikâye.
 
 9
-00:00:27,256 --> 00:00:28,242
-Ve her adımda
+00:00:23,913 --> 00:00:28,126
+Her adımı FBI'a ve FTC'ye bildirilmiş dolandırıcılıkları izliyor.
 
 10
-00:00:28,242 --> 00:00:31,092
-FBI'a göre gerçekte ne olduğunu göstereceğim.
+00:00:28,466 --> 00:00:31,976
+Yıl yıl ilerleyeceğiz, ilk mesajdan son dolara kadar.
 
 11
-00:00:34,722 --> 00:00:36,076
-Yalnız değilsin anne.
+00:00:31,976 --> 00:00:35,810
+Ve her adımda, FBI'a göre gerçekte ne olduğunu göstereceğim.
 
 12
-00:00:36,076 --> 00:00:37,061
-Beni istediğin zaman ara.
+00:00:38,450 --> 00:00:40,789
+Yalnız değilsin anne. İstediğin zaman ara.
 
 13
-00:00:42,611 --> 00:00:45,329
-Perşembe kitap kulübüne gel Ruth.
+00:00:41,209 --> 00:00:43,904
+Biliyorum tatlım. İyiyim. Gerçekten.
 
 14
-00:00:45,329 --> 00:00:45,858
-Lütfen.
+00:00:44,324 --> 00:00:45,682
+34 yıl, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-FBI buna güven ya da romantik dolandırıcılık diyor.
+00:00:45,682 --> 00:00:48,317
+Ve hâlâ iki fincan çay yapıyorum.
 
 16
-00:01:04,994 --> 00:01:06,988
-Bir ilişkide olduğunuza inanırsınız
+00:00:48,737 --> 00:00:51,984
+Perşembe kitap kulübüne gel Ruth. Lütfen.
 
 17
-00:01:06,988 --> 00:01:09,035
-ve para göndermeniz için kandırılırsınız.
+00:00:52,404 --> 00:00:54,049
+Belki haftaya, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-İlk temas çoğu zaman bir SMS, bir sosyal medya mesajı
+00:00:54,549 --> 00:00:58,501
+Sonra bir salı gecesi, tanımadığı bir numaradan mesaj gelir.
 
 19
-00:01:12,540 --> 00:01:13,402
-ya da bir flört uygulamasıdır.
+00:00:59,271 --> 00:01:02,134
+Selam Linda! Pazar hâlâ geçerli mi?
 
 20
-00:01:13,402 --> 00:01:15,934
-Sonra sohbet özel bir mesajlaşma uygulamasına taşınır,
+00:01:02,554 --> 00:01:04,003
+Yanlış numara, canım.
 
 21
-00:01:15,934 --> 00:01:17,496
-kimsenin göremeyeceği bir yere.
+00:01:04,773 --> 00:01:10,455
+Çok özür dilerim! Ama çok tatlı birine benziyorsunuz. Ben Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth 34 yıl evli kalmıştı.
+00:01:10,955 --> 00:01:12,908
+O cevap verir. O da karşılık verir.
 
 23
-00:01:19,960 --> 00:01:22,579
-Hayatında hiç flört uygulaması kullanmamıştı.
+00:01:12,908 --> 00:01:16,880
+Gece 1:14'te Ruth hâlâ telefonuna gülümsüyor.
 
 24
-00:01:22,579 --> 00:01:23,770
-Buna ihtiyacı yoktu.
+00:01:17,220 --> 00:01:19,785
+FBI buna güven ya da romantik dolandırıcılık diyor.
 
 25
-00:01:23,770 --> 00:01:25,080
-Mesaj onu buldu.
+00:01:19,785 --> 00:01:23,846
+Bir ilişkide olduğunuza inanırsınız ve kandırılıp para göndermeye yönlendirilirsiniz.
 
 26
-00:01:28,710 --> 00:01:30,632
-Seni böyle kim gülümsetiyor?
+00:01:24,186 --> 00:01:28,174
+İlk temas genellikle bir SMS, bir sosyal medya mesajı ya da bir flört uygulamasıdır.
 
 27
-00:01:31,332 --> 00:01:32,224
-Sadece bir arkadaş.
+00:01:28,174 --> 00:01:32,268
+Sonra sohbet, kimsenin göremediği özel bir mesajlaşma uygulamasına taşınır.
 
 28
-00:01:32,924 --> 00:01:34,649
-Onunla hiç gerçekten tanıştın mı anne?
+00:01:32,608 --> 00:01:34,674
+Ruth 34 yıl evli kalmıştı.
 
 29
-00:01:46,449 --> 00:01:48,841
-Bu yıl Noel'i görüntülü kutluyoruz anne.
+00:01:34,674 --> 00:01:37,272
+Hayatında hiç flört uygulaması kullanmamıştı.
 
 30
-00:01:49,541 --> 00:01:50,296
-Erkek, anne!
+00:01:37,272 --> 00:01:39,811
+Gerek de kalmadı. Mesaj onu buldu.
 
 31
-00:01:50,296 --> 00:01:51,664
-Büyükanne oluyorsun!
+00:01:42,451 --> 00:01:44,373
+Seni böyle kim gülümsetiyor?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel bir petrol platformunda mühendis olduğunu söyledi.
+00:01:44,793 --> 00:01:45,686
+Sadece bir arkadaş.
 
 33
-00:01:59,390 --> 00:02:01,536
-Uzakta, hep meşgul, hiç kamerada değil.
+00:01:46,106 --> 00:01:47,831
+Onunla hiç buluştun mu anne?
 
 34
-00:02:01,916 --> 00:02:03,667
-FTC tam olarak bu hikâyeyi sayıyor.
+00:01:48,251 --> 00:01:50,831
+Henüz değil. Çok uzakta çalışıyor.
 
 35
-00:02:03,667 --> 00:02:06,096
-Dolandırıcılar bir petrol platformunda
+00:01:51,331 --> 00:01:54,625
+Ne zaman yüzünü görmek istese bir şeyler ters gidiyor.
 
 36
-00:02:06,096 --> 00:02:07,170
-ya da orduda çalıştıklarını söyler.
+00:01:55,395 --> 00:01:59,145
+Kamera bozuk, tatlım.
 
 37
-00:02:07,170 --> 00:02:09,599
-Ve sizinle yüz yüze görüşemeyeceklerini söylerler.
+00:01:59,145 --> 00:02:04,183
+Burada platformda çekim berbat.
 
 38
-00:02:09,979 --> 00:02:11,275
-İlk işaret budur.
+00:02:04,683 --> 00:02:06,626
+Onun yerine fotoğraflar gönderiyor.
 
 39
-00:02:11,275 --> 00:02:13,807
-Asla buluşamaz, asla kameraya geçemez.
+00:02:07,396 --> 00:02:11,552
+Platformda iki ay daha Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Her zaman bir sebep vardır.
+00:02:11,552 --> 00:02:13,441
+Sonra seninim.
 
 41
-00:02:15,600 --> 00:02:17,600
-Aylarca Daniel hiçbir şey istemedi.
+00:02:13,861 --> 00:02:16,254
+Bu yıl Noel'i görüntülü kutluyoruz anne.
 
 42
-00:02:17,600 --> 00:02:18,520
-Sadece dinledi.
+00:02:16,674 --> 00:02:18,797
+Erkek, anne! Büyükanne oluyorsun!
 
 43
-00:02:18,520 --> 00:02:19,655
-Her sabah.
+00:02:19,217 --> 00:02:22,798
+Bir torun! Ah Claire, ne harika!
 
 44
-00:02:20,035 --> 00:02:23,261
-FBI bu tür dolandırıcılığı karmaşık
+00:02:23,298 --> 00:02:25,550
+Bir saniyeliğine sadece bir büyükanne.
 
 45
-00:02:23,261 --> 00:02:24,249
-ve uzun vadeli bir düzen olarak tanımlıyor.
+00:02:25,550 --> 00:02:28,607
+Sonra telefon çalıyor ve gözleri ekrana dönüyor.
 
 46
-00:02:24,249 --> 00:02:25,763
-Uzun vade, işin ta kendisi.
+00:02:28,947 --> 00:02:31,423
+Daniel bir petrol platformunda mühendis olduğunu söylüyordu.
 
 47
-00:02:25,763 --> 00:02:28,726
-Güven zaman ister ve onların bolca zamanı var.
+00:02:31,423 --> 00:02:33,569
+Uzakta, hep meşgul, hiç kamerada değil.
 
 48
-00:02:32,356 --> 00:02:33,574
-Anne, bu Leo.
+00:02:33,909 --> 00:02:35,647
+FTC tam olarak bu hikâyeyi sayıyor.
 
 49
-00:02:55,074 --> 00:02:55,580
-%40 mı?
+00:02:35,647 --> 00:02:39,181
+Dolandırıcılar petrol platformunda ya da orduda çalıştıklarını söylüyor.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, hiçbir şey %40 getirmez.
+00:02:39,181 --> 00:02:41,592
+Ve sizinle yüz yüze görüşemeyeceklerini söylüyorlar.
 
 51
-00:02:59,192 --> 00:03:00,695
-Leo bugün ilk kelimesini söyledi.
+00:02:41,932 --> 00:02:43,228
+Bu ilk işaret.
 
 52
-00:03:00,695 --> 00:03:01,948
-Keşke duysaydın.
+00:02:43,228 --> 00:02:45,760
+Asla buluşamaz, asla kameraya çıkamaz.
 
 53
-00:03:02,548 --> 00:03:03,491
-İşte dönüm noktası.
+00:02:45,760 --> 00:02:47,173
+Her zaman bir sebep vardır.
 
 54
-00:03:03,491 --> 00:03:06,484
-FBI'a göre bu dolandırıcılar içeriden biri gibi davranır
+00:02:47,513 --> 00:02:49,487
+Aylarca Daniel hiçbir şey istemedi.
 
 55
-00:03:06,484 --> 00:03:09,201
-ve kurbanlarına var olmayan kazançlar gösterir.
+00:02:49,487 --> 00:02:51,568
+Sadece dinledi. Her sabah.
 
 56
-00:03:09,581 --> 00:03:15,289
-FTC, romantik bir dolandırıcının size kripto para yatırımına başlamanızda yardım etmeyi bile önerebileceği konusunda uyarıyor.
+00:02:52,338 --> 00:02:55,416
+Günaydın güzelim. İyi uyudun mu?
 
 57
-00:03:15,669 --> 00:03:16,745
-Rakamlar yükselir.
+00:02:55,916 --> 00:03:00,163
+FBI bu tür dolandırıcılığa sofistike ve uzun vadeli bir dolandırıcılık diyor.
 
 58
-00:03:16,745 --> 00:03:18,777
-Ama sadece ekranda vardırlar.
+00:03:00,163 --> 00:03:01,666
+Uzun vade, işin özü bu.
 
 59
-00:03:19,157 --> 00:03:19,812
-2025'te
+00:03:01,666 --> 00:03:04,607
+Güven zaman ister ve onların bolca zamanı var.
 
 60
-00:03:19,812 --> 00:03:24,475
-yatırım dolandırıcılığı FBI'ın izlediği en pahalı suçtu.
+00:03:07,247 --> 00:03:08,465
+Anne, bu Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-8,6 milyar dolar bildirilen kayıp.
+00:03:08,885 --> 00:03:12,410
+Ah, şuna bak. Merhaba Leo. Merhaba canım.
 
 62
-00:03:30,723 --> 00:03:34,844
-Bayan Hale, bu parayı aktarmanızı isteyen biri var mı?
+00:03:12,910 --> 00:03:15,333
+Torununu ilk kez kucağına alıyor.
 
 63
-00:03:35,544 --> 00:03:35,888
-Hayır.
+00:03:15,333 --> 00:03:17,601
+Ve öteki elinde telefon titriyor.
 
 64
-00:03:35,888 --> 00:03:37,033
-Para benim.
+00:03:18,371 --> 00:03:21,326
+Amcamın bir alım satım uygulaması var.
 
 65
-00:03:37,733 --> 00:03:39,549
-Anne, Leo seninle oynamak istiyor!
+00:03:21,326 --> 00:03:24,387
+Bu ay yüzde 40 kazandım.
 
 66
-00:03:51,149 --> 00:03:54,025
-Üç pazar üst üste bizi ektin.
+00:03:25,157 --> 00:03:29,141
+Göstereyim mi? Binle başla.
 
 67
-00:03:54,725 --> 00:03:55,970
-İyi ki doğdun anne.
+00:03:29,561 --> 00:03:31,235
+Sadece bin. Sadece görmek için.
 
 68
-00:03:55,970 --> 00:03:57,090
-Seni bekledik.
+00:03:31,735 --> 00:03:36,343
+Bir hafta sonra uygulama $1,412 gösteriyor. İşe yarıyor.
 
 69
-00:04:02,540 --> 00:04:05,619
-Birikim bitince platform bir kredi teklif eder,
+00:03:36,343 --> 00:03:37,879
+Ya da öyle görünüyor.
 
 70
-00:04:05,619 --> 00:04:07,246
-daha da fazla yatırım yapabilsin diye.
+00:03:38,299 --> 00:03:41,717
+Yüzde 40 mı? Ruth, hiçbir şey yüzde 40 getirmez.
 
 71
-00:04:07,246 --> 00:04:09,221
-FBI tam olarak bu hamleyi anlatıyor.
+00:03:42,137 --> 00:03:43,131
+Gerçek, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Gönderdiği her dolar dolandırıcıların kontrol ettiği cüzdanlara gider.
+00:03:43,131 --> 00:03:45,553
+Orada, ekranda görüyorum.
 
 73
-00:04:12,782 --> 00:04:15,432
-Ekrandaki bakiye bir resimdir, para değil.
+00:03:45,973 --> 00:03:47,476
+Leo bugün ilk kelimesini söyledi.
 
 74
-00:04:15,812 --> 00:04:17,729
-Ve bankanın sorusuna dikkat edin.
+00:03:47,476 --> 00:03:48,729
+Duymalıydın.
 
 75
-00:04:17,729 --> 00:04:19,041
-Doğru soruydu.
+00:03:49,229 --> 00:03:50,172
+İşte dönüm noktası.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth çoktan öbür taraftaydı.
+00:03:50,172 --> 00:03:53,165
+FBI'a göre bu dolandırıcılar içeriden bilgi sahibi gibi davranıyor,
 
 77
-00:04:24,740 --> 00:04:26,227
-Anne, o gerçek değil.
+00:03:53,165 --> 00:03:55,882
+ve kurbanlarına var olmayan kârlar gösteriyor.
 
 78
-00:04:26,227 --> 00:04:28,966
-O fotoğraf başka birine ait.
+00:03:56,222 --> 00:04:01,930
+FTC, romantik bir dolandırıcının kripto paraya yatırıma başlamanıza yardım etmeyi bile teklif edebileceği konusunda uyarıyor.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, polisi arıyorum.
+00:04:02,270 --> 00:04:03,346
+Rakamlar yükseliyor.
 
 80
-00:04:38,036 --> 00:04:38,822
-Lütfen git.
+00:04:03,346 --> 00:04:05,378
+Ama sadece ekranda var oluyorlar.
 
 81
-00:04:43,972 --> 00:04:44,782
-Anne, aç telefonu.
+00:04:05,718 --> 00:04:11,063
+2025'te yatırım dolandırıcılığı, FBI'ın kaydettiği en maliyetli suçtu.
 
 82
-00:04:44,782 --> 00:04:45,717
-Lütfen aç.
+00:04:11,063 --> 00:04:13,654
+$8.6 milyar bildirilmiş kayıp.
 
 83
-00:04:46,417 --> 00:04:48,186
-Leo'nun partisi cumartesi.
+00:04:16,294 --> 00:04:20,415
+Bayan Hale, birisi sizden bu parayı aktarmanızı istiyor mu?
 
 84
-00:04:48,186 --> 00:04:49,758
-Sürekli seni soruyor.
+00:04:20,835 --> 00:04:22,324
+Hayır. Para benim.
 
 85
-00:04:50,358 --> 00:04:53,476
-Artık onu sevenler düşman gibi geliyor.
+00:04:22,744 --> 00:04:24,560
+Anne, Leo seninle oynamak istiyor!
 
 86
-00:04:53,856 --> 00:04:55,004
-Bu zayıflık değil.
+00:04:24,980 --> 00:04:26,861
+Bugün olmaz tatlım. Meşgulüm.
 
 87
-00:04:55,004 --> 00:04:55,922
-Bilerek böyle tasarlanmış.
+00:04:27,361 --> 00:04:29,804
+Bakiye $186,000'a ulaşıyor.
 
 88
-00:04:55,922 --> 00:04:57,816
-Her sabah tek bir ses oradadır
+00:04:29,804 --> 00:04:32,415
+Sonra uygulama ona kredi teklif ediyor.
 
 89
-00:04:57,816 --> 00:05:01,603
-ve zor sorular soranlar bir tehdit gibi görünmeye başlar.
+00:04:33,185 --> 00:04:37,589
+Çok yaklaştık aşkım. Deniz kenarındaki evimiz.
 
 90
-00:05:01,983 --> 00:05:04,869
-FTC'nin tavsiyesi Daniel'in istediğinin tam tersi.
+00:04:38,009 --> 00:04:40,886
+Üç pazar üst üste bizi ektin.
 
 91
-00:05:04,869 --> 00:05:06,258
-Güvendiğiniz biriyle konuşun.
+00:04:41,306 --> 00:04:43,670
+İyi ki doğdun anne. Seni bekledik.
 
 92
-00:05:06,638 --> 00:05:09,532
-2025'te FBI'a 23.000'den fazla
+00:04:44,170 --> 00:04:46,088
+Pastanın üstündeki mumlar eriyor.
 
 93
-00:05:09,532 --> 00:05:13,243
-güven ve romantik dolandırıcılık şikâyeti geldi.
+00:04:46,088 --> 00:04:49,022
+Ruth'un yüzünü mumlar değil, telefonu aydınlatıyor.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo sürekli neden büyükannenin evine gidemediğimizi soruyor.
+00:04:49,362 --> 00:04:52,442
+Birikimler bitince platform bir kredi teklif ediyor,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, ben Joan.
+00:04:52,442 --> 00:04:54,068
+daha da fazla yatırım yapabilsin diye.
 
 96
-00:05:37,977 --> 00:05:38,919
-Hâlâ buradayım.
+00:04:54,068 --> 00:04:56,044
+FBI tam olarak bu hamleyi anlatıyor.
 
 97
-00:05:38,919 --> 00:05:39,422
-Beni ara.
+00:04:56,384 --> 00:04:59,564
+Gönderdiği her dolar dolandırıcıların kontrol ettiği cüzdanlara gidiyor.
 
 98
-00:05:49,922 --> 00:05:53,138
-FBI'a göre kurbanlar paralarını çekmeye çalıştığında
+00:04:59,564 --> 00:05:02,214
+Ekrandaki bakiye bir resim, para değil.
 
 99
-00:05:53,138 --> 00:05:55,535
-önce vergi ve ücret ödemeleri istenir.
+00:05:02,554 --> 00:05:04,471
+Ve bankanın sorusuna dikkat edin.
 
 100
-00:05:55,915 --> 00:05:56,437
-Öderler.
+00:05:04,471 --> 00:05:05,783
+Doğru soruydu.
 
 101
-00:05:56,437 --> 00:05:57,828
-Bakiye hiç kıpırdamaz.
+00:05:05,783 --> 00:05:07,852
+Ruth çoktan öbür taraftaydı.
 
 102
-00:05:57,828 --> 00:06:00,146
-Sonra dolandırıcılar öylece ortadan kaybolabilir.
+00:05:10,492 --> 00:05:11,979
+Anne, o gerçek değil.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth 30 yıl yaşadığı evi sattı.
+00:05:11,979 --> 00:05:14,718
+O fotoğraf başka birine ait.
 
 104
-00:06:03,211 --> 00:06:04,833
-Ücret satıştan ödendi.
+00:05:15,138 --> 00:05:16,848
+Onu benim tanıdığım gibi tanımıyorsunuz.
 
 105
-00:06:29,263 --> 00:06:30,060
-Anne, lütfen.
+00:05:17,618 --> 00:05:20,876
+Mutlu olmanı istemiyorlar Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-Artık hiçbir şey gönderme.
+00:05:20,876 --> 00:05:22,162
+Seni bir tek ben görüyorum.
 
 107
-00:06:32,420 --> 00:06:34,092
-Leo pazartesi okula başlıyor.
+00:05:22,582 --> 00:05:24,602
+Ruth, polisi arıyorum.
 
 108
-00:06:34,092 --> 00:06:35,227
-Sana bir kart yaptı.
+00:05:25,022 --> 00:05:25,809
+Lütfen git.
 
 109
-00:06:35,827 --> 00:06:37,633
-Sonra ikinci dalga gelir.
+00:05:26,309 --> 00:05:28,080
+Joan gidiyor. Kapı kapanıyor.
 
 110
-00:06:37,633 --> 00:06:40,314
-FBI kurbanların yeniden hedef alındığı konusunda uyarıyor:
+00:05:28,080 --> 00:05:30,645
+Ve ömürlük bir dostluk susuyor.
 
 111
-00:06:40,314 --> 00:06:43,984
-parayı geri getirmeyi vaat eden sahte kurtarma hizmetleri,
+00:05:31,065 --> 00:05:32,810
+Anne, aç. Lütfen aç.
 
 112
-00:06:43,984 --> 00:06:44,975
-bir ücret daha karşılığında.
+00:05:33,230 --> 00:05:34,998
+Leo'nun partisi cumartesi.
 
 113
-00:06:45,355 --> 00:06:45,850
-2025'te
+00:05:34,998 --> 00:05:36,570
+Durmadan seni soruyor.
 
 114
-00:06:45,850 --> 00:06:50,857
-FBI'ın İnternet Suçları Şikâyet Merkezi'ne bir milyondan fazla şikâyet ulaştı.
+00:05:37,070 --> 00:05:40,188
+Artık onu sevenler düşman gibi geliyor.
 
 115
-00:06:51,237 --> 00:06:56,035
-60 yaş üstündekiler 7,5 milyar doları aşan kayıp bildirdi.
+00:05:40,528 --> 00:05:42,636
+Bu zayıflık değil. Tasarım bu.
 
 116
-00:06:56,035 --> 00:06:58,789
-Kişi başına ortalama yaklaşık 38.500 dolar.
+00:05:42,636 --> 00:05:44,515
+Her sabah bir ses orada,
 
 117
-00:07:02,419 --> 00:07:04,094
-Seni bulduk anne.
+00:05:44,515 --> 00:05:48,275
+ve zor sorular soranlar bir tehdit gibi görünmeye başlıyor.
 
 118
-00:07:09,444 --> 00:07:10,164
-Özür dilerim.
+00:05:48,615 --> 00:05:51,501
+FTC'nin tavsiyesi Daniel'in istediğinin tam tersi.
 
 119
-00:07:10,864 --> 00:07:11,334
-Dileme.
+00:05:51,501 --> 00:05:52,891
+Güvendiğiniz biriyle konuşun.
 
 120
-00:07:11,334 --> 00:07:12,743
-Bizimle eve geliyorsun.
+00:05:53,231 --> 00:05:59,836
+2025'te FBI, güven ve romantik dolandırıcılıkla ilgili 23,000'den fazla şikâyet aldı.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth tek bir kadın değil.
+00:06:02,826 --> 00:06:04,759
+Son adım aşkım.
 
 122
-00:07:34,636 --> 00:07:36,113
-Binlercesi var.
+00:06:04,759 --> 00:06:09,642
+Serbest bırakma ücretini öde, 2 milyon senin.
 
 123
-00:07:36,493 --> 00:07:40,011
-Hiç tanışmadığınız biri size yatırım yapmayı öğretiyorsa,
+00:06:09,642 --> 00:06:11,372
+Sonra eve dönüyorum.
 
 124
-00:07:40,011 --> 00:07:40,314
-durun.
+00:06:11,872 --> 00:06:14,236
+Bunu ödemek için Ruth evini satışa çıkarıyor.
 
 125
-00:07:40,314 --> 00:07:42,134
-Ve gerçekten tanıdığınız birini arayın.
+00:06:14,576 --> 00:06:17,102
+Parasını çekmeye çalışıyor.
 
 126
-00:07:42,514 --> 00:07:46,036
-Bu size ya da sevdiğiniz birine zaten olduysa,
+00:06:17,102 --> 00:06:20,813
+Uygulama önce yüzde 20 vergi istiyor. $96,000.
 
 127
-00:07:46,036 --> 00:07:47,311
-ic3.gov adresinden bildirin.
+00:06:21,233 --> 00:06:24,082
+Leo durmadan neden büyükannenin evine gidemediğimizi soruyor.
 
 128
-00:07:47,311 --> 00:07:48,343
-Ve birine anlatın.
+00:06:24,502 --> 00:06:26,952
+Ruth, ben Joan. Hâlâ buradayım. Ara beni.
 
 129
-00:07:48,343 --> 00:07:49,679
-Orada biter.
+00:06:27,452 --> 00:06:29,522
+Kâğıtları dizinin üstünde imzalıyor.
 
 130
-00:07:50,059 --> 00:07:51,298
+00:06:29,522 --> 00:06:31,592
+Kalem duruyor, sadece bir an.
+
+131
+00:06:31,592 --> 00:06:32,533
+Sonra imzalıyor.
+
+132
+00:06:32,873 --> 00:06:34,668
+Nakliyeciler her şeyi taşıyor.
+
+133
+00:06:34,668 --> 00:06:36,126
+Geriye sadece koltuğu kalıyor.
+
+134
+00:06:36,466 --> 00:06:38,863
+Kurbanlar paralarını çekmeye çalıştığında,
+
+135
+00:06:38,863 --> 00:06:42,079
+diyor FBI, önce vergi ve ücret ödemeleri isteniyor.
+
+136
+00:06:42,419 --> 00:06:44,363
+Ödüyorlar. Bakiye hiç kıpırdamıyor.
+
+137
+00:06:44,363 --> 00:06:46,650
+Ve sonra dolandırıcılar düpedüz ortadan kaybolabiliyor.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth 30 yıl yaşadığı evi sattı.
+
+139
+00:06:49,675 --> 00:06:51,297
+Ücret satıştan ödendi.
+
+140
+00:06:54,017 --> 00:06:56,512
+Küçük kiralık bir daire. Aynı koltuk.
+
+141
+00:06:56,512 --> 00:07:00,287
+67. doğum gününde pencere bir tuğla duvara bakıyor.
+
+142
+00:07:00,627 --> 00:07:01,805
+Daniel'e yazıyor.
+
+143
+00:07:01,805 --> 00:07:03,545
+Mesaj gitmiyor.
+
+144
+00:07:03,545 --> 00:07:05,172
+Hesap artık yok.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel? Daniel, lütfen. Lütfen cevap ver.
+
+146
+00:07:09,243 --> 00:07:11,086
+Üç gün sonra yeni bir mesaj.
+
+147
+00:07:11,086 --> 00:07:13,793
+Bir kurtarma birimi parasını geri alabileceğini söylüyor.
+
+148
+00:07:13,793 --> 00:07:14,714
+Küçük bir ücret karşılığında.
+
+149
+00:07:15,134 --> 00:07:17,591
+Anne, lütfen. Başka bir şey gönderme.
+
+150
+00:07:18,011 --> 00:07:19,587
+Çok utanıyorum Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Leo pazartesi okula başlıyor. Sana bir kart yaptı.
+
+152
+00:07:23,314 --> 00:07:25,120
+Ve sonra ikinci dalga geliyor.
+
+153
+00:07:25,120 --> 00:07:27,801
+FBI, kurbanların yeniden hedef alındığı konusunda uyarıyor,
+
+154
+00:07:27,801 --> 00:07:31,471
+parayı geri getirmeyi vaat eden sahte kurtarma hizmetleri tarafından,
+
+155
+00:07:31,471 --> 00:07:32,462
+bir ücret daha karşılığında.
+
+156
+00:07:32,802 --> 00:07:38,304
+2025'te FBI'ın İnternet Suçları Şikâyet Merkezi'ne bir milyondan fazla şikâyet ulaştı.
+
+157
+00:07:38,644 --> 00:07:43,442
+60 yaş üstü kişiler $7.5 milyardan fazla kayıp bildirdi.
+
+158
+00:07:43,442 --> 00:07:46,196
+Kişi başına ortalama yaklaşık $38,500.
+
+159
+00:07:48,836 --> 00:07:50,511
+Seni bulduk anne.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo eskiden olduğu gibi koltuğun koluna tırmanıyor.
+
+161
+00:07:54,720 --> 00:07:55,439
+Özür dilerim.
+
+162
+00:07:55,859 --> 00:07:57,738
+Dileme. Bizimle eve geliyorsun.
+
+163
+00:07:58,158 --> 00:07:59,927
+Her şeyi kaybettim Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Bizi kaybetmedin anne.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth telefonu ters çeviriyor.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo elini tutuyor.
+
+167
+00:08:06,388 --> 00:08:09,840
+Ekranda rakam hep olduğu gibi aynı.
+
+168
+00:08:09,840 --> 00:08:10,154
+Sıfır.
+
+169
+00:08:10,494 --> 00:08:15,444
+2025'te Amerikalılar romantik dolandırıcılıklarda $929 milyon kayıp bildirdi.
+
+170
+00:08:15,444 --> 00:08:19,176
+Ve bunlar sadece bildirilen kayıplar.
+
+171
+00:08:19,516 --> 00:08:23,610
+Bunun $584 milyonunu 60 yaş üstü kişiler kaybetti.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth tek bir kadın değil. Binlercesi.
+
+173
+00:08:27,061 --> 00:08:30,901
+Hiç tanışmadığınız biri size yatırım yapmayı öğretiyorsa, durun.
+
+174
+00:08:30,901 --> 00:08:32,701
+Ve tanıdığınız birini arayın.
+
+175
+00:08:33,041 --> 00:08:37,818
+Bu size ya da sevdiğiniz birine çoktan olduysa, ic3.gov adresinden bildirin.
+
+176
+00:08:37,818 --> 00:08:40,206
+Ve birine anlatın. Orada son bulur.
+
+177
+00:08:40,546 --> 00:08:41,786
 Burası Siphon Files.

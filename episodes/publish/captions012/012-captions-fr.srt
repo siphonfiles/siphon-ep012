@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Maman ?
+00:00:01,950 --> 00:00:03,446
+Maman ? Maman, c'est moi.
 
 2
-00:00:02,302 --> 00:00:03,446
-Maman, c'est moi.
+00:00:03,866 --> 00:00:06,068
+Maman, s'il te plaît. Ouvre la porte.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth n'a jamais choisi de donner son argent.
+00:00:06,568 --> 00:00:09,336
+À l'intérieur, le téléphone sur l'accoudoir est encore allumé.
 
 4
-00:00:10,372 --> 00:00:11,549
-Un homme le lui a demandé.
+00:00:09,336 --> 00:00:11,052
+Le solde du compte affiche zéro.
 
 5
-00:00:11,549 --> 00:00:12,601
-Il n'a jamais existé.
+00:00:11,392 --> 00:00:13,836
+Ruth n'a jamais choisi de donner son argent.
 
 6
-00:00:12,981 --> 00:00:15,868
-Voici comment sept ans de sa vie ont disparu dans un téléphone.
+00:00:13,836 --> 00:00:16,097
+Un homme le lui a demandé. Il n'a jamais existé.
 
 7
-00:00:23,748 --> 00:00:24,954
-On va avancer année par année,
+00:00:16,437 --> 00:00:19,324
+Voilà comment sept ans de sa vie ont fini dans un seul téléphone.
 
 8
-00:00:24,954 --> 00:00:27,256
-du premier message au dernier dollar.
+00:00:22,174 --> 00:00:23,913
+Ceci est une histoire composite.
 
 9
-00:00:27,256 --> 00:00:28,242
-Et à chaque étape,
+00:00:23,913 --> 00:00:28,126
+Chaque étape suit des arnaques signalées au FBI et à la FTC.
 
 10
-00:00:28,242 --> 00:00:31,092
-je vous montrerai ce qui se passe vraiment, selon le FBI.
+00:00:28,466 --> 00:00:31,976
+Nous allons année par année, du premier message au dernier dollar.
 
 11
-00:00:34,722 --> 00:00:36,076
-Tu n'es pas seule, maman.
+00:00:31,976 --> 00:00:35,810
+Et à chaque étape, je vous montrerai ce qui se passe vraiment selon le FBI.
 
 12
-00:00:36,076 --> 00:00:37,061
-Appelle-moi quand tu veux.
+00:00:38,450 --> 00:00:40,789
+Tu n'es pas seule, maman. Appelle-moi quand tu veux.
 
 13
-00:00:42,611 --> 00:00:45,329
-Viens au club de lecture jeudi, Ruth.
+00:00:41,209 --> 00:00:43,904
+Je sais, ma chérie. Je vais bien. Vraiment.
 
 14
-00:00:45,329 --> 00:00:45,858
-S'il te plaît.
+00:00:44,324 --> 00:00:45,682
+34 ans, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-Le FBI appelle ça une arnaque à la confiance ou sentimentale.
+00:00:45,682 --> 00:00:48,317
+Et je fais encore deux tasses de thé.
 
 16
-00:01:04,994 --> 00:01:06,988
-Vous croyez vivre une relation
+00:00:48,737 --> 00:00:51,984
+Viens au club de lecture jeudi, Ruth. S'il te plaît.
 
 17
-00:01:06,988 --> 00:01:09,035
-et on vous pousse à envoyer de l'argent.
+00:00:52,404 --> 00:00:54,049
+Peut-être la semaine prochaine, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-Le premier contact est souvent un SMS, un message sur les réseaux sociaux
+00:00:54,549 --> 00:00:58,501
+Puis, un mardi soir, un message arrive d'un numéro qu'elle ne connaît pas.
 
 19
-00:01:12,540 --> 00:01:13,402
-ou une appli de rencontre.
+00:00:59,271 --> 00:01:02,134
+Salut Linda ! Toujours d'accord pour dimanche ?
 
 20
-00:01:13,402 --> 00:01:15,934
-Puis la discussion passe sur une messagerie privée,
+00:01:02,554 --> 00:01:04,003
+Mauvais numéro, mon cher.
 
 21
-00:01:15,934 --> 00:01:17,496
-où personne d'autre ne peut la voir.
+00:01:04,773 --> 00:01:10,455
+Oh, pardon ! Vous avez l'air charmante, pourtant. Je m'appelle Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth avait été mariée 34 ans.
+00:01:10,955 --> 00:01:12,908
+Elle répond. Il répond à son tour.
 
 23
-00:01:19,960 --> 00:01:22,579
-Elle n'avait jamais utilisé d'appli de rencontre.
+00:01:12,908 --> 00:01:16,880
+À 1:14 du matin, Ruth sourit encore à son téléphone.
 
 24
-00:01:22,579 --> 00:01:23,770
-Elle n'en avait pas besoin.
+00:01:17,220 --> 00:01:19,785
+Le FBI appelle cela une arnaque de confiance ou une arnaque sentimentale.
 
 25
-00:01:23,770 --> 00:01:25,080
-C'est le message qui l'a trouvée.
+00:01:19,785 --> 00:01:23,846
+Vous croyez être en couple, et on vous pousse à envoyer de l'argent.
 
 26
-00:01:28,710 --> 00:01:30,632
-Qui te fait sourire comme ça ?
+00:01:24,186 --> 00:01:28,174
+Le premier contact est souvent un SMS, un message sur les réseaux sociaux ou une appli de rencontre.
 
 27
-00:01:31,332 --> 00:01:32,224
-Juste un ami.
+00:01:28,174 --> 00:01:32,268
+Puis la discussion passe sur une messagerie privée, où personne d'autre ne la voit.
 
 28
-00:01:32,924 --> 00:01:34,649
-Tu l'as déjà rencontré, maman ?
+00:01:32,608 --> 00:01:34,674
+Ruth avait été mariée pendant 34 ans.
 
 29
-00:01:46,449 --> 00:01:48,841
-Cette année, on fait Noël en visio, maman.
+00:01:34,674 --> 00:01:37,272
+Elle n'avait jamais utilisé d'appli de rencontre de sa vie.
 
 30
-00:01:49,541 --> 00:01:50,296
-C'est un garçon, maman !
+00:01:37,272 --> 00:01:39,811
+Elle n'en a pas eu besoin. Le message l'a trouvée.
 
 31
-00:01:50,296 --> 00:01:51,664
-Tu vas être grand-mère !
+00:01:42,451 --> 00:01:44,373
+Qui te fait sourire comme ça ?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel disait être ingénieur sur une plateforme pétrolière.
+00:01:44,793 --> 00:01:45,686
+Juste un ami.
 
 33
-00:01:59,390 --> 00:02:01,536
-Loin, toujours occupé, jamais devant la caméra.
+00:01:46,106 --> 00:01:47,831
+Tu l'as déjà rencontré, maman ?
 
 34
-00:02:01,916 --> 00:02:03,667
-La FTC cite exactement cette histoire.
+00:01:48,251 --> 00:01:50,831
+Pas encore. Il travaille si loin.
 
 35
-00:02:03,667 --> 00:02:06,096
-Les escrocs disent travailler sur une plateforme pétrolière
+00:01:51,331 --> 00:01:54,625
+Chaque fois qu'elle demande à voir son visage, quelque chose ne va pas.
 
 36
-00:02:06,096 --> 00:02:07,170
-ou dans l'armée.
+00:01:55,395 --> 00:01:59,145
+La caméra est cassée, ma chérie.
 
 37
-00:02:07,170 --> 00:02:09,599
-Et disent qu'ils ne peuvent pas vous rencontrer.
+00:01:59,145 --> 00:02:04,183
+Le réseau ici sur la plateforme est horrible.
 
 38
-00:02:09,979 --> 00:02:11,275
-C'est le premier signal.
+00:02:04,683 --> 00:02:06,626
+À la place, il envoie des photos.
 
 39
-00:02:11,275 --> 00:02:13,807
-Il ne peut jamais se voir, jamais allumer la caméra.
+00:02:07,396 --> 00:02:11,552
+Encore deux mois sur la plateforme, Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Il y a toujours une raison.
+00:02:11,552 --> 00:02:13,441
+Ensuite je suis à toi.
 
 41
-00:02:15,600 --> 00:02:17,600
-Pendant des mois, Daniel n'a rien demandé.
+00:02:13,861 --> 00:02:16,254
+Cette année, on fait Noël en vidéo, maman.
 
 42
-00:02:17,600 --> 00:02:18,520
-Il écoutait, c'est tout.
+00:02:16,674 --> 00:02:18,797
+C'est un garçon, maman ! Tu vas être grand-mère !
 
 43
-00:02:18,520 --> 00:02:19,655
-Chaque matin.
+00:02:19,217 --> 00:02:22,798
+Un petit-fils ! Oh, Claire, c'est merveilleux !
 
 44
-00:02:20,035 --> 00:02:23,261
-Le FBI qualifie ce type de fraude d'arnaque sophistiquée
+00:02:23,298 --> 00:02:25,550
+Pendant une seconde, elle n'est qu'une grand-mère.
 
 45
-00:02:23,261 --> 00:02:24,249
-et de longue haleine.
+00:02:25,550 --> 00:02:28,607
+Puis le téléphone sonne, et son regard retourne à l'écran.
 
 46
-00:02:24,249 --> 00:02:25,763
-La longue haleine, c'est tout l'intérêt.
+00:02:28,947 --> 00:02:31,423
+Daniel disait être ingénieur sur une plateforme pétrolière.
 
 47
-00:02:25,763 --> 00:02:28,726
-La confiance prend du temps, et ils en ont à revendre.
+00:02:31,423 --> 00:02:33,569
+Loin, toujours occupé, jamais devant la caméra.
 
 48
-00:02:32,356 --> 00:02:33,574
-Maman, je te présente Leo.
+00:02:33,909 --> 00:02:35,647
+La FTC cite exactement cette histoire.
 
 49
-00:02:55,074 --> 00:02:55,580
-40 % ?
+00:02:35,647 --> 00:02:39,181
+Les escrocs disent travailler sur une plateforme pétrolière, ou dans l'armée.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, rien ne rapporte 40 %.
+00:02:39,181 --> 00:02:41,592
+Et ils disent ne pas pouvoir vous rencontrer en personne.
 
 51
-00:02:59,192 --> 00:03:00,695
-Leo a dit son premier mot aujourd'hui.
+00:02:41,932 --> 00:02:43,228
+C'est le premier signe.
 
 52
-00:03:00,695 --> 00:03:01,948
-Tu aurais dû l'entendre.
+00:02:43,228 --> 00:02:45,760
+Il ne peut jamais se voir, ni passer devant la caméra.
 
 53
-00:03:02,548 --> 00:03:03,491
-Voici le tournant.
+00:02:45,760 --> 00:02:47,173
+Il y a toujours une raison.
 
 54
-00:03:03,491 --> 00:03:06,484
-Selon le FBI, ces escrocs se font passer pour des initiés
+00:02:47,513 --> 00:02:49,487
+Pendant des mois, Daniel n'a rien demandé.
 
 55
-00:03:06,484 --> 00:03:09,201
-et montrent à leurs victimes des gains qui n'existent pas.
+00:02:49,487 --> 00:02:51,568
+Il écoutait. Chaque matin.
 
 56
-00:03:09,581 --> 00:03:15,289
-La FTC prévient qu'un escroc sentimental peut même proposer de vous aider à investir dans les cryptomonnaies.
+00:02:52,338 --> 00:02:55,416
+Bonjour, ma belle. Tu as bien dormi ?
 
 57
-00:03:15,669 --> 00:03:16,745
-Les chiffres montent.
+00:02:55,916 --> 00:03:00,163
+Le FBI qualifie ce type de fraude d'arnaque sophistiquée à long terme.
 
 58
-00:03:16,745 --> 00:03:18,777
-Mais ils n'existent qu'à l'écran.
+00:03:00,163 --> 00:03:01,666
+Le long terme, c'est tout l'intérêt.
 
 59
-00:03:19,157 --> 00:03:19,812
-En 2025,
+00:03:01,666 --> 00:03:04,607
+La confiance prend du temps, et ils en ont à revendre.
 
 60
-00:03:19,812 --> 00:03:24,475
-la fraude à l'investissement a été le délit le plus coûteux suivi par le FBI.
+00:03:07,247 --> 00:03:08,465
+Maman, je te présente Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-8,6 milliards de dollars de pertes déclarées.
+00:03:08,885 --> 00:03:12,410
+Oh, regarde-le. Bonjour, Leo. Bonjour, mon chéri.
 
 62
-00:03:30,723 --> 00:03:34,844
-Madame Hale, quelqu'un vous demande-t-il de transférer cet argent ?
+00:03:12,910 --> 00:03:15,333
+Elle tient son petit-fils dans ses bras pour la toute première fois.
 
 63
-00:03:35,544 --> 00:03:35,888
-Non.
+00:03:15,333 --> 00:03:17,601
+Et dans son autre main, le téléphone vibre.
 
 64
-00:03:35,888 --> 00:03:37,033
-Il est à moi.
+00:03:18,371 --> 00:03:21,326
+Mon oncle a une appli de trading.
 
 65
-00:03:37,733 --> 00:03:39,549
-Maman, Leo veut jouer avec toi !
+00:03:21,326 --> 00:03:24,387
+J'ai fait 40 pour cent ce mois-ci.
 
 66
-00:03:51,149 --> 00:03:54,025
-Tu as annulé trois dimanches de suite.
+00:03:25,157 --> 00:03:29,141
+Tu veux que je te montre ? Commence avec mille.
 
 67
-00:03:54,725 --> 00:03:55,970
-Joyeux anniversaire, maman.
+00:03:29,561 --> 00:03:31,235
+Juste mille. Juste pour voir.
 
 68
-00:03:55,970 --> 00:03:57,090
-On t'a attendue.
+00:03:31,735 --> 00:03:36,343
+Une semaine plus tard, l'appli affiche $1,412. Ça marche.
 
 69
-00:04:02,540 --> 00:04:05,619
-Quand les économies sont épuisées, la plateforme propose un prêt,
+00:03:36,343 --> 00:03:37,879
+Du moins en apparence.
 
 70
-00:04:05,619 --> 00:04:07,246
-pour qu'elle investisse encore plus.
+00:03:38,299 --> 00:03:41,717
+40 pour cent ? Ruth, rien ne rapporte 40 pour cent.
 
 71
-00:04:07,246 --> 00:04:09,221
-Le FBI décrit exactement cette manœuvre.
+00:03:42,137 --> 00:03:43,131
+C'est vrai, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Chaque dollar envoyé part vers des portefeuilles contrôlés par les escrocs.
+00:03:43,131 --> 00:03:45,553
+Je le vois, là, sur l'écran.
 
 73
-00:04:12,782 --> 00:04:15,432
-Le solde à l'écran est une image, pas de l'argent.
+00:03:45,973 --> 00:03:47,476
+Leo a dit son premier mot aujourd'hui.
 
 74
-00:04:15,812 --> 00:04:17,729
-Et remarquez la question de la banque.
+00:03:47,476 --> 00:03:48,729
+Tu aurais dû l'entendre.
 
 75
-00:04:17,729 --> 00:04:19,041
-C'était la bonne question.
+00:03:49,229 --> 00:03:50,172
+C'est le tournant.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth était déjà de l'autre côté.
+00:03:50,172 --> 00:03:53,165
+Selon le FBI, ces escrocs se font passer pour des initiés,
 
 77
-00:04:24,740 --> 00:04:26,227
-Maman, il n'existe pas.
+00:03:53,165 --> 00:03:55,882
+et montrent à leurs victimes des gains qui n'existent pas.
 
 78
-00:04:26,227 --> 00:04:28,966
-Cette photo est celle de quelqu'un d'autre.
+00:03:56,222 --> 00:04:01,930
+La FTC prévient qu'un arnaqueur sentimental peut même proposer de vous aider à investir dans les cryptomonnaies.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, j'appelle la police.
+00:04:02,270 --> 00:04:03,346
+Les chiffres montent.
 
 80
-00:04:38,036 --> 00:04:38,822
-S'il te plaît, pars.
+00:04:03,346 --> 00:04:05,378
+Mais ils n'existent qu'à l'écran.
 
 81
-00:04:43,972 --> 00:04:44,782
-Maman, décroche.
+00:04:05,718 --> 00:04:11,063
+En 2025, la fraude à l'investissement a été le crime le plus coûteux recensé par le FBI.
 
 82
-00:04:44,782 --> 00:04:45,717
-S'il te plaît, décroche.
+00:04:11,063 --> 00:04:13,654
+$8.6 milliards de pertes déclarées.
 
 83
-00:04:46,417 --> 00:04:48,186
-L'anniversaire de Leo, c'est samedi.
+00:04:16,294 --> 00:04:20,415
+Madame Hale, quelqu'un vous demande-t-il de transférer cet argent ?
 
 84
-00:04:48,186 --> 00:04:49,758
-Il n'arrête pas de te réclamer.
+00:04:20,835 --> 00:04:22,324
+Non. C'est le mien.
 
 85
-00:04:50,358 --> 00:04:53,476
-À ce stade, ceux qui l'aiment sonnent comme l'ennemi.
+00:04:22,744 --> 00:04:24,560
+Maman, Leo veut jouer avec toi !
 
 86
-00:04:53,856 --> 00:04:55,004
-Ce n'est pas de la faiblesse.
+00:04:24,980 --> 00:04:26,861
+Pas aujourd'hui, ma chérie. Je suis occupée.
 
 87
-00:04:55,004 --> 00:04:55,922
-C'est voulu.
+00:04:27,361 --> 00:04:29,804
+Le solde atteint $186,000.
 
 88
-00:04:55,922 --> 00:04:57,816
-Une seule voix est là chaque matin,
+00:04:29,804 --> 00:04:32,415
+Puis l'appli lui propose un prêt.
 
 89
-00:04:57,816 --> 00:05:01,603
-et ceux qui posent des questions difficiles deviennent une menace.
+00:04:33,185 --> 00:04:37,589
+On y est presque, mon amour. Notre maison au bord de la mer.
 
 90
-00:05:01,983 --> 00:05:04,869
-Le conseil de la FTC est l'inverse de ce que veut Daniel.
+00:04:38,009 --> 00:04:40,886
+Tu nous as fait faux bond trois dimanches de suite.
 
 91
-00:05:04,869 --> 00:05:06,258
-Parlez à quelqu'un de confiance.
+00:04:41,306 --> 00:04:43,670
+Joyeux anniversaire, maman. On t'a attendue.
 
 92
-00:05:06,638 --> 00:05:09,532
-En 2025, le FBI a reçu plus de 23 000
+00:04:44,170 --> 00:04:46,088
+Les bougies se consument sur le gâteau.
 
 93
-00:05:09,532 --> 00:05:13,243
-plaintes pour arnaques à la confiance et sentimentales.
+00:04:46,088 --> 00:04:49,022
+Le visage de Ruth est éclairé par son téléphone, pas par les bougies.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo demande pourquoi on ne peut pas aller chez mamie.
+00:04:49,362 --> 00:04:52,442
+Quand les économies sont épuisées, la plateforme propose un prêt,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, c'est Joan.
+00:04:52,442 --> 00:04:54,068
+pour qu'elle investisse encore plus.
 
 96
-00:05:37,977 --> 00:05:38,919
-Je suis toujours là.
+00:04:54,068 --> 00:04:56,044
+Le FBI décrit exactement cette manœuvre.
 
 97
-00:05:38,919 --> 00:05:39,422
-Appelle-moi.
+00:04:56,384 --> 00:04:59,564
+Chaque dollar qu'elle envoie part vers des portefeuilles contrôlés par les escrocs.
 
 98
-00:05:49,922 --> 00:05:53,138
-Quand les victimes veulent retirer leur argent, dit le FBI,
+00:04:59,564 --> 00:05:02,214
+Le solde à l'écran est une image, pas de l'argent.
 
 99
-00:05:53,138 --> 00:05:55,535
-on leur demande d'abord de payer des taxes et des frais.
+00:05:02,554 --> 00:05:04,471
+Et remarquez la question de la banque.
 
 100
-00:05:55,915 --> 00:05:56,437
-Elles paient.
+00:05:04,471 --> 00:05:05,783
+C'était la bonne question.
 
 101
-00:05:56,437 --> 00:05:57,828
-Le solde ne bouge jamais.
+00:05:05,783 --> 00:05:07,852
+Ruth était déjà de l'autre côté.
 
 102
-00:05:57,828 --> 00:06:00,146
-Puis les escrocs peuvent tout simplement disparaître.
+00:05:10,492 --> 00:05:11,979
+Maman, il n'est pas réel.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth a vendu la maison où elle vivait depuis 30 ans.
+00:05:11,979 --> 00:05:14,718
+Cette photo appartient à quelqu'un d'autre.
 
 104
-00:06:03,211 --> 00:06:04,833
-Les frais ont été payés avec la vente.
+00:05:15,138 --> 00:05:16,848
+Vous ne le connaissez pas comme moi.
 
 105
-00:06:29,263 --> 00:06:30,060
-Maman, s'il te plaît.
+00:05:17,618 --> 00:05:20,876
+Ils ne veulent pas que tu sois heureuse, Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-N'envoie plus rien.
+00:05:20,876 --> 00:05:22,162
+Moi seul je te vois.
 
 107
-00:06:32,420 --> 00:06:34,092
-Leo entre à l'école lundi.
+00:05:22,582 --> 00:05:24,602
+Ruth, j'appelle la police.
 
 108
-00:06:34,092 --> 00:06:35,227
-Il t'a fait une carte.
+00:05:25,022 --> 00:05:25,809
+S'il te plaît, pars.
 
 109
-00:06:35,827 --> 00:06:37,633
-Puis vient la deuxième vague.
+00:05:26,309 --> 00:05:28,080
+Joan s'en va. La porte se referme.
 
 110
-00:06:37,633 --> 00:06:40,314
-Le FBI prévient que les victimes sont de nouveau ciblées
+00:05:28,080 --> 00:05:30,645
+Et une amitié de toute une vie se tait.
 
 111
-00:06:40,314 --> 00:06:43,984
-par de faux services de récupération qui promettent de rendre l'argent,
+00:05:31,065 --> 00:05:32,810
+Maman, décroche. S'il te plaît, décroche.
 
 112
-00:06:43,984 --> 00:06:44,975
-contre des frais de plus.
+00:05:33,230 --> 00:05:34,998
+La fête de Leo, c'est samedi.
 
 113
-00:06:45,355 --> 00:06:45,850
-En 2025,
+00:05:34,998 --> 00:05:36,570
+Il n'arrête pas de te réclamer.
 
 114
-00:06:45,850 --> 00:06:50,857
-plus d'un million de plaintes sont arrivées au centre de plaintes pour cybercriminalité du FBI.
+00:05:37,070 --> 00:05:40,188
+À ce stade, ceux qui l'aiment passent pour l'ennemi.
 
 115
-00:06:51,237 --> 00:06:56,035
-Les plus de 60 ans ont déclaré plus de 7,5 milliards de dollars de pertes.
+00:05:40,528 --> 00:05:42,636
+Ce n'est pas de la faiblesse. C'est le plan.
 
 116
-00:06:56,035 --> 00:06:58,789
-En moyenne, environ 38 500 dollars chacun.
+00:05:42,636 --> 00:05:44,515
+Une voix est là chaque matin,
 
 117
-00:07:02,419 --> 00:07:04,094
-On t'a retrouvée, maman.
+00:05:44,515 --> 00:05:48,275
+et ceux qui posent des questions difficiles commencent à ressembler à une menace.
 
 118
-00:07:09,444 --> 00:07:10,164
-Je suis désolée.
+00:05:48,615 --> 00:05:51,501
+Le conseil de la FTC est l'inverse de ce que veut Daniel.
 
 119
-00:07:10,864 --> 00:07:11,334
-Ne le sois pas.
+00:05:51,501 --> 00:05:52,891
+Parlez à quelqu'un de confiance.
 
 120
-00:07:11,334 --> 00:07:12,743
-Tu rentres à la maison avec nous.
+00:05:53,231 --> 00:05:59,836
+En 2025, le FBI a reçu plus de 23,000 plaintes pour arnaques de confiance et sentimentales.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth n'est pas une seule femme.
+00:06:02,826 --> 00:06:04,759
+Dernière étape, mon amour.
 
 122
-00:07:34,636 --> 00:07:36,113
-Elles sont des milliers.
+00:06:04,759 --> 00:06:09,642
+Paie les frais de déblocage, et les 2 millions sont à toi.
 
 123
-00:07:36,493 --> 00:07:40,011
-Si quelqu'un que vous n'avez jamais vu vous apprend à investir,
+00:06:09,642 --> 00:06:11,372
+Ensuite je rentre.
 
 124
-00:07:40,011 --> 00:07:40,314
-arrêtez.
+00:06:11,872 --> 00:06:14,236
+Pour payer, Ruth met sa maison en vente.
 
 125
-00:07:40,314 --> 00:07:42,134
-Et appelez quelqu'un que vous connaissez vraiment.
+00:06:14,576 --> 00:06:17,102
+Elle essaie de retirer son argent.
 
 126
-00:07:42,514 --> 00:07:46,036
-Si c'est déjà arrivé à vous ou à un proche,
+00:06:17,102 --> 00:06:20,813
+L'appli veut d'abord 20 pour cent d'impôts. $96,000.
 
 127
-00:07:46,036 --> 00:07:47,311
-signalez-le sur ic3.gov.
+00:06:21,233 --> 00:06:24,082
+Leo demande sans arrêt pourquoi on ne peut pas aller chez mamie.
 
 128
-00:07:47,311 --> 00:07:48,343
-Et parlez-en à quelqu'un.
+00:06:24,502 --> 00:06:26,952
+Ruth, c'est Joan. Je suis toujours là. Appelle-moi.
 
 129
-00:07:48,343 --> 00:07:49,679
-C'est là que ça s'arrête.
+00:06:27,452 --> 00:06:29,522
+Elle signe les papiers sur son genou.
 
 130
-00:07:50,059 --> 00:07:51,298
+00:06:29,522 --> 00:06:31,592
+Le stylo s'arrête, juste un instant.
+
+131
+00:06:31,592 --> 00:06:32,533
+Puis elle signe.
+
+132
+00:06:32,873 --> 00:06:34,668
+Les déménageurs emportent tout.
+
+133
+00:06:34,668 --> 00:06:36,126
+Il ne reste que son fauteuil.
+
+134
+00:06:36,466 --> 00:06:38,863
+Quand les victimes essaient de récupérer leur argent,
+
+135
+00:06:38,863 --> 00:06:42,079
+dit le FBI, on leur demande d'abord de payer des taxes et des frais.
+
+136
+00:06:42,419 --> 00:06:44,363
+Elles paient. Le solde ne bouge jamais.
+
+137
+00:06:44,363 --> 00:06:46,650
+Et ensuite les escrocs peuvent tout simplement disparaître.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth a vendu la maison où elle avait vécu 30 ans.
+
+139
+00:06:49,675 --> 00:06:51,297
+Les frais ont été pris sur la vente.
+
+140
+00:06:54,017 --> 00:06:56,512
+Un petit appartement en location. Le même fauteuil.
+
+141
+00:06:56,512 --> 00:07:00,287
+Le jour de ses 67 ans, la fenêtre donne sur un mur de briques.
+
+142
+00:07:00,627 --> 00:07:01,805
+Elle écrit à Daniel.
+
+143
+00:07:01,805 --> 00:07:03,545
+Le message ne passe pas.
+
+144
+00:07:03,545 --> 00:07:05,172
+Le compte n'existe plus.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel ? Daniel, s'il te plaît. Réponds-moi, je t'en prie.
+
+146
+00:07:09,243 --> 00:07:11,086
+Trois jours plus tard, un nouveau message.
+
+147
+00:07:11,086 --> 00:07:13,793
+Une cellule de récupération affirme pouvoir lui rendre son argent.
+
+148
+00:07:13,793 --> 00:07:14,714
+Moyennant de petits frais.
+
+149
+00:07:15,134 --> 00:07:17,591
+Maman, s'il te plaît. N'envoie plus rien.
+
+150
+00:07:18,011 --> 00:07:19,587
+J'ai tellement honte, Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Leo entre à l'école lundi. Il t'a fait une carte.
+
+152
+00:07:23,314 --> 00:07:25,120
+Et puis vient la deuxième vague.
+
+153
+00:07:25,120 --> 00:07:27,801
+Le FBI prévient que les victimes sont de nouveau ciblées,
+
+154
+00:07:27,801 --> 00:07:31,471
+par de faux services de récupération qui promettent de rendre l'argent,
+
+155
+00:07:31,471 --> 00:07:32,462
+contre des frais de plus.
+
+156
+00:07:32,802 --> 00:07:38,304
+En 2025, plus d'un million de plaintes sont parvenues au centre de plaintes pour la cybercriminalité du FBI.
+
+157
+00:07:38,644 --> 00:07:43,442
+Les plus de 60 ans ont déclaré plus de $7.5 milliards de pertes.
+
+158
+00:07:43,442 --> 00:07:46,196
+En moyenne, environ $38,500 chacun.
+
+159
+00:07:48,836 --> 00:07:50,511
+On t'a retrouvée, maman.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo grimpe sur l'accoudoir du fauteuil, comme avant.
+
+161
+00:07:54,720 --> 00:07:55,439
+Je suis désolée.
+
+162
+00:07:55,859 --> 00:07:57,738
+Ne le sois pas. Tu rentres à la maison avec nous.
+
+163
+00:07:58,158 --> 00:07:59,927
+J'ai tout perdu, Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Nous, tu ne nous as pas perdus, maman.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth retourne le téléphone, écran contre la table.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo lui prend la main.
+
+167
+00:08:06,388 --> 00:08:09,840
+À l'écran, le chiffre est le même que toujours.
+
+168
+00:08:09,840 --> 00:08:10,154
+Zéro.
+
+169
+00:08:10,494 --> 00:08:15,444
+En 2025, les Américains ont déclaré $929 millions de pertes dues aux arnaques sentimentales.
+
+170
+00:08:15,444 --> 00:08:19,176
+Et ce ne sont que les pertes déclarées.
+
+171
+00:08:19,516 --> 00:08:23,610
+$584 millions ont été perdus par des plus de 60 ans.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth n'est pas une seule femme. Elle est des milliers.
+
+173
+00:08:27,061 --> 00:08:30,901
+Si quelqu'un que vous n'avez jamais rencontré vous apprend à investir, arrêtez.
+
+174
+00:08:30,901 --> 00:08:32,701
+Et appelez quelqu'un que vous connaissez.
+
+175
+00:08:33,041 --> 00:08:37,818
+Si c'est déjà arrivé, à vous ou à un proche, signalez-le sur ic3.gov.
+
+176
+00:08:37,818 --> 00:08:40,206
+Et parlez-en à quelqu'un. C'est là que ça s'arrête.
+
+177
+00:08:40,546 --> 00:08:41,786
 Ici Siphon Files.

@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Mẹ ơi?
+00:00:01,950 --> 00:00:03,446
+Mẹ ơi? Mẹ, con đây.
 
 2
-00:00:02,302 --> 00:00:03,446
-Mẹ ơi, con đây.
+00:00:03,866 --> 00:00:06,068
+Mẹ, con xin mẹ. Mở cửa đi.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth chưa bao giờ chọn cho đi tiền của mình.
+00:00:06,568 --> 00:00:09,336
+Bên trong, chiếc điện thoại trên tay ghế vẫn còn sáng.
 
 4
-00:00:10,372 --> 00:00:11,549
-Một người đàn ông đã xin bà.
+00:00:09,336 --> 00:00:11,052
+Số dư tài khoản là không.
 
 5
-00:00:11,549 --> 00:00:12,601
-Hắn chưa từng tồn tại.
+00:00:11,392 --> 00:00:13,836
+Ruth chưa bao giờ chọn cho đi tiền của mình.
 
 6
-00:00:12,981 --> 00:00:15,868
-Đây là cách bảy năm cuộc đời bà biến mất vào một chiếc điện thoại.
+00:00:13,836 --> 00:00:16,097
+Một người đàn ông đã xin bà. Người đó chưa từng tồn tại.
 
 7
-00:00:23,748 --> 00:00:24,954
-Chúng ta sẽ đi qua từng năm,
+00:00:16,437 --> 00:00:19,324
+Đó là cách bảy năm cuộc đời bà chui vào một chiếc điện thoại.
 
 8
-00:00:24,954 --> 00:00:27,256
-từ tin nhắn đầu tiên đến đồng đô la cuối cùng.
+00:00:22,174 --> 00:00:23,913
+Đây là một câu chuyện tổng hợp.
 
 9
-00:00:27,256 --> 00:00:28,242
-Và ở mỗi bước,
+00:00:23,913 --> 00:00:28,126
+Từng bước đều theo những vụ lừa đảo đã được báo cáo cho FBI và FTC.
 
 10
-00:00:28,242 --> 00:00:31,092
-tôi sẽ cho bạn thấy điều thực sự xảy ra theo FBI.
+00:00:28,466 --> 00:00:31,976
+Chúng ta sẽ đi từng năm, từ tin nhắn đầu tiên đến đồng đô la cuối cùng.
 
 11
-00:00:34,722 --> 00:00:36,076
-Mẹ không cô đơn đâu.
+00:00:31,976 --> 00:00:35,810
+Và ở mỗi bước, tôi sẽ cho bạn thấy điều gì thực sự đang xảy ra theo FBI.
 
 12
-00:00:36,076 --> 00:00:37,061
-Gọi con bất cứ lúc nào.
+00:00:38,450 --> 00:00:40,789
+Mẹ không cô đơn đâu. Gọi con bất cứ lúc nào.
 
 13
-00:00:42,611 --> 00:00:45,329
-Thứ Năm đến câu lạc bộ sách nhé, Ruth.
+00:00:41,209 --> 00:00:43,904
+Mẹ biết, con yêu. Mẹ ổn. Thật mà.
 
 14
-00:00:45,329 --> 00:00:45,858
-Đi mà.
+00:00:44,324 --> 00:00:45,682
+34 năm, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-FBI gọi đây là lừa đảo lòng tin hay lừa đảo tình cảm.
+00:00:45,682 --> 00:00:48,317
+Mà em vẫn pha hai tách trà.
 
 16
-00:01:04,994 --> 00:01:06,988
-Bạn tin rằng mình đang yêu,
+00:00:48,737 --> 00:00:51,984
+Thứ Năm đến câu lạc bộ sách nhé, Ruth. Đi mà.
 
 17
-00:01:06,988 --> 00:01:09,035
-và bị lừa gửi tiền.
+00:00:52,404 --> 00:00:54,049
+Có lẽ tuần sau, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-Lần liên lạc đầu tiên thường là tin nhắn, tin nhắn mạng xã hội,
+00:00:54,549 --> 00:00:58,501
+Rồi một tối thứ Ba, có tin nhắn từ một số lạ.
 
 19
-00:01:12,540 --> 00:01:13,402
-hoặc ứng dụng hẹn hò.
+00:00:59,271 --> 00:01:02,134
+Chào Linda! Chủ nhật vẫn hẹn chứ?
 
 20
-00:01:13,402 --> 00:01:15,934
-Rồi cuộc trò chuyện chuyển sang ứng dụng nhắn tin riêng,
+00:01:02,554 --> 00:01:04,003
+Nhầm số rồi, cháu à.
 
 21
-00:01:15,934 --> 00:01:17,496
-nơi không ai khác thấy được.
+00:01:04,773 --> 00:01:10,455
+Xin lỗi nhé! Nhưng nghe bà thật dễ mến. Tôi là Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth đã kết hôn 34 năm.
+00:01:10,955 --> 00:01:12,908
+Bà trả lời. Ông ta trả lời lại.
 
 23
-00:01:19,960 --> 00:01:22,579
-Cả đời bà chưa từng dùng ứng dụng hẹn hò.
+00:01:12,908 --> 00:01:16,880
+1:14 sáng, Ruth vẫn đang mỉm cười với điện thoại.
 
 24
-00:01:22,579 --> 00:01:23,770
-Bà không cần.
+00:01:17,220 --> 00:01:19,785
+FBI gọi đây là lừa đảo lòng tin hay lừa đảo tình cảm.
 
 25
-00:01:23,770 --> 00:01:25,080
-Chính tin nhắn đã tìm đến bà.
+00:01:19,785 --> 00:01:23,846
+Bạn tin rằng mình đang yêu, và bị lừa gửi tiền.
 
 26
-00:01:28,710 --> 00:01:30,632
-Ai làm mẹ cười như vậy thế?
+00:01:24,186 --> 00:01:28,174
+Lần liên lạc đầu thường là tin nhắn SMS, tin nhắn mạng xã hội hoặc ứng dụng hẹn hò.
 
 27
-00:01:31,332 --> 00:01:32,224
-Chỉ là một người bạn.
+00:01:28,174 --> 00:01:32,268
+Sau đó cuộc trò chuyện chuyển sang ứng dụng nhắn tin riêng, nơi không ai khác thấy.
 
 28
-00:01:32,924 --> 00:01:34,649
-Mẹ đã thực sự gặp ông ấy chưa?
+00:01:32,608 --> 00:01:34,674
+Ruth đã kết hôn 34 năm.
 
 29
-00:01:46,449 --> 00:01:48,841
-Năm nay mình đón Giáng sinh qua video nhé mẹ.
+00:01:34,674 --> 00:01:37,272
+Cả đời bà chưa từng dùng ứng dụng hẹn hò.
 
 30
-00:01:49,541 --> 00:01:50,296
-Là con trai mẹ ơi!
+00:01:37,272 --> 00:01:39,811
+Bà không cần. Tin nhắn đã tự tìm đến bà.
 
 31
-00:01:50,296 --> 00:01:51,664
-Mẹ sắp lên chức bà rồi!
+00:01:42,451 --> 00:01:44,373
+Ai làm mẹ cười như thế?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel nói hắn là kỹ sư trên giàn khoan dầu.
+00:01:44,793 --> 00:01:45,686
+Chỉ là một người bạn.
 
 33
-00:01:59,390 --> 00:02:01,536
-Ở xa, luôn bận, không bao giờ lên camera.
+00:01:46,106 --> 00:01:47,831
+Mẹ đã gặp ông ấy chưa?
 
 34
-00:02:01,916 --> 00:02:03,667
-FTC nêu đúng câu chuyện này.
+00:01:48,251 --> 00:01:50,831
+Chưa. Ông ấy làm việc xa lắm.
 
 35
-00:02:03,667 --> 00:02:06,096
-Kẻ lừa đảo nói họ làm việc trên giàn khoan dầu
+00:01:51,331 --> 00:01:54,625
+Mỗi lần bà xin được nhìn mặt, lại có trục trặc.
 
 36
-00:02:06,096 --> 00:02:07,170
-hoặc trong quân đội.
+00:01:55,395 --> 00:01:59,145
+Camera hỏng rồi, em yêu.
 
 37
-00:02:07,170 --> 00:02:09,599
-Và nói rằng họ không thể gặp bạn trực tiếp.
+00:01:59,145 --> 00:02:04,183
+Sóng ở giàn khoan này tệ lắm.
 
 38
-00:02:09,979 --> 00:02:11,275
-Đó là dấu hiệu đầu tiên.
+00:02:04,683 --> 00:02:06,626
+Thay vào đó, ông ta gửi ảnh.
 
 39
-00:02:11,275 --> 00:02:13,807
-Hắn không bao giờ gặp được, không bao giờ bật camera.
+00:02:07,396 --> 00:02:11,552
+Thêm hai tháng ở giàn khoan nữa, Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Lúc nào cũng có lý do.
+00:02:11,552 --> 00:02:13,441
+Rồi anh là của em.
 
 41
-00:02:15,600 --> 00:02:17,600
-Suốt nhiều tháng, Daniel không xin gì cả.
+00:02:13,861 --> 00:02:16,254
+Năm nay mình đón Giáng sinh qua video nhé mẹ.
 
 42
-00:02:17,600 --> 00:02:18,520
-Hắn chỉ lắng nghe.
+00:02:16,674 --> 00:02:18,797
+Là con trai, mẹ ơi! Mẹ sắp làm bà rồi!
 
 43
-00:02:18,520 --> 00:02:19,655
-Mỗi sáng.
+00:02:19,217 --> 00:02:22,798
+Cháu trai! Ôi Claire, tuyệt quá!
 
 44
-00:02:20,035 --> 00:02:23,261
-FBI gọi loại gian lận này là một trò lừa tinh vi,
+00:02:23,298 --> 00:02:25,550
+Trong một giây, bà chỉ là một người bà.
 
 45
-00:02:23,261 --> 00:02:24,249
-kéo dài.
+00:02:25,550 --> 00:02:28,607
+Rồi điện thoại kêu, và mắt bà quay lại màn hình.
 
 46
-00:02:24,249 --> 00:02:25,763
-Kéo dài chính là mục đích.
+00:02:28,947 --> 00:02:31,423
+Daniel nói ông là kỹ sư trên giàn khoan dầu.
 
 47
-00:02:25,763 --> 00:02:28,726
-Niềm tin cần thời gian, và chúng có rất nhiều.
+00:02:31,423 --> 00:02:33,569
+Ở xa, luôn bận, không bao giờ lên camera.
 
 48
-00:02:32,356 --> 00:02:33,574
-Mẹ ơi, đây là Leo.
+00:02:33,909 --> 00:02:35,647
+FTC nêu đúng câu chuyện này.
 
 49
-00:02:55,074 --> 00:02:55,580
-40%?
+00:02:35,647 --> 00:02:39,181
+Kẻ lừa đảo nói họ làm trên giàn khoan dầu, hoặc trong quân đội.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, chẳng có gì lời 40% cả.
+00:02:39,181 --> 00:02:41,592
+Và họ nói không thể gặp bạn trực tiếp.
 
 51
-00:02:59,192 --> 00:03:00,695
-Hôm nay Leo nói tiếng đầu tiên.
+00:02:41,932 --> 00:02:43,228
+Đó là dấu hiệu đầu tiên.
 
 52
-00:03:00,695 --> 00:03:01,948
-Tiếc là mẹ không được nghe.
+00:02:43,228 --> 00:02:45,760
+Hắn không bao giờ gặp được, cũng không bao giờ lên camera.
 
 53
-00:03:02,548 --> 00:03:03,491
-Đây là bước ngoặt.
+00:02:45,760 --> 00:02:47,173
+Lúc nào cũng có lý do.
 
 54
-00:03:03,491 --> 00:03:06,484
-Theo FBI, những kẻ lừa đảo này giả làm người trong cuộc
+00:02:47,513 --> 00:02:49,487
+Suốt nhiều tháng, Daniel không xin gì cả.
 
 55
-00:03:06,484 --> 00:03:09,201
-và cho nạn nhân xem khoản lời không hề tồn tại.
+00:02:49,487 --> 00:02:51,568
+Ông ta chỉ lắng nghe. Mỗi buổi sáng.
 
 56
-00:03:09,581 --> 00:03:15,289
-FTC cảnh báo kẻ lừa tình thậm chí có thể đề nghị giúp bạn bắt đầu đầu tư tiền mã hóa.
+00:02:52,338 --> 00:02:55,416
+Chào buổi sáng, người đẹp. Em ngủ ngon không?
 
 57
-00:03:15,669 --> 00:03:16,745
-Con số tăng lên.
+00:02:55,916 --> 00:03:00,163
+FBI gọi kiểu gian lận này là lừa đảo tinh vi, dài hạn.
 
 58
-00:03:16,745 --> 00:03:18,777
-Nhưng chúng chỉ tồn tại trên màn hình.
+00:03:00,163 --> 00:03:01,666
+Dài hạn chính là mục đích.
 
 59
-00:03:19,157 --> 00:03:19,812
-Năm 2025,
+00:03:01,666 --> 00:03:04,607
+Lòng tin cần thời gian, và họ thừa thời gian.
 
 60
-00:03:19,812 --> 00:03:24,475
-lừa đảo đầu tư là tội phạm gây thiệt hại lớn nhất mà FBI ghi nhận.
+00:03:07,247 --> 00:03:08,465
+Mẹ, đây là Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-8,6 tỷ đô la thiệt hại được báo cáo.
+00:03:08,885 --> 00:03:12,410
+Ôi, nhìn cháu kìa. Chào Leo. Chào cục cưng của bà.
 
 62
-00:03:30,723 --> 00:03:34,844
-Bà Hale, có ai yêu cầu bà chuyển số tiền này không?
+00:03:12,910 --> 00:03:15,333
+Lần đầu tiên bà bế cháu trai trên tay.
 
 63
-00:03:35,544 --> 00:03:35,888
-Không.
+00:03:15,333 --> 00:03:17,601
+Còn trong tay kia, điện thoại đang rung.
 
 64
-00:03:35,888 --> 00:03:37,033
-Tiền của tôi.
+00:03:18,371 --> 00:03:21,326
+Chú anh có một ứng dụng giao dịch.
 
 65
-00:03:37,733 --> 00:03:39,549
-Mẹ ơi, Leo muốn chơi với mẹ!
+00:03:21,326 --> 00:03:24,387
+Tháng này anh lời 40 phần trăm.
 
 66
-00:03:51,149 --> 00:03:54,025
-Mẹ đã hủy hẹn ba Chủ nhật liền.
+00:03:25,157 --> 00:03:29,141
+Để anh chỉ em nhé? Bắt đầu với một nghìn.
 
 67
-00:03:54,725 --> 00:03:55,970
-Chúc mừng sinh nhật mẹ.
+00:03:29,561 --> 00:03:31,235
+Chỉ một nghìn. Thử xem thôi.
 
 68
-00:03:55,970 --> 00:03:57,090
-Cả nhà đã đợi mẹ.
+00:03:31,735 --> 00:03:36,343
+Một tuần sau, ứng dụng hiện $1,412. Có hiệu quả.
 
 69
-00:04:02,540 --> 00:04:05,619
-Khi tiền tiết kiệm cạn, nền tảng đưa ra một khoản vay,
+00:03:36,343 --> 00:03:37,879
+Hoặc có vẻ như vậy.
 
 70
-00:04:05,619 --> 00:04:07,246
-để bà đầu tư thêm nữa.
+00:03:38,299 --> 00:03:41,717
+40 phần trăm? Ruth, chẳng có gì lời 40 phần trăm.
 
 71
-00:04:07,246 --> 00:04:09,221
-FBI mô tả đúng nước đi này.
+00:03:42,137 --> 00:03:43,131
+Thật mà, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Mỗi đô la bà gửi đều vào ví do kẻ lừa đảo kiểm soát.
+00:03:43,131 --> 00:03:45,553
+Tôi thấy rõ trên màn hình đây.
 
 73
-00:04:12,782 --> 00:04:15,432
-Số dư trên màn hình là một bức ảnh, không phải tiền.
+00:03:45,973 --> 00:03:47,476
+Hôm nay Leo nói được từ đầu tiên.
 
 74
-00:04:15,812 --> 00:04:17,729
-Và hãy để ý câu hỏi của ngân hàng.
+00:03:47,476 --> 00:03:48,729
+Mẹ phải nghe mới được.
 
 75
-00:04:17,729 --> 00:04:19,041
-Đó là câu hỏi đúng.
+00:03:49,229 --> 00:03:50,172
+Đây là bước ngoặt.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth đã ở phía bên kia rồi.
+00:03:50,172 --> 00:03:53,165
+Theo FBI, những kẻ lừa đảo này giả làm người trong cuộc,
 
 77
-00:04:24,740 --> 00:04:26,227
-Mẹ ơi, hắn không có thật.
+00:03:53,165 --> 00:03:55,882
+và cho nạn nhân xem khoản lời không hề tồn tại.
 
 78
-00:04:26,227 --> 00:04:28,966
-Bức ảnh đó là của người khác.
+00:03:56,222 --> 00:04:01,930
+FTC cảnh báo kẻ lừa đảo tình cảm thậm chí có thể đề nghị giúp bạn bắt đầu đầu tư tiền điện tử.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, tôi sẽ gọi cảnh sát.
+00:04:02,270 --> 00:04:03,346
+Con số tăng lên.
 
 80
-00:04:38,036 --> 00:04:38,822
-Làm ơn về đi.
+00:04:03,346 --> 00:04:05,378
+Nhưng chúng chỉ tồn tại trên màn hình.
 
 81
-00:04:43,972 --> 00:04:44,782
-Mẹ ơi, nghe máy đi.
+00:04:05,718 --> 00:04:11,063
+Năm 2025, lừa đảo đầu tư là tội phạm gây thiệt hại lớn nhất mà FBI ghi nhận.
 
 82
-00:04:44,782 --> 00:04:45,717
-Làm ơn nghe máy.
+00:04:11,063 --> 00:04:13,654
+$8.6 tỷ thiệt hại được báo cáo.
 
 83
-00:04:46,417 --> 00:04:48,186
-Tiệc của Leo vào thứ Bảy.
+00:04:16,294 --> 00:04:20,415
+Bà Hale, có ai đang yêu cầu bà chuyển số tiền này không?
 
 84
-00:04:48,186 --> 00:04:49,758
-Nó cứ hỏi về mẹ.
+00:04:20,835 --> 00:04:22,324
+Không. Tiền của tôi.
 
 85
-00:04:50,358 --> 00:04:53,476
-Giờ đây, những người yêu thương bà nghe như kẻ thù.
+00:04:22,744 --> 00:04:24,560
+Mẹ ơi, Leo muốn chơi với mẹ!
 
 86
-00:04:53,856 --> 00:04:55,004
-Đó không phải yếu đuối.
+00:04:24,980 --> 00:04:26,861
+Hôm nay không được, con. Mẹ bận.
 
 87
-00:04:55,004 --> 00:04:55,922
-Đó là có chủ đích.
+00:04:27,361 --> 00:04:29,804
+Số dư đạt $186,000.
 
 88
-00:04:55,922 --> 00:04:57,816
-Mỗi sáng chỉ có một giọng nói,
+00:04:29,804 --> 00:04:32,415
+Rồi ứng dụng đề nghị cho bà vay.
 
 89
-00:04:57,816 --> 00:05:01,603
-và những người hỏi câu khó bắt đầu giống như mối đe dọa.
+00:04:33,185 --> 00:04:37,589
+Mình sắp tới nơi rồi, em yêu. Ngôi nhà bên biển của chúng ta.
 
 90
-00:05:01,983 --> 00:05:04,869
-Lời khuyên của FTC trái ngược với điều Daniel muốn.
+00:04:38,009 --> 00:04:40,886
+Mẹ đã hủy hẹn với tụi con ba Chủ nhật liền.
 
 91
-00:05:04,869 --> 00:05:06,258
-Hãy nói chuyện với người bạn tin tưởng.
+00:04:41,306 --> 00:04:43,670
+Chúc mừng sinh nhật mẹ. Cả nhà đã đợi mẹ.
 
 92
-00:05:06,638 --> 00:05:09,532
-Năm 2025, FBI nhận hơn 23.000
+00:04:44,170 --> 00:04:46,088
+Nến trên bánh cháy dần.
 
 93
-00:05:09,532 --> 00:05:13,243
-khiếu nại về lừa đảo lòng tin và lừa tình.
+00:04:46,088 --> 00:04:49,022
+Gương mặt Ruth được chiếu sáng bởi điện thoại, không phải nến.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo cứ hỏi sao mình không được đến nhà bà.
+00:04:49,362 --> 00:04:52,442
+Khi tiền tiết kiệm cạn, nền tảng đề nghị cho vay,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, Joan đây.
+00:04:52,442 --> 00:04:54,068
+để bà có thể đầu tư nhiều hơn nữa.
 
 96
-00:05:37,977 --> 00:05:38,919
-Tôi vẫn ở đây.
+00:04:54,068 --> 00:04:56,044
+FBI mô tả đúng nước đi này.
 
 97
-00:05:38,919 --> 00:05:39,422
-Gọi cho tôi nhé.
+00:04:56,384 --> 00:04:59,564
+Mỗi đô la bà gửi đều vào ví do kẻ lừa đảo kiểm soát.
 
 98
-00:05:49,922 --> 00:05:53,138
-Theo FBI, khi nạn nhân cố rút tiền,
+00:04:59,564 --> 00:05:02,214
+Số dư trên màn hình là một bức hình, không phải tiền.
 
 99
-00:05:53,138 --> 00:05:55,535
-họ bị bảo phải đóng thuế và phí trước.
+00:05:02,554 --> 00:05:04,471
+Và hãy để ý câu hỏi của ngân hàng.
 
 100
-00:05:55,915 --> 00:05:56,437
-Họ trả.
+00:05:04,471 --> 00:05:05,783
+Đó là câu hỏi đúng.
 
 101
-00:05:56,437 --> 00:05:57,828
-Số dư không hề nhúc nhích.
+00:05:05,783 --> 00:05:07,852
+Ruth đã ở phía bên kia rồi.
 
 102
-00:05:57,828 --> 00:06:00,146
-Rồi kẻ lừa đảo có thể biến mất.
+00:05:10,492 --> 00:05:11,979
+Mẹ, ông ta không có thật.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth bán căn nhà bà đã sống 30 năm.
+00:05:11,979 --> 00:05:14,718
+Tấm ảnh đó là của người khác.
 
 104
-00:06:03,211 --> 00:06:04,833
-Khoản phí được lấy từ tiền bán nhà.
+00:05:15,138 --> 00:05:16,848
+Các người không hiểu anh ấy như tôi.
 
 105
-00:06:29,263 --> 00:06:30,060
-Mẹ ơi, làm ơn.
+00:05:17,618 --> 00:05:20,876
+Họ không muốn em hạnh phúc, Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-Đừng gửi gì nữa.
+00:05:20,876 --> 00:05:22,162
+Chỉ có anh nhìn thấy em.
 
 107
-00:06:32,420 --> 00:06:34,092
-Thứ Hai Leo bắt đầu đi học.
+00:05:22,582 --> 00:05:24,602
+Ruth, tôi sẽ gọi cảnh sát.
 
 108
-00:06:34,092 --> 00:06:35,227
-Nó làm cho mẹ một tấm thiệp.
+00:05:25,022 --> 00:05:25,809
+Làm ơn về đi.
 
 109
-00:06:35,827 --> 00:06:37,633
-Rồi đến làn sóng thứ hai.
+00:05:26,309 --> 00:05:28,080
+Joan ra về. Cánh cửa đóng lại.
 
 110
-00:06:37,633 --> 00:06:40,314
-FBI cảnh báo nạn nhân lại bị nhắm tới
+00:05:28,080 --> 00:05:30,645
+Và một tình bạn cả đời im bặt.
 
 111
-00:06:40,314 --> 00:06:43,984
-bởi các dịch vụ thu hồi giả hứa lấy lại tiền,
+00:05:31,065 --> 00:05:32,810
+Mẹ, nghe máy đi. Xin mẹ nghe máy.
 
 112
-00:06:43,984 --> 00:06:44,975
-với thêm một khoản phí.
+00:05:33,230 --> 00:05:34,998
+Tiệc của Leo vào thứ Bảy.
 
 113
-00:06:45,355 --> 00:06:45,850
-Năm 2025,
+00:05:34,998 --> 00:05:36,570
+Thằng bé cứ hỏi mẹ mãi.
 
 114
-00:06:45,850 --> 00:06:50,857
-hơn một triệu khiếu nại đã gửi đến Trung tâm Khiếu nại Tội phạm Internet của FBI.
+00:05:37,070 --> 00:05:40,188
+Giờ đây, những người thương bà nghe như kẻ thù.
 
 115
-00:06:51,237 --> 00:06:56,035
-Người trên 60 tuổi báo cáo mất hơn 7,5 tỷ đô la.
+00:05:40,528 --> 00:05:42,636
+Đó không phải yếu đuối. Đó là thiết kế.
 
 116
-00:06:56,035 --> 00:06:58,789
-Trung bình khoảng 38.500 đô la mỗi người.
+00:05:42,636 --> 00:05:44,515
+Một giọng nói luôn ở đó mỗi sáng,
 
 117
-00:07:02,419 --> 00:07:04,094
-Con tìm thấy mẹ rồi.
+00:05:44,515 --> 00:05:48,275
+còn những người hỏi câu khó bắt đầu giống như mối đe dọa.
 
 118
-00:07:09,444 --> 00:07:10,164
-Mẹ xin lỗi.
+00:05:48,615 --> 00:05:51,501
+Lời khuyên của FTC trái ngược hẳn với điều Daniel muốn.
 
 119
-00:07:10,864 --> 00:07:11,334
-Đừng mà.
+00:05:51,501 --> 00:05:52,891
+Hãy nói chuyện với người bạn tin tưởng.
 
 120
-00:07:11,334 --> 00:07:12,743
-Mẹ về nhà với chúng con.
+00:05:53,231 --> 00:05:59,836
+Năm 2025, FBI nhận hơn 23,000 khiếu nại về lừa đảo lòng tin và tình cảm.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth không phải một người phụ nữ.
+00:06:02,826 --> 00:06:04,759
+Bước cuối cùng, em yêu.
 
 122
-00:07:34,636 --> 00:07:36,113
-Bà là hàng nghìn người.
+00:06:04,759 --> 00:06:09,642
+Trả phí giải ngân, và 2 triệu là của em.
 
 123
-00:07:36,493 --> 00:07:40,011
-Nếu ai đó bạn chưa từng gặp đang dạy bạn đầu tư,
+00:06:09,642 --> 00:06:11,372
+Rồi anh về nhà.
 
 124
-00:07:40,011 --> 00:07:40,314
-hãy dừng lại.
+00:06:11,872 --> 00:06:14,236
+Để trả khoản đó, Ruth rao bán căn nhà.
 
 125
-00:07:40,314 --> 00:07:42,134
-Và gọi cho người bạn thực sự quen biết.
+00:06:14,576 --> 00:06:17,102
+Bà cố rút tiền ra.
 
 126
-00:07:42,514 --> 00:07:46,036
-Nếu điều này đã xảy ra với bạn, hoặc người bạn yêu thương,
+00:06:17,102 --> 00:06:20,813
+Ứng dụng đòi trước 20 phần trăm thuế. $96,000.
 
 127
-00:07:46,036 --> 00:07:47,311
-hãy báo cáo tại ic3.gov.
+00:06:21,233 --> 00:06:24,082
+Leo cứ hỏi sao mình không đến nhà bà được.
 
 128
-00:07:47,311 --> 00:07:48,343
-Và hãy kể với ai đó.
+00:06:24,502 --> 00:06:26,952
+Ruth, Joan đây. Tôi vẫn ở đây. Gọi tôi nhé.
 
 129
-00:07:48,343 --> 00:07:49,679
-Đó là nơi nó dừng lại.
+00:06:27,452 --> 00:06:29,522
+Bà ký giấy tờ trên đầu gối.
 
 130
-00:07:50,059 --> 00:07:51,298
+00:06:29,522 --> 00:06:31,592
+Cây bút dừng lại, chỉ một chút.
+
+131
+00:06:31,592 --> 00:06:32,533
+Rồi bà ký.
+
+132
+00:06:32,873 --> 00:06:34,668
+Người dọn nhà khiêng hết mọi thứ.
+
+133
+00:06:34,668 --> 00:06:36,126
+Chỉ còn lại chiếc ghế bành của bà.
+
+134
+00:06:36,466 --> 00:06:38,863
+Khi nạn nhân cố rút tiền,
+
+135
+00:06:38,863 --> 00:06:42,079
+FBI cho biết, họ bị yêu cầu trả thuế và phí trước.
+
+136
+00:06:42,419 --> 00:06:44,363
+Họ trả. Số dư không bao giờ nhúc nhích.
+
+137
+00:06:44,363 --> 00:06:46,650
+Rồi kẻ lừa đảo có thể biến mất.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth đã bán căn nhà bà sống suốt 30 năm.
+
+139
+00:06:49,675 --> 00:06:51,297
+Khoản phí lấy từ tiền bán nhà.
+
+140
+00:06:54,017 --> 00:06:56,512
+Một căn hộ thuê nhỏ. Vẫn chiếc ghế ấy.
+
+141
+00:06:56,512 --> 00:07:00,287
+Sinh nhật thứ 67, cửa sổ nhìn ra một bức tường gạch.
+
+142
+00:07:00,627 --> 00:07:01,805
+Bà nhắn cho Daniel.
+
+143
+00:07:01,805 --> 00:07:03,545
+Tin nhắn không gửi được.
+
+144
+00:07:03,545 --> 00:07:05,172
+Tài khoản không còn tồn tại.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel? Daniel, xin anh. Xin anh trả lời em.
+
+146
+00:07:09,243 --> 00:07:11,086
+Ba ngày sau, một tin nhắn mới.
+
+147
+00:07:11,086 --> 00:07:13,793
+Một đơn vị thu hồi nói có thể lấy lại tiền cho bà.
+
+148
+00:07:13,793 --> 00:07:14,714
+Với một khoản phí nhỏ.
+
+149
+00:07:15,134 --> 00:07:17,591
+Mẹ, xin mẹ. Đừng gửi gì nữa.
+
+150
+00:07:18,011 --> 00:07:19,587
+Mẹ xấu hổ quá, Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Thứ Hai Leo bắt đầu đi học. Thằng bé làm thiệp cho mẹ.
+
+152
+00:07:23,314 --> 00:07:25,120
+Và rồi làn sóng thứ hai ập đến.
+
+153
+00:07:25,120 --> 00:07:27,801
+FBI cảnh báo nạn nhân lại bị nhắm tới,
+
+154
+00:07:27,801 --> 00:07:31,471
+bởi các dịch vụ thu hồi giả hứa lấy lại tiền,
+
+155
+00:07:31,471 --> 00:07:32,462
+với thêm một khoản phí.
+
+156
+00:07:32,802 --> 00:07:38,304
+Năm 2025, hơn một triệu khiếu nại gửi đến Trung tâm Khiếu nại Tội phạm Internet của FBI.
+
+157
+00:07:38,644 --> 00:07:43,442
+Người trên 60 tuổi báo cáo mất hơn $7.5 tỷ.
+
+158
+00:07:43,442 --> 00:07:46,196
+Trung bình khoảng $38,500 mỗi người.
+
+159
+00:07:48,836 --> 00:07:50,511
+Tụi con tìm thấy mẹ rồi.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo trèo lên tay ghế của bà, như ngày trước.
+
+161
+00:07:54,720 --> 00:07:55,439
+Mẹ xin lỗi.
+
+162
+00:07:55,859 --> 00:07:57,738
+Đừng xin lỗi. Mẹ về nhà với tụi con.
+
+163
+00:07:58,158 --> 00:07:59,927
+Mẹ mất hết rồi, Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Mẹ không mất tụi con, mẹ à.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth úp điện thoại xuống.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo nắm tay bà.
+
+167
+00:08:06,388 --> 00:08:09,840
+Trên màn hình, con số vẫn như mọi khi.
+
+168
+00:08:09,840 --> 00:08:10,154
+Không.
+
+169
+00:08:10,494 --> 00:08:15,444
+Năm 2025, người Mỹ báo cáo mất $929 triệu vì lừa đảo tình cảm.
+
+170
+00:08:15,444 --> 00:08:19,176
+Và đó chỉ là những khoản được báo cáo.
+
+171
+00:08:19,516 --> 00:08:23,610
+$584 triệu trong số đó là của người trên 60 tuổi.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth không phải một người phụ nữ. Bà là hàng nghìn người.
+
+173
+00:08:27,061 --> 00:08:30,901
+Nếu một người bạn chưa từng gặp đang dạy bạn đầu tư, hãy dừng lại.
+
+174
+00:08:30,901 --> 00:08:32,701
+Và gọi cho một người bạn quen biết.
+
+175
+00:08:33,041 --> 00:08:37,818
+Nếu điều này đã xảy ra với bạn hoặc người thân, hãy báo cáo tại ic3.gov.
+
+176
+00:08:37,818 --> 00:08:40,206
+Và hãy kể với ai đó. Mọi chuyện dừng lại ở đó.
+
+177
+00:08:40,546 --> 00:08:41,786
 Đây là Siphon Files.
