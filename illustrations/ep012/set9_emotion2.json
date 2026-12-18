@@ -1,0 +1,15 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige documentary drama, shot on 35mm film with a 40mm lens, real people with natural skin texture and real emotion, low-key moody lighting, a warm tungsten practical lamp and a cold blue phone glow, deep plum and charcoal shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions.",
+ "images": [
+  {
+   "id": "c1r_ruth_meets_leo",
+   "prompt": "Evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater gently places Leo, a newborn baby boy swaddled in a pale blue knitted blanket, into the arms of Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, with a hopeful light in her eyes; Ruth cradles his head on her elbow and looks down at him, laughing and crying with joy. Both women's faces visible.",
+   "seed": 18100
+  },
+  {
+   "id": "d6c2_ruth_phone_cake",
+   "prompt": "Night, a dark kitchen. Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired sits alone at the table, her face lit cold blue by the smartphone in her hands, while in the foreground a birthday cake with burning candles stands forgotten, wax dripping. The phone's screen faces away from the camera.",
+   "seed": 18101
+  }
+ ]
+}

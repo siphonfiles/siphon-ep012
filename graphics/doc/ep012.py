@@ -128,29 +128,33 @@ def build(tl):
     # ---------------- COLD OPEN (2026) ----------------
     T.append((0.0, st["o1"], blank, {}))
     L("o1", IL("o1_flat_night", "in", kicker="2026"))
-    L("o2", APP("zero", value=1412.0, sub="dark"))
+    L("o1b", IL("o1b_door_knock", "in", kicker="CLAIRE"))
+    L("o2", IL("o2_phone_armrest_glow", "in"), APP("zero", value=1412.0, sub="dark"), cuts=[0.5])
     L("o3", IL("o3_chair_dark", "in", statement="She never chose to give her money away."),
         IL("o3_table_for_two", "in", statement="A man asked her to."))
     L("o4", IL("o4_phone_in_hands", "in", kicker="SEVEN YEARS", statement="One phone."))
     L("o5", P(R.title_ep))
-    L("o6", P(R.composite_note))
+    L("o6", P(R.composite_note), IL("o7_case_files", "in", kicker="FBI · FTC", statement="Every step is real."))
     L("o7", P(N.episode_map, rows=[("THE MESSAGE", "HOW IT FOUND HER"), ("THE MONEY", "WHERE IT REALLY WENT"),
                                     ("THE END", "WHAT THE FBI SAYS")], ticks=[0.8, 1.8, 2.8],
               title="YEAR BY YEAR"),
-        IL("o7_case_files", "in", kicker="FBI · FTC", statement="What is really happening."))
+        ST("Year by year.", S.AMBER, v=6))
 
     # ---------------- 2019 ----------------
     YEAR(2019, "THE MESSAGE", None)
     L("a1", IL("a1_doorway_daughter", "in", kicker="CLAIRE · HER DAUGHTER"))
-    L("a2", IL("a2_empty_second_chair", "in", kicker="WIDOWED"))
+    L("a1r", IL("a1r_ruth_fine", "in", kicker="RUTH · 61"))
+    L("a2", IL("a2_two_cups", "in"), IL("a2_empty_second_chair", "in", kicker="WIDOWED"), cuts=[0.5])
     L("a3", IL("a3_friend_tea", "in", kicker="JOAN · HER FRIEND"))
-    L("a4", IL("a4_phone_face_down", "in"),
-        CHAT([(0.3, False, "Hi Linda! Still on for Sunday?")], name="Unknown", sub="+1 · new number", initial="?",
-             stamp="TUESDAY 9:12 PM"))
-    L("a5", CHAT([(0.2, True, "Wrong number, dear."), (1.6, False, "So sorry! You sound lovely though."),
-                  (2.6, False, "I'm Daniel.")], name="Unknown", sub="+1 · new number", initial="?"),
-        IL("a5_glasses_and_phone", "in"), cuts=[0.62])
-    L("a6", IL("a6_night_glow", "in", kicker="1:14 AM"))
+    L("a3r", IL("a3r_ruth_maybe", "in"))
+    L("a4", IL("a4_phone_face_down", "in", kicker="TUESDAY NIGHT"))
+    L("a4d", CHAT([(0.4, False, "Hi Linda! Still on for Sunday?")], name="Unknown", sub="+1 · new number",
+                  initial="?", stamp="TUESDAY 9:12 PM"))
+    L("a5", IL("a5_glasses_and_phone", "in"))
+    L("a5d", CHAT([(0.1, True, "Wrong number, dear."), (0.4, False, "So sorry! You sound lovely, though."),
+                   (2.2, False, "I'm Daniel.")], name="Unknown", sub="+1 · new number", initial="?"),
+        IL("a5d_ruth_smiles_phone", "in"), cuts=[0.55])
+    L("a6", IL("a6_night_glow", "in", kicker="1:14 AM"), IL("a6b_ruth_laughing", "in"), cuts=[0.5])
     L("a7", P(E.explainer_v, v=0, name="THE FBI CALLS IT", lines=[(0.3, "A confidence"), (0.9, "or romance scam")],
               source="[S1]"),
         ST("You think it's a relationship. It's a con.", S.AMBER, v=0))
@@ -165,11 +169,18 @@ def build(tl):
     L("b1", IL("b1_friend_coat", "in", kicker="JOAN"))
     L("b2", IL("b2_phone_to_chest", "in"))
     L("b3", IL("b3_kitchen_daughter", "in", kicker="CLAIRE"))
-    L("b4", P(R.video_call, v=0), IL("b4_oil_rig_night", "right", kicker="WHAT HE SAID", statement="An oil rig."))
-    L("b5", P(R.photo_message, v=1), IL("b5_hard_hat", "in"))
+    L("b3r", IL("b3r_ruth_defensive", "in"))
+    L("b4", P(R.video_call, v=0))
+    L("b4d", IL("b4d_ruth_dark_call", "in"),
+        CHAT([(0.3, False, "The camera's broken, sweetheart."), (1.4, False, "The signal out here on the rig is terrible.")]),
+        IL("b4_oil_rig_night", "right", kicker="WHAT HE SAID", statement="An oil rig."))
+    L("b5", P(R.photo_message, v=1))
+    L("b5d", IL("b5d_ruth_touches_photo", "in"), IL("b5_hard_hat", "in", statement="Two more months."), cuts=[0.55])
     L("b6", IL("b6_christmas_phone", "in", kicker="CHRISTMAS · ON VIDEO"))
     L("b6b", IL("b6b_baby_shoes", "in", kicker="A GRANDSON"))
-    L("b6c", IL("b6c_back_to_phone", "in"))
+    L("b6r", IL("b6r_ruth_joy", "in"))
+    L("b6c", IL("b6c_back_to_phone", "in"),
+        CHAT([(0.3, False, "Merry Christmas, my darling."), (1.2, False, "I wish I was there.")]), cuts=[0.5])
     L("b7", P(S.checklist, title="DANIEL", items=[(0.3, "Engineer on an oil rig"), (1.4, "Never on camera")]),
         IL("b8_military_boots", "in", statement="Far away. Always busy."))
     L("b8", P(N.paper_note, v=0, title="FTC · THE STORIES THEY TELL", items=[(0.3, "Working on an oil rig"),
@@ -180,19 +191,23 @@ def build(tl):
     L("b9", P(R.red_flags, title="SIGN 1", items=[(0.3, "Never meets"), (1.2, "Never on camera")], source="[S2]"),
         IL("b9_torn_ticket", "in", statement="There's always a reason."))
     L("b10", IL("b10_morning_coffee", "in", kicker="EVERY MORNING", statement="He asked for nothing."))
+    L("b10d", CHAT([(0.3, False, "Good morning, beautiful."), (1.3, False, "Did you sleep well?")], stamp="7:02 AM"))
     L("b11", P(E.quote_v, v=0, quote="A sophisticated, long-term scam.", who="FBI · IC3", source="[S1]"),
         IL("b11_hourglass", "in", statement="Trust takes time."))
 
     # ---------------- 2021 ----------------
     YEAR(2021, "THE INVESTMENT", 2020)
     L("c1", IL("c1_daughter_baby_door", "in", kicker="LEO"))
-    L("c2", IL("c2_grandma_baby", "in"))
-    L("c3", CHAT([(0.3, False, "My uncle runs a trading app."), (1.5, False, "I made forty percent this month.")]),
+    L("c1r", IL("c1r_ruth_meets_leo", "in"))
+    L("c2", IL("c2_grandma_baby", "in"), IL("c2b_grandma_baby", "in"), cuts=[0.55])
+    L("c3", CHAT([(0.3, False, "My uncle runs a trading app."), (1.8, False, "I made forty percent this month.")]),
         IL("c3_hands_typing", "in"), cuts=[0.6])
     L("c4", CHAT([(0.3, False, "Want me to show you?"), (1.4, False, "Start with a thousand.")]),
         IL("c4_bank_card", "in"), cuts=[0.6])
+    L("c4r", IL("c4r_ruth_card", "in"))
     L("c5", APP("balance", value=1412.0, sub="+41.2% this month"), IL("c5_glow_on_hair", "in"), cuts=[0.6])
     L("c6", IL("c6_friend_kitchen", "in", kicker="JOAN"))
+    L("c6r", IL("c6r_ruth_shows_phone", "in"))
     L("c6b", IL("c6b_rattle", "in", kicker="LEO · FIRST WORD"))
     L("c7", P(E.explainer_v, v=1, name="PER THE FBI", lines=[(0.3, "They pose as insiders"),
                                                              (1.3, "They show profits"), (2.3, "that do not exist")],
@@ -211,13 +226,14 @@ def build(tl):
     L("d1", IL("d1_bank_counter", "in", kicker="HER BANK"))
     L("d2", IL("d2_form_pulled_back", "in"))
     L("d3", IL("d3_toys_floor", "in", kicker="CLAIRE"))
+    L("d3r", IL("d3r_ruth_ignores_leo", "in"))
     L("d4", APP("loan", value=186000.0, sub="+38.7% this year"), ST("A loan. To invest even more.", S.AMBER, v=3),
         cuts=[0.62])
     L("d5", CHAT([(0.3, False, "We're so close, my love."), (1.5, False, "Our house by the sea.")]),
         IL("d5_house_by_sea", "right"), cuts=[0.55])
     L("d6", IL("d6_empty_sunday_chair", "in", kicker="THREE SUNDAYS"))
     L("d6b", IL("d6b_birthday_cake", "in", kicker="HER BIRTHDAY"))
-    L("d6c", IL("d6c_candles_down", "in"))
+    L("d6c", IL("d6c2_ruth_phone_cake", "in"), IL("d6c_candles_down", "in"), cuts=[0.55])
     L("d7", P(R.loan_spiral, source="[S1]"), IL("d7_statements_drawer", "in", kicker="THE FBI DESCRIBES THIS MOVE"))
     L("d8", P(R.money_drain, source="[S1]"), IL("d8_empty_frame", "in", statement="A picture, not money."))
     L("d9", IL("d9_bank_door_night", "in", kicker="THE BANK ASKED", statement="The right question."),
@@ -227,8 +243,9 @@ def build(tl):
     YEAR(2023, "THE WALL", 2022)
     L("e1", IL("e1_daughter_photos", "in", kicker="CLAIRE"),
         ST("A stolen photo.", S.INK, v=5))
+    L("e1r", IL("e1r_ruth_snatches", "in"))
     L("e2", IL("e2_phone_to_chest_away", "in"),
-        CHAT([(0.3, False, "They don't want you to be happy."), (1.4, False, "Only I see you.")]), cuts=[0.4])
+        CHAT([(0.3, False, "They don't want you to be happy, Ruth."), (1.4, False, "Only I see you.")]), cuts=[0.4])
     L("e3", IL("e3_friend_coat_phone", "in", kicker="JOAN"))
     L("e4", IL("e4_hand_on_door", "in"))
     L("e5", IL("e5_door_closing_sofa", "in"))
@@ -247,12 +264,12 @@ def build(tl):
     YEAR(2024, "THE FEE", 2023)
     L("f1", CHAT([(0.3, False, "Last step, my love."), (1.4, False, "Pay the release fee and the two million is yours."),
                   (3.0, False, "Then I come home.")]),
-        IL("f1_packed_suitcase", "in"), cuts=[0.66])
+        IL("f1b_ruth_hopeful", "in"), IL("f1_packed_suitcase", "in"), cuts=[0.45, 0.75])
     L("f2", IL("f2_boxes_around_chair", "in", kicker="SOLD"))
     L("f3", APP("withdraw"), IL("f3_calculator_bills", "in"), cuts=[0.62])
     L("f4", IL("f4_toy_car_window", "in", kicker="CLAIRE"))
     L("f4b", IL("f4b_answering_machine", "in", kicker="JOAN · STILL CALLING"))
-    L("f4c", IL("f4c_signing_papers", "in"))
+    L("f4c", IL("f4c_signing_papers", "in"), IL("e6_phone_vibrating", "in"), cuts=[0.55])
     L("f5", IL("f5_movers_sofa", "in"), IL("f5b_chair_alone", "in"))
     L("f6", P(R.fee_stairs, source="[S1]"),
         IL("f6_vault_door", "in", kicker="PER THE FBI", statement="Taxes and fees first."))
@@ -266,11 +283,12 @@ def build(tl):
     L("g2", P(R.notice_screen, v=3, title="MESSAGE NOT DELIVERED",
               lines=["This account no longer exists."], col=S.GREY),
         IL("g2_dark_phone", "in"), cuts=[0.6])
-    L("g3", IL("g3_rain_brick_wall", "in"))
+    L("g3", IL("g3b_ruth_window_rain", "in"))
     L("g4", P(R.notice_screen, v=4, title="FUNDS RECOVERY UNIT",
               lines=["We can get your money back.", "Small fee."], col=R.BLUE, sender="Recovery Unit"),
         IL("g4_lifebuoy", "in"), cuts=[0.6])
     L("g5", IL("g5_phone_rain", "in", kicker="CLAIRE"))
+    L("g5r", IL("g5r_ruth_ashamed", "in"))
     L("g5b", IL("g5b_child_drawing", "in", kicker="FROM LEO"))
     L("g6", IL("g6_second_wave", "in", kicker="THE SECOND WAVE"),
         P(R.red_flags, v=1, title="PER THE FBI", items=[(0.3, "Fake recovery services"), (1.3, "One more fee")],
@@ -289,12 +307,14 @@ def build(tl):
     L("h2", IL("h2_boy_armrest", "in", kicker="LEO · 5"))
     L("h3", IL("h3_head_bowed", "in"))
     L("h4", IL("h4_daughter_hug", "in"))
+    L("h4r", IL("h4r_ruth_sobbing", "in"))
+    L("h4c", IL("h4c_family_embrace", "in"))
     L("h5", IL("h5_phone_face_down", "in"), IL("h5b_hands_holding", "in"))
     L("h6", APP("zero", value=0.0))
     year[0] = None
     L("h7", P(R.figure_card, value=929287469, lead="In 2025, Americans reported losing", tail="to romance scams.",
               source="FBI · IC3 · 2025 [S1]", v=0, count_for=2.0),
-        ST("And those are only the losses that were reported.", S.GREY, v=1), cuts=[0.66])
+        ST("And those are only the losses that were reported.", S.GREY, v=1), cuts=[0.55])
     L("h8", P(R.figure_card, value=584000000, lead="Of that,", tail="was lost by people over 60.",
               source="FBI · IC3 · 2025 [S1]", v=1, count_for=1.6))
     L("h9", IL("h9_many_armchairs", "in", statement="She's thousands of them."))
