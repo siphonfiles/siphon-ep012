@@ -1,0 +1,450 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige documentary drama, shot on 35mm film with a 40mm lens, real people with natural skin texture and real emotion, low-key moody lighting, a warm tungsten practical lamp and a cold blue phone glow, deep plum and charcoal shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions.",
+ "images": [
+  {
+   "id": "o1_flat_night",
+   "prompt": "Night, a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed sits in the armchair, three-quarter view, staring at a smartphone in her lap, rain on the window glass. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16000
+  },
+  {
+   "id": "o3_chair_dark",
+   "prompt": "An almost completely dark room. Close medium shot of Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed, sitting in a mustard-yellow velvet wingback armchair, her face lit only by the cold glow of the phone in her hands, a single tear on her cheek. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16001
+  },
+  {
+   "id": "o3_table_for_two",
+   "prompt": "A small round restaurant table set for two with a burning candle and two wine glasses, both chairs empty, warm candlelight, dark background, no people.",
+   "seed": 16002
+  },
+  {
+   "id": "o4_phone_in_hands",
+   "prompt": "Close-up of an older woman's wrinkled hands holding an old smartphone in her lap on an oatmeal knitted cardigan, a gold wedding ring on her finger, the screen facing away, cold blue glow on her fingers.",
+   "seed": 16003
+  },
+  {
+   "id": "o7_case_files",
+   "prompt": "Rows of grey metal filing cabinets in a dark government archive, one drawer pulled open with thick paper files, a desk lamp on, no people.",
+   "seed": 16004
+  },
+  {
+   "id": "a1_doorway_daughter",
+   "prompt": "Grey daytime in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater stands in the doorway, one hand on the door frame, looking with worry and tenderness at Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse who sits in the armchair wearing black, holding a cup of tea, lost in thought. Both faces visible.",
+   "seed": 16005
+  },
+  {
+   "id": "a2_empty_second_chair",
+   "prompt": "a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Two armchairs side by side; in one sits Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse dressed in black mourning clothes, looking sadly at the empty second armchair beside her, a framed wedding photo of an older couple on the side table. Her face visible, side light from the window.",
+   "seed": 16006
+  },
+  {
+   "id": "a3_friend_tea",
+   "prompt": "Afternoon in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf sits on the sofa leaning toward Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, holding her hand and smiling encouragingly, two porcelain tea cups and a plate of biscuits on the coffee table, Ruth smiles weakly. Both faces visible.",
+   "seed": 16007
+  },
+  {
+   "id": "a4_phone_face_down",
+   "prompt": "A smartphone lying face down on a lace doily on a small wooden side table, a cold blue glow leaking around its edges in a dim room, reading glasses beside it.",
+   "seed": 16008
+  },
+  {
+   "id": "a5_glasses_and_phone",
+   "prompt": "Evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, reading glasses pushed up on her head, holding a smartphone with both hands and reading it with a small curious half-smile. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16009
+  },
+  {
+   "id": "a6_night_glow",
+   "prompt": "Late night, 1 AM, a dark living room. Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes curled up in the mustard-yellow armchair under a knitted blanket, smiling warmly at the smartphone in her hands, a cold cup of tea beside her. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16010
+  },
+  {
+   "id": "a7_mask_on_table",
+   "prompt": "A white smiling theatre mask lying face up on a dark wooden table next to a smartphone, a single warm lamp, deep shadows.",
+   "seed": 16011
+  },
+  {
+   "id": "a8_corridor_door",
+   "prompt": "A dark hallway with a closed door at the end, a thin line of cold blue light under it, everything else in shadow.",
+   "seed": 16012
+  },
+  {
+   "id": "a9_wedding_rings",
+   "prompt": "Two worn gold wedding rings in a small porcelain dish on a windowsill, soft grey morning light, rain drops on the glass.",
+   "seed": 16013
+  },
+  {
+   "id": "a9_notification_hallway",
+   "prompt": "Seen from a dark hallway at night: a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, empty, a single smartphone lighting up on the arm of the mustard-yellow armchair, a cold blue glow on the wallpaper.",
+   "seed": 16014
+  },
+  {
+   "id": "b1_friend_coat",
+   "prompt": "Evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf, wearing her coat and holding a handbag, pauses at the door and looks back with a knowing teasing smile at Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes, who sits in the armchair blushing and smiling at her phone. Both faces visible.",
+   "seed": 16015
+  },
+  {
+   "id": "b2_phone_to_chest",
+   "prompt": "Close medium shot of Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes pressing a smartphone against her chest with both hands, eyes closed, smiling shyly like a young girl in love, warm lamp light.",
+   "seed": 16016
+  },
+  {
+   "id": "b3_kitchen_daughter",
+   "prompt": "A family kitchen in the evening. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater leans against the counter with arms crossed, frowning with concern, looking toward Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes who stands in the doorway holding her phone, avoiding her eyes. Both faces visible.",
+   "seed": 16017
+  },
+  {
+   "id": "b4_oil_rig_night",
+   "prompt": "An offshore oil rig at night on a dark open sea, its lights glowing through drifting fog, cold and remote, no people visible.",
+   "seed": 16018
+  },
+  {
+   "id": "b5_hard_hat",
+   "prompt": "A white construction hard hat resting on a metal desk under a single lamp, dark industrial room, no people.",
+   "seed": 16019
+  },
+  {
+   "id": "b6_christmas_phone",
+   "prompt": "Christmas evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair with a small decorated Christmas tree and warm fairy lights. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes sits alone holding a tablet at arm's length for a video call; on the tablet screen a smiling Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater and her husband wave from their own kitchen with a Christmas tree. Ruth smiles but glances at her phone in her other hand.",
+   "seed": 16020
+  },
+  {
+   "id": "b6b_baby_shoes",
+   "prompt": "Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater, glowing with happiness, holds up a black-and-white ultrasound printout and a pair of tiny knitted baby shoes toward the camera, as if on a video call, laughing with tears in her eyes, warm kitchen light.",
+   "seed": 16021
+  },
+  {
+   "id": "b6c_back_to_phone",
+   "prompt": "Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes in the armchair beside a small Christmas tree with fairy lights, her smile fading as she looks down at her phone again, the glow on her face. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16022
+  },
+  {
+   "id": "b8_military_boots",
+   "prompt": "A pair of military boots and a green duffel bag next to an empty airport gate seat, night, no people.",
+   "seed": 16023
+  },
+  {
+   "id": "b9_torn_ticket",
+   "prompt": "A small plain cream paper envelope torn in half lying on a dark wooden table under a lamp, the paper completely blank, no printing.",
+   "seed": 16024
+  },
+  {
+   "id": "b10_morning_coffee",
+   "prompt": "Early morning golden light through lace curtains. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes sits in the mustard-yellow armchair in her dressing gown with a steaming cup of coffee, smiling tenderly at the phone in her other hand. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16025
+  },
+  {
+   "id": "b11_hourglass",
+   "prompt": "An antique hourglass on a windowsill, sand running, rain on the glass, dim light.",
+   "seed": 16026
+  },
+  {
+   "id": "c1_daughter_baby_door",
+   "prompt": "A warm lit front hallway. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater stands in the open front door at night, beaming, cradling Leo, a newborn baby boy swaddled in a pale blue knitted blanket, his little face peaceful securely in her arms against her chest, the baby's head supported in the crook of her elbow. Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes reaches toward them with both hands, overjoyed, tears of happiness. Both women's faces visible.",
+   "seed": 16027
+  },
+  {
+   "id": "c2_grandma_baby",
+   "prompt": "a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, evening. Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes sits in the armchair cradling Leo, a newborn baby boy swaddled in a pale blue knitted blanket, his little face peaceful securely in the crook of her left arm, the baby's head supported on her elbow, she gazes down at him lovingly, while a smartphone lights up and buzzes on the armrest beside her.",
+   "seed": 16028
+  },
+  {
+   "id": "c3_hands_typing",
+   "prompt": "Close-up of an older woman's wrinkled hands typing on a smartphone, an oatmeal cardigan sleeve, a cold glow, the screen facing away from the camera.",
+   "seed": 16029
+  },
+  {
+   "id": "c4_bank_card",
+   "prompt": "A plain matte navy-blue plastic card with a small gold chip and no printing on it, lying on a floral tablecloth next to reading glasses and a phone lying face down, warm lamp light.",
+   "seed": 16030
+  },
+  {
+   "id": "c5_glow_on_hair",
+   "prompt": "Dark room at night. Close shot of Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes leaning toward a phone, eyes wide with excitement, the cold glow brightening her face and silver hair. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16031
+  },
+  {
+   "id": "c6_friend_kitchen",
+   "prompt": "A kitchen table at night with two porcelain tea cups. Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf leans across the table, palm raised in disbelief, saying something firm; Ruth, a 63-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes sits opposite, defensive, holding her phone close. Both faces visible, warm pendant lamp.",
+   "seed": 16032
+  },
+  {
+   "id": "c6b_rattle",
+   "prompt": "A bright family kitchen. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater laughs with delight while filming with her phone Leo, a one-year-old baby boy with wispy light brown hair and big blue eyes, in a white onesie sitting in a wooden high chair, babbling his first word with a big gummy smile, holding a wooden rattle.",
+   "seed": 16033
+  },
+  {
+   "id": "c7_puppet_strings",
+   "prompt": "A worn mustard-yellow velvet wingback armchair in a dark room, thin glowing marionette strings descending from the darkness above toward it, no people.",
+   "seed": 16034
+  },
+  {
+   "id": "c8_gold_coins",
+   "prompt": "A small pile of shiny gold coins on a dark table in the cold glow of a nearby phone lying face down, no symbols.",
+   "seed": 16035
+  },
+  {
+   "id": "c10_complaint_archive",
+   "prompt": "A long dark corridor of tall shelves stacked with thick paper case folders, one hanging lamp, no people.",
+   "seed": 16036
+  },
+  {
+   "id": "d1_bank_counter",
+   "prompt": "Inside a quiet small-town bank. A concerned bank clerk, a man in his forties with glasses and a navy suit, leans over the marble counter, gently asking a question; Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes stands on the other side holding her handbag tightly, guarded. Both faces visible.",
+   "seed": 16037
+  },
+  {
+   "id": "d2_form_pulled_back",
+   "prompt": "Close-up of an older woman's hand with a gold wedding ring pulling a sheet of completely blank paper back across a marble bank counter, a pen beside it.",
+   "seed": 16038
+  },
+  {
+   "id": "d3_toys_floor",
+   "prompt": "a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, daytime. Leo, a one-year-old baby boy with wispy light brown hair and big blue eyes, in a white onesie sits on the carpet among scattered wooden toys, holding a toy toward the camera with a big smile, reaching up; in the background, out of focus, Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes sits in the armchair looking at her phone, not at him.",
+   "seed": 16039
+  },
+  {
+   "id": "d5_house_by_sea",
+   "prompt": "A white house by the sea at dusk, soft warm windows, calm water, dreamy and unreal, no people.",
+   "seed": 16040
+  },
+  {
+   "id": "d6_empty_sunday_chair",
+   "prompt": "A family Sunday lunch table in a warm dining room with served plates and glasses, one wooden chair pulled out and empty with an untouched plate in front of it, the room empty of people.",
+   "seed": 16041
+  },
+  {
+   "id": "d6b_birthday_cake",
+   "prompt": "A dining room in the evening. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater and Leo, a one-year-old baby boy with wispy light brown hair and big blue eyes, in a white onesie on her lap sit at a table with a birthday cake with lit candles, waiting, Claire looking sadly at the empty chair across from her, a phone in her hand.",
+   "seed": 16042
+  },
+  {
+   "id": "d6c_candles_down",
+   "prompt": "Close-up of birthday candles burned down to stubs, wax dripping onto the icing, a cold blue phone glow coming from the side, dark.",
+   "seed": 16043
+  },
+  {
+   "id": "d7_statements_drawer",
+   "prompt": "An open kitchen drawer full of folded bank letters and envelopes, warm lamp light, no readable text or logos.",
+   "seed": 16044
+  },
+  {
+   "id": "d8_empty_frame",
+   "prompt": "An empty ornate picture frame hanging on a dark wall, nothing inside it, a single lamp, a phone glowing on a table below.",
+   "seed": 16045
+  },
+  {
+   "id": "d9_bank_door_night",
+   "prompt": "The glass doors of a small-town bank at night, lights off inside, wet street, Ruth, a 64-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes in a beige raincoat walking away along the pavement, her face in profile under a street lamp.",
+   "seed": 16046
+  },
+  {
+   "id": "e1_daughter_photos",
+   "prompt": "a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair. Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater, upset, holds up two printed photographs toward Ruth, a 65-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes; both photos show the same smiling a handsome white man in his mid-fifties with thick silver hair, a neatly trimmed grey beard, bright blue eyes and a tanned weathered face, broad smile, one in a hard hat on an oil rig, one in a suit at a business event. Ruth turns her face away, hurt and angry. Both faces visible.",
+   "seed": 16047
+  },
+  {
+   "id": "e2_phone_to_chest_away",
+   "prompt": "A dim living room. Ruth, a 65-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes stands by a dark window, turning her body away, clutching her phone to her chest protectively, her jaw set, eyes wet.",
+   "seed": 16048
+  },
+  {
+   "id": "e3_friend_coat_phone",
+   "prompt": "At the front door at dusk. Joan, a 72-year-old Black American woman with short curly white hair, round tortoiseshell glasses and kind brown eyes, wearing a burgundy wool scarf in her coat holds a phone to her ear, looking back into the house with a worried, determined face.",
+   "seed": 16049
+  },
+  {
+   "id": "e4_hand_on_door",
+   "prompt": "Ruth, a 65-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes holds the front door open, cold light from outside, her face hard and tired as she asks someone to leave, a coat hook beside her.",
+   "seed": 16050
+  },
+  {
+   "id": "e5_door_closing_sofa",
+   "prompt": "A front door just closing, an empty sofa with a dent in the cushion and two tea cups left on the table, dim light, no people.",
+   "seed": 16051
+  },
+  {
+   "id": "e6_phone_vibrating",
+   "prompt": "A phone lying face down on the arm of a worn mustard-yellow velvet wingback armchair, vibrating, a cold blue glow around its edges in a dark room, no people.",
+   "seed": 16052
+  },
+  {
+   "id": "e6b_party_balloons",
+   "prompt": "A child's birthday party in a family living room with balloons and a cake. Leo, a two-year-old toddler boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt in a paper party hat stands by the window, looking out at the street, waiting for someone, a little sad.",
+   "seed": 16053
+  },
+  {
+   "id": "e7_silhouettes_glass",
+   "prompt": "Blurred figures of a family standing outside a front door, seen through frosted glass from inside a dark hallway.",
+   "seed": 16054
+  },
+  {
+   "id": "e8_single_lamp",
+   "prompt": "A large dark house at night with a single lamp lit in one window, seen from the garden.",
+   "seed": 16055
+  },
+  {
+   "id": "e10_complaint_pile",
+   "prompt": "A tall pile of paper complaint forms on a desk in a dark office, a desk lamp, no readable text.",
+   "seed": 16056
+  },
+  {
+   "id": "f1_packed_suitcase",
+   "prompt": "A small packed suitcase standing by a front door at night, a coat folded on top, waiting, no people.",
+   "seed": 16057
+  },
+  {
+   "id": "f2_boxes_around_chair",
+   "prompt": "a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a worn mustard-yellow velvet wingback armchair, half emptied: cardboard moving boxes stacked around the mustard-yellow armchair, where Ruth, a 66-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes sits, staring at her phone, grey light. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16058
+  },
+  {
+   "id": "f3_calculator_bills",
+   "prompt": "An old calculator and unpaid bills spread on a kitchen table under a lamp, no readable text or numbers.",
+   "seed": 16059
+  },
+  {
+   "id": "f4_toy_car_window",
+   "prompt": "Leo, a three-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt kneels on a sofa by the window at dusk, holding a small toy car, looking out at the empty street, his face reflected faintly in the glass, wistful.",
+   "seed": 16060
+  },
+  {
+   "id": "f4b_answering_machine",
+   "prompt": "An old landline phone with an answering machine, its small red light blinking, on a hallway table, dark.",
+   "seed": 16061
+  },
+  {
+   "id": "f4c_signing_papers",
+   "prompt": "Ruth, a 66-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face a little thinner and tired, dark circles under her eyes sits signing papers on her knee with a pen, the pen paused, her face hesitating, grey light, a cardboard box beside her.",
+   "seed": 16062
+  },
+  {
+   "id": "f5_movers_sofa",
+   "prompt": "Two movers carrying a sofa out through the front door, seen from behind, a worn mustard-yellow velvet wingback armchair left alone in the middle of an emptied living room.",
+   "seed": 16063
+  },
+  {
+   "id": "f5b_chair_alone",
+   "prompt": "A worn mustard-yellow velvet wingback armchair alone in a completely empty living room with bare walls and light marks where pictures used to hang, dusty grey light, no people.",
+   "seed": 16064
+  },
+  {
+   "id": "f6_vault_door",
+   "prompt": "A heavy steel vault door closed and locked, cold light, dark bank basement, no people.",
+   "seed": 16065
+  },
+  {
+   "id": "f8_keys_on_counter",
+   "prompt": "A set of house keys left on an empty kitchen counter in an emptied house, late afternoon light.",
+   "seed": 16066
+  },
+  {
+   "id": "f8b_house_moving_van",
+   "prompt": "A suburban family house at dusk with a moving van parked outside, the windows dark, no people.",
+   "seed": 16067
+  },
+  {
+   "id": "g1_rented_flat",
+   "prompt": "a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair, a small birthday card standing open on a table; Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed sits in the armchair alone, looking at the card without expression.",
+   "seed": 16068
+  },
+  {
+   "id": "g1b_card_on_table",
+   "prompt": "A small greeting card with a hand-drawn flower standing open on a bare table beside a single teacup, no text, grey light.",
+   "seed": 16069
+  },
+  {
+   "id": "g2_dark_phone",
+   "prompt": "A smartphone lying on a bare table with a dark screen, a faint reflection of a window in the glass, dim grey light.",
+   "seed": 16070
+  },
+  {
+   "id": "g3_rain_brick_wall",
+   "prompt": "a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Close shot of Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed staring at the phone in her lap, her face blank with shock, rain streaming down the window behind her. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 16071
+  },
+  {
+   "id": "g4_lifebuoy",
+   "prompt": "A red and white lifebuoy painted on a damp brick wall, flat and fake, harsh cold light.",
+   "seed": 16072
+  },
+  {
+   "id": "g5_phone_rain",
+   "prompt": "Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater sits in a parked car in the rain, holding her phone to her ear, crying, her forehead against her hand, raindrops on the windscreen.",
+   "seed": 16073
+  },
+  {
+   "id": "g5b_child_drawing",
+   "prompt": "A bright kitchen table. Leo, a four-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt kneels on a chair, tongue out in concentration, colouring a hand-made card with crayons, a drawing of a house and a sun, wearing a school backpack.",
+   "seed": 16074
+  },
+  {
+   "id": "g6_second_wave",
+   "prompt": "A dark ocean wave rising at night under a cold moon, foam, no people, no boats.",
+   "seed": 16075
+  },
+  {
+   "id": "g7_server_corridor",
+   "prompt": "A long corridor of computer servers with small blinking lights, cold blue, no people.",
+   "seed": 16076
+  },
+  {
+   "id": "h1_family_doorway",
+   "prompt": "In the doorway of a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair: Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater holding the hand of Leo, a five-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt, both looking in with tears and relief; in the foreground, out of focus, the back of the armchair.",
+   "seed": 16077
+  },
+  {
+   "id": "h2_boy_armrest",
+   "prompt": "a small bare rented flat with plain beige walls and a narrow window facing a close brick wall, a worn mustard-yellow velvet wingback armchair. Leo, a five-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt climbs onto the arm of the mustard-yellow armchair and leans against Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed, who turns from her phone to look at him, surprised, her eyes filling with tears.",
+   "seed": 16078
+  },
+  {
+   "id": "h3_head_bowed",
+   "prompt": "Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed in the mustard-yellow armchair, head bowed low, eyes closed, ashamed, a phone lying in her lap, soft window light.",
+   "seed": 16079
+  },
+  {
+   "id": "h4_daughter_hug",
+   "prompt": "Claire, a 37-year-old white woman with dark brown shoulder-length wavy hair, brown eyes and light freckles, wearing a dark green knit sweater kneels beside the mustard-yellow armchair and hugs Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed tightly, both crying, Ruth's face on Claire's shoulder, eyes closed, soft warm light.",
+   "seed": 16080
+  },
+  {
+   "id": "h5_phone_face_down",
+   "prompt": "A smartphone placed face down on the arm of a mustard-yellow velvet armchair, dark screen, warm light.",
+   "seed": 16081
+  },
+  {
+   "id": "h5b_hands_holding",
+   "prompt": "Close-up of a small child's hand holding an older woman's wrinkled hand with a gold ring, warm soft light.",
+   "seed": 16082
+  },
+  {
+   "id": "h9_many_armchairs",
+   "prompt": "A vast dark hall filled with rows of empty armchairs, each with a small phone glowing on its armrest, cold and silent.",
+   "seed": 16083
+  },
+  {
+   "id": "h10_two_hands_phone",
+   "prompt": "An older woman's hand and a younger woman's hand both resting on the same phone lying face down on a table, warm light.",
+   "seed": 16084
+  },
+  {
+   "id": "h10b_open_door",
+   "prompt": "A front door opening onto warm golden light from outside, seen from a dark hallway, no people.",
+   "seed": 16085
+  },
+  {
+   "id": "h11_chair_morning",
+   "prompt": "Soft morning sunlight in a warm family home. Ruth, a 68-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse with a hopeful light in her eyes sits in the mustard-yellow armchair by the window reading a picture book to Leo, a five-year-old boy with light brown curly hair and blue eyes, wearing a yellow striped T-shirt on her lap, both smiling, no phone in sight.",
+   "seed": 16086
+  },
+  {
+   "id": "daniel_rig_photo",
+   "prompt": "A smartphone selfie photo of a handsome white man in his mid-fifties with thick silver hair, a neatly trimmed grey beard, bright blue eyes and a tanned weathered face, broad smile, wearing an orange offshore work coverall and a white hard hat, on the steel deck of an offshore oil rig at sunset, the sea behind him, friendly and confident.",
+   "seed": 16087
+  },
+  {
+   "id": "daniel_profile",
+   "prompt": "A warm portrait photo of a handsome white man in his mid-fifties with thick silver hair, a neatly trimmed grey beard, bright blue eyes and a tanned weathered face, broad smile, wearing a navy polo shirt, outdoors on a sunny marina, soft natural light, looking into the camera.",
+   "seed": 16088
+  }
+ ]
+}
