@@ -1,0 +1,35 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige documentary drama, shot on 35mm film with a 40mm lens, real people with natural skin texture and real emotion, low-key moody lighting, a warm tungsten practical lamp and a cold blue phone glow, deep plum and charcoal shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions.",
+ "images": [
+  {
+   "id": "a2_two_cups_v1",
+   "prompt": "Early morning in a warm old kitchen with a window and a small table. Two identical white china teacups, both full of tea, side by side on the table, Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, wearing black under the cardigan, stands beside the table holding a white china teapot in both hands, completely still, looking down at the second full cup with quiet sad eyes, a small tired sad smile, her mouth and face clearly visible and calm, soft window light, a man's empty chair pushed in at the other side of the table.",
+   "seed": 21001
+  },
+  {
+   "id": "a2_two_cups_v2",
+   "prompt": "Early morning in a warm old kitchen with a window and a small table. Two identical white china teacups, both full of tea, side by side on the table, Ruth, a 61-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, wearing black under the cardigan, stands beside the table holding a white china teapot in both hands, completely still, looking down at the second full cup with quiet sad eyes, a small tired sad smile, her mouth and face clearly visible and calm, soft window light, a man's empty chair pushed in at the other side of the table.",
+   "seed": 21002
+  },
+  {
+   "id": "b6r_ruth_joy_v1",
+   "prompt": "Christmas evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a decorated Christmas tree with warm lights. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse sits in a worn mustard-yellow velvet wingback armchair holding a smartphone up in a video call with one hand, her other hand pressed flat on her chest over her heart, beaming with a wide open happy smile, joyful tears shining in her eyes, mouth and whole face clearly visible. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 21011
+  },
+  {
+   "id": "b6r_ruth_joy_v2",
+   "prompt": "Christmas evening in a cosy family living room with faded floral wallpaper, a floor lamp with a cream fabric shade, lace curtains, a decorated Christmas tree with warm lights. Ruth, a 62-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse sits in a worn mustard-yellow velvet wingback armchair holding a smartphone up in a video call with one hand, her other hand pressed flat on her chest over her heart, beaming with a wide open happy smile, joyful tears shining in her eyes, mouth and whole face clearly visible. The phone's screen faces away from the camera; its cold blue glow lights her face.",
+   "seed": 21012
+  },
+  {
+   "id": "g3b_ruth_window_rain_v1",
+   "prompt": "Night in a small bare rented flat with plain beige walls and a tall window, heavy rain streaming down the glass, city lights blurred outside. Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed, stands close to the rain-streaked window in profile three-quarter view, holding her phone to her ear with one hand, her other arm wrapped around her own waist, forehead almost touching the cold glass, crying quietly, a worn mustard-yellow velvet armchair behind her.",
+   "seed": 21021
+  },
+  {
+   "id": "g3b_ruth_window_rain_v2",
+   "prompt": "Night in a small bare rented flat with plain beige walls and a tall window, heavy rain streaming down the glass, city lights blurred outside. Ruth, a 67-year-old white American grandmother with a soft round face, warm hazel eyes, fine wrinkles and smile lines, short chin-length silver-white bob with a side part, small pearl stud earrings, wearing a soft oatmeal-beige knitted cardigan over a pale blue blouse, her face thin, pale and exhausted, eyes red-rimmed, stands close to the rain-streaked window in profile three-quarter view, holding her phone to her ear with one hand, her other arm wrapped around her own waist, forehead almost touching the cold glass, crying quietly, a worn mustard-yellow velvet armchair behind her.",
+   "seed": 21022
+  }
+ ]
+}
