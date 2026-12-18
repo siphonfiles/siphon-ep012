@@ -6,7 +6,20 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 tl = json.load(open(os.path.join(ROOT, "graphics/doc/ep012_full.timeline.json")))
 MAXC = 80
 
+SHOW = [("Thirty-four years", "34 years"), ("thirty-four years", "34 years"), ("forty percent", "40 percent"),
+        ("Forty percent", "40 percent"), ("fourteen minutes past one in the morning", "1:14 in the morning"),
+        ("one thousand, four hundred and twelve dollars", "$1,412"), ("Eight point six billion dollars", "$8.6 billion"),
+        ("one hundred and eighty-six thousand dollars", "$186,000"), ("twenty-three thousand", "23,000"),
+        ("two million", "2 million"), ("twenty percent", "20 percent"), ("Ninety-six thousand dollars", "$96,000"),
+        ("thirty years", "30 years"), ("sixty-seventh", "67th"), ("seven and a half billion dollars", "$7.5 billion"),
+        ("thirty-eight thousand five hundred dollars", "$38,500"), ("nine hundred and twenty-nine million dollars", "$929 million"),
+        ("Five hundred and eighty-four million", "$584 million"), ("over sixty", "over 60"), ("I C three dot gov", "ic3.gov"),
+        ("a million complaints", "a million complaints"), ("seven years", "seven years")]
+
 def chunks(text):
+    for a, b in SHOW:
+        text = text.replace(a, b)
+    text = text.replace("Mrs. ", "Mrs\u00a0")
     out = []
     for s in re.split(r"(?<=[.?!])\s+", text.strip()):
         while len(s) > MAXC:
@@ -16,7 +29,14 @@ def chunks(text):
             k = min(cut, key=lambda c: abs(c - len(s) / 2))
             out.append(s[:k].strip()); s = s[k:].strip()
         out.append(s)
-    return [c for c in out if c]
+    out = [c.replace("\u00a0", ". ") for c in out if c]
+    merged = []
+    for c in out:
+        if merged and len(merged[-1]) + 1 + len(c) <= 48:
+            merged[-1] += " " + c
+        else:
+            merged.append(c)
+    return merged
 
 cues = []
 for b in tl["beats"]:
