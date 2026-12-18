@@ -17,6 +17,7 @@
 | 2026-12-18 | **4K final `ep012doc-render-9`** (3840x2160, 9:02,5, -13,8 LUFS / vârf -4,7 dBFS), verificat pe cadre (0:44, 2:20, 7:06: imaginile refăcute); descărcat pe Mac în Downloads (`siphon_files_ep012_scale2.mp4`, 1,78 GB) pentru upload Unlisted |
 | 2026-12-18 | **Ep. 012 urcat ca UNLISTED:** YouTube `vlK3Ec-h40A` (https://youtu.be/vlK3Ec-h40A), 4K `ep012doc-render-9` (fișierul ales de proprietar); titlu „Romance Scam: 7 Years With a Man Who Never Existed”, descriere (capitole + S1–S2), 12 tag-uri, thumbnail unic „HE NEVER / EXISTED.”, playlist „Scams & Heists, Investigated”, nu e pentru copii, fără promovare plătită, AI use = Yes, English (UK), Education, locuri/concepte automate oprite, ecran de final importat din ep. 011 (abonare + video), subtitrare EN din fișierul nostru + titlu și subtitrare publicate în 14 limbi. Public doar la cererea proprietarului |
 
+| 2026-12-18 | **Ep. 012 făcut PUBLIC (Proprietarul, 17:04: „fa-l public”):** YouTube `vlK3Ec-h40A`, vizibilitatea schimbată din Unlisted în Public în Studio, „Changes saved”; restul setărilor neschimbate |
 ---
 
 
