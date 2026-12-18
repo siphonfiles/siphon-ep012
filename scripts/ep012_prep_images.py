@@ -26,7 +26,7 @@ NEW_RUN = 6
 SCREENS6 = {}
 BLUR6 = {}
 # crops (x0, y0, x1, y1) of the generated Daniel photos shown on the phone
-DANIEL = {"daniel_profile": ("daniel_profile_sq", None), "daniel_rig_photo": ("daniel_rig_photo_4x3", None)}
+DANIEL = {"daniel_profile": ("daniel_profile_sq", (400, 0, 1300, 900)), "daniel_rig_photo": ("daniel_rig_photo_4x3", None)}
 src = {}
 srun = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
