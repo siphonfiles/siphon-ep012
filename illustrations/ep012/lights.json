@@ -5,11 +5,29 @@
   89,
   "flicker"
  ],
+ "a3r_ruth_maybe": [
+  1331,
+  173,
+  173,
+  "flicker"
+ ],
  "a5_glasses_and_phone": [
   430,
   161,
   199,
   "flicker"
+ ],
+ "a5d_ruth_smiles_phone": [
+  1353,
+  10,
+  117,
+  "flicker"
+ ],
+ "a6b_ruth_laughing": [
+  1721,
+  280,
+  78,
+  "slow"
  ],
  "a7_mask_on_table": [
   1463,
@@ -53,11 +71,29 @@
   113,
   "flicker"
  ],
+ "b3r_ruth_defensive": [
+  1665,
+  601,
+  77,
+  "slow"
+ ],
+ "b4d_ruth_dark_call": [
+  644,
+  153,
+  70,
+  "slow"
+ ],
  "b5_hard_hat": [
   788,
   254,
   220,
   "flicker"
+ ],
+ "b5d_ruth_touches_photo": [
+  1560,
+  180,
+  70,
+  "slow"
  ],
  "b6_christmas_phone": [
   910,
@@ -74,6 +110,12 @@
  "b6c_back_to_phone": [
   430,
   120,
+  70,
+  "slow"
+ ],
+ "b6r_ruth_joy": [
+  241,
+  216,
   70,
   "slow"
  ],
@@ -107,6 +149,12 @@
   113,
   "flicker"
  ],
+ "c6r_ruth_shows_phone": [
+  880,
+  116,
+  165,
+  "flicker"
+ ],
  "c8_gold_coins": [
   319,
   54,
@@ -128,6 +176,12 @@
  "d6b_birthday_cake": [
   786,
   857,
+  70,
+  "slow"
+ ],
+ "d6c2_ruth_phone_cake": [
+  361,
+  856,
   70,
   "slow"
  ],
@@ -155,6 +209,12 @@
   153,
   "flicker"
  ],
+ "e1r_ruth_snatches": [
+  1539,
+  357,
+  96,
+  "flicker"
+ ],
  "e3_friend_coat_phone": [
   100,
   242,
@@ -178,6 +238,12 @@
   374,
   70,
   "slow"
+ ],
+ "f1b_ruth_hopeful": [
+  483,
+  121,
+  200,
+  "flicker"
  ],
  "f2_boxes_around_chair": [
   377,
@@ -209,6 +275,12 @@
   70,
   "slow"
  ],
+ "g3b_ruth_window_rain": [
+  26,
+  804,
+  112,
+  "flicker"
+ ],
  "g5_phone_rain": [
   372,
   281,
@@ -238,6 +310,12 @@
   148,
   70,
   "slow"
+ ],
+ "o1b_door_knock": [
+  1016,
+  89,
+  167,
+  "flicker"
  ],
  "o3_chair_dark": [
   1321,

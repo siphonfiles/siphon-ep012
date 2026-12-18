@@ -1,519 +1,707 @@
 1
-00:00:01,950 --> 00:00:02,302
-Mamă?
+00:00:01,950 --> 00:00:03,446
+Mamă? Mamă, eu sunt.
 
 2
-00:00:02,302 --> 00:00:03,446
-Mamă, eu sunt.
+00:00:03,866 --> 00:00:06,068
+Mamă, te rog. Deschide ușa.
 
 3
-00:00:07,896 --> 00:00:10,372
-Ruth n-a ales niciodată să-și dea banii.
+00:00:06,568 --> 00:00:09,336
+Înăuntru, telefonul de pe brațul fotoliului încă luminează.
 
 4
-00:00:10,372 --> 00:00:11,549
-Un bărbat i-a cerut-o.
+00:00:09,336 --> 00:00:11,052
+Soldul contului arată zero.
 
 5
-00:00:11,549 --> 00:00:12,601
-El n-a existat niciodată.
+00:00:11,392 --> 00:00:13,836
+Ruth n-a ales niciodată să-și dea banii.
 
 6
-00:00:12,981 --> 00:00:15,868
-Așa au intrat șapte ani din viața ei într-un singur telefon.
+00:00:13,836 --> 00:00:16,097
+Un bărbat i-a cerut-o. El n-a existat niciodată.
 
 7
-00:00:23,748 --> 00:00:24,954
-Mergem an cu an,
+00:00:16,437 --> 00:00:19,324
+Așa au intrat șapte ani din viața ei într-un singur telefon.
 
 8
-00:00:24,954 --> 00:00:27,256
-de la primul mesaj până la ultimul dolar.
+00:00:22,174 --> 00:00:23,913
+Aceasta este o poveste compusă.
 
 9
-00:00:27,256 --> 00:00:28,242
-Și la fiecare pas,
+00:00:23,913 --> 00:00:28,126
+Fiecare pas urmează escrocherii raportate la FBI și FTC.
 
 10
-00:00:28,242 --> 00:00:31,092
-vă arăt ce spune FBI că se întâmplă de fapt.
+00:00:28,466 --> 00:00:31,976
+Mergem an cu an, de la primul mesaj până la ultimul dolar.
 
 11
-00:00:34,722 --> 00:00:36,076
-Nu ești singură, mamă.
+00:00:31,976 --> 00:00:35,810
+Și la fiecare pas îți arăt ce spune FBI că se întâmplă de fapt.
 
 12
-00:00:36,076 --> 00:00:37,061
-Sună-mă oricând.
+00:00:38,450 --> 00:00:40,789
+Nu ești singură, mamă. Sună-mă oricând.
 
 13
-00:00:42,611 --> 00:00:45,329
-Vino joi la clubul de carte, Ruth.
+00:00:41,209 --> 00:00:43,904
+Știu, scumpa mea. Sunt bine. Zău.
 
 14
-00:00:45,329 --> 00:00:45,858
-Te rog.
+00:00:44,324 --> 00:00:45,682
+34 de ani, George.
 
 15
-00:01:02,408 --> 00:01:04,994
-FBI numește asta o înșelătorie de încredere sau romantică.
+00:00:45,682 --> 00:00:48,317
+Și tot fac două căni de ceai.
 
 16
-00:01:04,994 --> 00:01:06,988
-Crezi că ești într-o relație
+00:00:48,737 --> 00:00:51,984
+Vino joi la clubul de carte, Ruth. Te rog.
 
 17
-00:01:06,988 --> 00:01:09,035
-și ești păcălit să trimiți bani.
+00:00:52,404 --> 00:00:54,049
+Poate săptămâna viitoare, Joan.
 
 18
-00:01:09,415 --> 00:01:12,540
-Primul contact e adesea un SMS, un mesaj pe rețelele sociale
+00:00:54,549 --> 00:00:58,501
+Apoi, într-o marți seara, sosește un mesaj de la un număr necunoscut.
 
 19
-00:01:12,540 --> 00:01:13,402
-sau o aplicație de întâlniri.
+00:00:59,271 --> 00:01:02,134
+Bună, Linda! Rămâne pe duminică?
 
 20
-00:01:13,402 --> 00:01:15,934
-Apoi discuția se mută într-o aplicație privată de mesagerie,
+00:01:02,554 --> 00:01:04,003
+Număr greșit, dragă.
 
 21
-00:01:15,934 --> 00:01:17,496
-unde nimeni altcineva nu o vede.
+00:01:04,773 --> 00:01:10,455
+Scuze! Dar sunteți tare drăguță. Eu sunt Daniel.
 
 22
-00:01:17,876 --> 00:01:19,960
-Ruth fusese căsătorită 34 de ani.
+00:01:10,955 --> 00:01:12,908
+Ea răspunde. El îi răspunde înapoi.
 
 23
-00:01:19,960 --> 00:01:22,579
-Nu folosise niciodată o aplicație de întâlniri.
+00:01:12,908 --> 00:01:16,880
+La 1:14 noaptea, Ruth încă zâmbește la telefon.
 
 24
-00:01:22,579 --> 00:01:23,770
-Nu avea nevoie de una.
+00:01:17,220 --> 00:01:19,785
+FBI numește asta o escrocherie de încredere sau sentimentală.
 
 25
-00:01:23,770 --> 00:01:25,080
-Mesajul a găsit-o pe ea.
+00:01:19,785 --> 00:01:23,846
+Crezi că ești într-o relație și ești păcălit să trimiți bani.
 
 26
-00:01:28,710 --> 00:01:30,632
-Cine te face să zâmbești așa?
+00:01:24,186 --> 00:01:28,174
+Primul contact e adesea un SMS, un mesaj pe rețele sociale sau o aplicație de întâlniri.
 
 27
-00:01:31,332 --> 00:01:32,224
-Doar un prieten.
+00:01:28,174 --> 00:01:32,268
+Apoi discuția trece într-o aplicație privată, unde nimeni altcineva nu o vede.
 
 28
-00:01:32,924 --> 00:01:34,649
-L-ai întâlnit vreodată, mamă?
+00:01:32,608 --> 00:01:34,674
+Ruth fusese căsătorită 34 de ani.
 
 29
-00:01:46,449 --> 00:01:48,841
-Anul ăsta facem Crăciunul pe video, mamă.
+00:01:34,674 --> 00:01:37,272
+Nu folosise niciodată o aplicație de întâlniri.
 
 30
-00:01:49,541 --> 00:01:50,296
-E băiat, mamă!
+00:01:37,272 --> 00:01:39,811
+N-avea nevoie de una. Mesajul a găsit-o pe ea.
 
 31
-00:01:50,296 --> 00:01:51,664
-O să fii bunică!
+00:01:42,451 --> 00:01:44,373
+Cine te face să zâmbești așa?
 
 32
-00:01:56,914 --> 00:01:59,390
-Daniel spunea că e inginer pe o platformă petrolieră.
+00:01:44,793 --> 00:01:45,686
+Doar un prieten.
 
 33
-00:01:59,390 --> 00:02:01,536
-Departe, mereu ocupat, niciodată pe cameră.
+00:01:46,106 --> 00:01:47,831
+L-ai întâlnit vreodată, mamă?
 
 34
-00:02:01,916 --> 00:02:03,667
-FTC enumeră exact povestea asta.
+00:01:48,251 --> 00:01:50,831
+Încă nu. Lucrează atât de departe.
 
 35
-00:02:03,667 --> 00:02:06,096
-Escrocii spun că lucrează pe o platformă petrolieră
+00:01:51,331 --> 00:01:54,625
+De fiecare dată când cere să-i vadă fața, ceva nu merge.
 
 36
-00:02:06,096 --> 00:02:07,170
-sau în armată.
+00:01:55,395 --> 00:01:59,145
+Camera e stricată, draga mea.
 
 37
-00:02:07,170 --> 00:02:09,599
-Și spun că nu se pot întâlni cu tine.
+00:01:59,145 --> 00:02:04,183
+Semnalul aici pe platformă e groaznic.
 
 38
-00:02:09,979 --> 00:02:11,275
-Acesta e primul semn.
+00:02:04,683 --> 00:02:06,626
+În schimb, trimite fotografii.
 
 39
-00:02:11,275 --> 00:02:13,807
-Nu se poate întâlni niciodată și nu intră niciodată pe cameră.
+00:02:07,396 --> 00:02:11,552
+Încă două luni pe platformă, Ruth.
 
 40
-00:02:13,807 --> 00:02:15,220
-Mereu există un motiv.
+00:02:11,552 --> 00:02:13,441
+Apoi sunt al tău.
 
 41
-00:02:15,600 --> 00:02:17,600
-Luni la rând, Daniel n-a cerut nimic.
+00:02:13,861 --> 00:02:16,254
+Anul ăsta facem Crăciunul pe video, mamă.
 
 42
-00:02:17,600 --> 00:02:18,520
-Doar a ascultat.
+00:02:16,674 --> 00:02:18,797
+E băiat, mamă! O să fii bunică!
 
 43
-00:02:18,520 --> 00:02:19,655
-În fiecare dimineață.
+00:02:19,217 --> 00:02:22,798
+Un nepoțel! Vai, Claire, ce minunat!
 
 44
-00:02:20,035 --> 00:02:23,261
-FBI numește acest tip de fraudă o înșelătorie sofisticată,
+00:02:23,298 --> 00:02:25,550
+Pentru o secundă, e doar o bunică.
 
 45
-00:02:23,261 --> 00:02:24,249
-pe termen lung.
+00:02:25,550 --> 00:02:28,607
+Apoi telefonul sună, și ochii ei se întorc la ecran.
 
 46
-00:02:24,249 --> 00:02:25,763
-Termenul lung e chiar scopul.
+00:02:28,947 --> 00:02:31,423
+Daniel spunea că e inginer pe o platformă petrolieră.
 
 47
-00:02:25,763 --> 00:02:28,726
-Încrederea cere timp, iar ei au destul.
+00:02:31,423 --> 00:02:33,569
+Departe, mereu ocupat, niciodată pe cameră.
 
 48
-00:02:32,356 --> 00:02:33,574
-Mamă, el e Leo.
+00:02:33,909 --> 00:02:35,647
+FTC enumeră exact povestea asta.
 
 49
-00:02:55,074 --> 00:02:55,580
-40%?
+00:02:35,647 --> 00:02:39,181
+Escrocii spun că lucrează pe o platformă petrolieră sau în armată.
 
 50
-00:02:55,580 --> 00:02:58,492
-Ruth, nimic nu aduce 40%.
+00:02:39,181 --> 00:02:41,592
+Și spun că nu se pot întâlni cu tine în persoană.
 
 51
-00:02:59,192 --> 00:03:00,695
-Leo a spus azi primul cuvânt.
+00:02:41,932 --> 00:02:43,228
+Acesta e primul semn.
 
 52
-00:03:00,695 --> 00:03:01,948
-Trebuia să-l auzi.
+00:02:43,228 --> 00:02:45,760
+Nu se poate întâlni niciodată și nu apare niciodată pe cameră.
 
 53
-00:03:02,548 --> 00:03:03,491
-Aici e cotitura.
+00:02:45,760 --> 00:02:47,173
+Există mereu un motiv.
 
 54
-00:03:03,491 --> 00:03:06,484
-Potrivit FBI, acești escroci se dau drept persoane din interior
+00:02:47,513 --> 00:02:49,487
+Luni la rând, Daniel n-a cerut nimic.
 
 55
-00:03:06,484 --> 00:03:09,201
-și le arată victimelor profituri care nu există.
+00:02:49,487 --> 00:02:51,568
+Doar asculta. În fiecare dimineață.
 
 56
-00:03:09,581 --> 00:03:15,289
-FTC avertizează că un escroc romantic se poate oferi chiar să te ajute să începi să investești în criptomonede.
+00:02:52,338 --> 00:02:55,416
+Bună dimineața, frumoaso. Ai dormit bine?
 
 57
-00:03:15,669 --> 00:03:16,745
-Cifrele cresc.
+00:02:55,916 --> 00:03:00,163
+FBI numește acest tip de fraudă o escrocherie sofisticată, pe termen lung.
 
 58
-00:03:16,745 --> 00:03:18,777
-Dar există doar pe ecran.
+00:03:00,163 --> 00:03:01,666
+Termenul lung e tocmai ideea.
 
 59
-00:03:19,157 --> 00:03:19,812
-În 2025,
+00:03:01,666 --> 00:03:04,607
+Încrederea cere timp, iar ei au timp din belșug.
 
 60
-00:03:19,812 --> 00:03:24,475
-frauda cu investiții a fost cea mai costisitoare infracțiune urmărită de FBI.
+00:03:07,247 --> 00:03:08,465
+Mamă, el e Leo.
 
 61
-00:03:24,475 --> 00:03:27,093
-8,6 miliarde de dolari pierderi raportate.
+00:03:08,885 --> 00:03:12,410
+Vai, uită-te la el. Bună, Leo. Bună, puiule.
 
 62
-00:03:30,723 --> 00:03:34,844
-Doamnă Hale, vă cere cineva să mutați acești bani?
+00:03:12,910 --> 00:03:15,333
+Își ține nepotul în brațe pentru prima dată.
 
 63
-00:03:35,544 --> 00:03:35,888
-Nu.
+00:03:15,333 --> 00:03:17,601
+Iar în cealaltă mână, telefonul vibrează.
 
 64
-00:03:35,888 --> 00:03:37,033
-Sunt ai mei.
+00:03:18,371 --> 00:03:21,326
+Unchiul meu are o aplicație de tranzacționare.
 
 65
-00:03:37,733 --> 00:03:39,549
-Mamă, Leo vrea să se joace cu tine!
+00:03:21,326 --> 00:03:24,387
+Am făcut 40 la sută luna asta.
 
 66
-00:03:51,149 --> 00:03:54,025
-Ne-ai anulat trei duminici la rând.
+00:03:25,157 --> 00:03:29,141
+Vrei să-ți arăt? Începe cu o mie.
 
 67
-00:03:54,725 --> 00:03:55,970
-La mulți ani, mamă.
+00:03:29,561 --> 00:03:31,235
+Doar o mie. Doar ca să văd.
 
 68
-00:03:55,970 --> 00:03:57,090
-Te-am așteptat.
+00:03:31,735 --> 00:03:36,343
+O săptămână mai târziu, aplicația arată 1.412 dolari. Merge.
 
 69
-00:04:02,540 --> 00:04:05,619
-Când se termină economiile, platforma oferă un împrumut,
+00:03:36,343 --> 00:03:37,879
+Sau așa pare.
 
 70
-00:04:05,619 --> 00:04:07,246
-ca să poată investi și mai mult.
+00:03:38,299 --> 00:03:41,717
+40 la sută? Ruth, nimic nu aduce 40 la sută.
 
 71
-00:04:07,246 --> 00:04:09,221
-FBI descrie exact această mișcare.
+00:03:42,137 --> 00:03:43,131
+E real, Joan.
 
 72
-00:04:09,601 --> 00:04:12,782
-Fiecare dolar pe care îl trimite ajunge în portofele controlate de escroci.
+00:03:43,131 --> 00:03:45,553
+Văd chiar acolo, pe ecran.
 
 73
-00:04:12,782 --> 00:04:15,432
-Soldul de pe ecran e o imagine, nu bani.
+00:03:45,973 --> 00:03:47,476
+Leo a spus azi primul cuvânt.
 
 74
-00:04:15,812 --> 00:04:17,729
-Și observați întrebarea băncii.
+00:03:47,476 --> 00:03:48,729
+Trebuia să-l auzi.
 
 75
-00:04:17,729 --> 00:04:19,041
-Era întrebarea potrivită.
+00:03:49,229 --> 00:03:50,172
+Aici e cotitura.
 
 76
-00:04:19,041 --> 00:04:21,110
-Ruth era deja de cealaltă parte.
+00:03:50,172 --> 00:03:53,165
+Potrivit FBI, acești escroci se dau drept cunoscători din interior,
 
 77
-00:04:24,740 --> 00:04:26,227
-Mamă, el nu e real.
+00:03:53,165 --> 00:03:55,882
+și le arată victimelor profituri care nu există.
 
 78
-00:04:26,227 --> 00:04:28,966
-Poza aia e a altcuiva.
+00:03:56,222 --> 00:04:01,930
+FTC avertizează că un escroc sentimental se poate oferi chiar să te ajute să începi să investești în criptomonede.
 
 79
-00:04:35,316 --> 00:04:37,336
-Ruth, sun la poliție.
+00:04:02,270 --> 00:04:03,346
+Cifrele cresc.
 
 80
-00:04:38,036 --> 00:04:38,822
-Te rog, pleacă.
+00:04:03,346 --> 00:04:05,378
+Dar există doar pe ecran.
 
 81
-00:04:43,972 --> 00:04:44,782
-Mamă, răspunde.
+00:04:05,718 --> 00:04:11,063
+În 2025, frauda cu investiții a fost cea mai costisitoare infracțiune urmărită de FBI.
 
 82
-00:04:44,782 --> 00:04:45,717
-Te rog, răspunde.
+00:04:11,063 --> 00:04:13,654
+8,6 miliarde de dolari în pierderi raportate.
 
 83
-00:04:46,417 --> 00:04:48,186
-Petrecerea lui Leo e sâmbătă.
+00:04:16,294 --> 00:04:20,415
+Doamnă Hale, vă cere cineva să mutați acești bani?
 
 84
-00:04:48,186 --> 00:04:49,758
-Tot întreabă de tine.
+00:04:20,835 --> 00:04:22,324
+Nu. Sunt ai mei.
 
 85
-00:04:50,358 --> 00:04:53,476
-Acum, oamenii care o iubesc sună ca dușmanul.
+00:04:22,744 --> 00:04:24,560
+Mamă, Leo vrea să se joace cu tine!
 
 86
-00:04:53,856 --> 00:04:55,004
-Asta nu e slăbiciune.
+00:04:24,980 --> 00:04:26,861
+Nu azi, scumpo. Sunt ocupată.
 
 87
-00:04:55,004 --> 00:04:55,922
-Așa e construit.
+00:04:27,361 --> 00:04:29,804
+Soldul ajunge la 186.000 de dolari.
 
 88
-00:04:55,922 --> 00:04:57,816
-O singură voce e acolo în fiecare dimineață,
+00:04:29,804 --> 00:04:32,415
+Apoi aplicația îi oferă un împrumut.
 
 89
-00:04:57,816 --> 00:05:01,603
-iar oamenii care pun întrebări grele încep să pară o amenințare.
+00:04:33,185 --> 00:04:37,589
+Suntem atât de aproape, iubirea mea. Casa noastră de la mare.
 
 90
-00:05:01,983 --> 00:05:04,869
-Sfatul FTC e opusul a ceea ce vrea Daniel.
+00:04:38,009 --> 00:04:40,886
+Ne-ai anulat trei duminici la rând.
 
 91
-00:05:04,869 --> 00:05:06,258
-Vorbește cu cineva în care ai încredere.
+00:04:41,306 --> 00:04:43,670
+La mulți ani, mamă. Te-am așteptat.
 
 92
-00:05:06,638 --> 00:05:09,532
-În 2025, FBI a primit peste 23.000
+00:04:44,170 --> 00:04:46,088
+Lumânările se consumă pe tort.
 
 93
-00:05:09,532 --> 00:05:13,243
-de plângeri despre înșelătorii de încredere și romantice.
+00:04:46,088 --> 00:04:49,022
+Fața lui Ruth e luminată de telefon, nu de lumânări.
 
 94
-00:05:33,423 --> 00:05:36,272
-Leo tot întreabă de ce nu putem merge la casa bunicii.
+00:04:49,362 --> 00:04:52,442
+Când se termină economiile, platforma oferă un împrumut,
 
 95
-00:05:36,972 --> 00:05:37,977
-Ruth, sunt Joan.
+00:04:52,442 --> 00:04:54,068
+ca ea să poată investi și mai mult.
 
 96
-00:05:37,977 --> 00:05:38,919
-Sunt tot aici.
+00:04:54,068 --> 00:04:56,044
+FBI descrie exact această mișcare.
 
 97
-00:05:38,919 --> 00:05:39,422
-Sună-mă.
+00:04:56,384 --> 00:04:59,564
+Fiecare dolar pe care îl trimite ajunge în portofele controlate de escroci.
 
 98
-00:05:49,922 --> 00:05:53,138
-Când victimele încearcă să-și scoată banii, spune FBI,
+00:04:59,564 --> 00:05:02,214
+Soldul de pe ecran e o imagine, nu bani.
 
 99
-00:05:53,138 --> 00:05:55,535
-li se cere să plătească mai întâi taxe și comisioane.
+00:05:02,554 --> 00:05:04,471
+Și observă întrebarea băncii.
 
 100
-00:05:55,915 --> 00:05:56,437
-Ele plătesc.
+00:05:04,471 --> 00:05:05,783
+A fost întrebarea potrivită.
 
 101
-00:05:56,437 --> 00:05:57,828
-Soldul nu se mișcă niciodată.
+00:05:05,783 --> 00:05:07,852
+Ruth era deja de cealaltă parte a ei.
 
 102
-00:05:57,828 --> 00:06:00,146
-Iar apoi escrocii pot pur și simplu să dispară.
+00:05:10,492 --> 00:05:11,979
+Mamă, el nu e real.
 
 103
-00:06:00,526 --> 00:06:03,211
-Ruth și-a vândut casa în care locuise 30 de ani.
+00:05:11,979 --> 00:05:14,718
+Fotografia aceea e a altcuiva.
 
 104
-00:06:03,211 --> 00:06:04,833
-Taxa a fost plătită din vânzare.
+00:05:15,138 --> 00:05:16,848
+Nu-l cunoști cum îl cunosc eu.
 
 105
-00:06:29,263 --> 00:06:30,060
-Mamă, te rog.
+00:05:17,618 --> 00:05:20,876
+Ei nu vor să fii fericită, Ruth.
 
 106
-00:06:30,060 --> 00:06:31,720
-Nu mai trimite nimic.
+00:05:20,876 --> 00:05:22,162
+Doar eu te văd.
 
 107
-00:06:32,420 --> 00:06:34,092
-Leo începe școala luni.
+00:05:22,582 --> 00:05:24,602
+Ruth, sun la poliție.
 
 108
-00:06:34,092 --> 00:06:35,227
-Ți-a făcut o felicitare.
+00:05:25,022 --> 00:05:25,809
+Te rog să pleci.
 
 109
-00:06:35,827 --> 00:06:37,633
-Și apoi vine al doilea val.
+00:05:26,309 --> 00:05:28,080
+Joan pleacă. Ușa se închide.
 
 110
-00:06:37,633 --> 00:06:40,314
-FBI avertizează că victimele sunt vizate din nou,
+00:05:28,080 --> 00:05:30,645
+Și o prietenie de o viață amuțește.
 
 111
-00:06:40,314 --> 00:06:43,984
-de falși recuperatori care promit să aducă banii înapoi,
+00:05:31,065 --> 00:05:32,810
+Mamă, răspunde. Te rog, răspunde.
 
 112
-00:06:43,984 --> 00:06:44,975
-pentru încă o taxă.
+00:05:33,230 --> 00:05:34,998
+Petrecerea lui Leo e sâmbătă.
 
 113
-00:06:45,355 --> 00:06:45,850
-În 2025,
+00:05:34,998 --> 00:05:36,570
+Tot întreabă de tine.
 
 114
-00:06:45,850 --> 00:06:50,857
-peste un milion de plângeri au ajuns la Centrul FBI pentru Plângeri privind Criminalitatea pe Internet.
+00:05:37,070 --> 00:05:40,188
+Acum, oamenii care o iubesc sună ca dușmanul.
 
 115
-00:06:51,237 --> 00:06:56,035
-Persoanele de peste 60 de ani au raportat pierderi de peste 7,5 miliarde de dolari.
+00:05:40,528 --> 00:05:42,636
+Asta nu e slăbiciune. E planul.
 
 116
-00:06:56,035 --> 00:06:58,789
-În medie, cam 38.500 de dolari fiecare.
+00:05:42,636 --> 00:05:44,515
+O singură voce e acolo în fiecare dimineață,
 
 117
-00:07:02,419 --> 00:07:04,094
-Te-am găsit, mamă.
+00:05:44,515 --> 00:05:48,275
+iar oamenii care pun întrebări grele încep să pară o amenințare.
 
 118
-00:07:09,444 --> 00:07:10,164
-Îmi pare rău.
+00:05:48,615 --> 00:05:51,501
+Sfatul FTC e exact opusul a ceea ce vrea Daniel.
 
 119
-00:07:10,864 --> 00:07:11,334
-Nu-ți păra.
+00:05:51,501 --> 00:05:52,891
+Vorbește cu cineva în care ai încredere.
 
 120
-00:07:11,334 --> 00:07:12,743
-Vii acasă cu noi.
+00:05:53,231 --> 00:05:59,836
+În 2025, FBI a primit peste 23.000 de plângeri despre escrocherii de încredere și sentimentale.
 
 121
-00:07:33,343 --> 00:07:34,636
-Ruth nu e o singură femeie.
+00:06:02,826 --> 00:06:04,759
+Ultimul pas, iubirea mea.
 
 122
-00:07:34,636 --> 00:07:36,113
-Sunt mii ca ea.
+00:06:04,759 --> 00:06:09,642
+Plătește taxa de deblocare, și cele 2 milioane sunt ale tale.
 
 123
-00:07:36,493 --> 00:07:40,011
-Dacă cineva pe care nu l-ai întâlnit niciodată te învață să investești,
+00:06:09,642 --> 00:06:11,372
+Apoi vin acasă.
 
 124
-00:07:40,011 --> 00:07:40,314
-oprește-te.
+00:06:11,872 --> 00:06:14,236
+Ca s-o plătească, Ruth își scoate casa la vânzare.
 
 125
-00:07:40,314 --> 00:07:42,134
-Și sună pe cineva pe care l-ai întâlnit.
+00:06:14,576 --> 00:06:17,102
+Încearcă să-și retragă banii.
 
 126
-00:07:42,514 --> 00:07:46,036
-Dacă ți s-a întâmplat deja ție sau cuiva drag,
+00:06:17,102 --> 00:06:20,813
+Aplicația vrea mai întâi 20 la sută impozit. 96.000 de dolari.
 
 127
-00:07:46,036 --> 00:07:47,311
-raportează la ic3.gov.
+00:06:21,233 --> 00:06:24,082
+Leo tot întreabă de ce nu mai putem merge la casa bunicii.
 
 128
-00:07:47,311 --> 00:07:48,343
-Și spune cuiva.
+00:06:24,502 --> 00:06:26,952
+Ruth, sunt Joan. Sunt tot aici. Sună-mă.
 
 129
-00:07:48,343 --> 00:07:49,679
-Acolo se oprește.
+00:06:27,452 --> 00:06:29,522
+Semnează actele pe genunchi.
 
 130
-00:07:50,059 --> 00:07:51,298
-Acesta este Siphon Files.
+00:06:29,522 --> 00:06:31,592
+Pixul se oprește, doar pentru o clipă.
+
+131
+00:06:31,592 --> 00:06:32,533
+Apoi semnează.
+
+132
+00:06:32,873 --> 00:06:34,668
+Hamalii scot totul din casă.
+
+133
+00:06:34,668 --> 00:06:36,126
+Rămâne doar fotoliul ei.
+
+134
+00:06:36,466 --> 00:06:38,863
+Când victimele încearcă să-și scoată banii,
+
+135
+00:06:38,863 --> 00:06:42,079
+spune FBI, li se cere să plătească mai întâi taxe și comisioane.
+
+136
+00:06:42,419 --> 00:06:44,363
+Ele plătesc. Soldul nu se mișcă.
+
+137
+00:06:44,363 --> 00:06:46,650
+Iar apoi escrocii pot pur și simplu să dispară.
+
+138
+00:06:46,990 --> 00:06:49,675
+Ruth a vândut casa în care locuise 30 de ani.
+
+139
+00:06:49,675 --> 00:06:51,297
+Taxa a fost plătită din vânzare.
+
+140
+00:06:54,017 --> 00:06:56,512
+O garsonieră mică, închiriată. Același fotoliu.
+
+141
+00:06:56,512 --> 00:07:00,287
+La a 67-a aniversare, fereastra dă spre un zid de cărămidă.
+
+142
+00:07:00,627 --> 00:07:01,805
+Îi scrie lui Daniel.
+
+143
+00:07:01,805 --> 00:07:03,545
+Mesajul nu ajunge.
+
+144
+00:07:03,545 --> 00:07:05,172
+Contul nu mai există.
+
+145
+00:07:05,592 --> 00:07:08,743
+Daniel? Daniel, te rog. Te rog, răspunde-mi.
+
+146
+00:07:09,243 --> 00:07:11,086
+Trei zile mai târziu, un mesaj nou.
+
+147
+00:07:11,086 --> 00:07:13,793
+O unitate de recuperare spune că îi poate aduce banii înapoi.
+
+148
+00:07:13,793 --> 00:07:14,714
+Pentru o mică taxă.
+
+149
+00:07:15,134 --> 00:07:17,591
+Mamă, te rog. Nu mai trimite nimic.
+
+150
+00:07:18,011 --> 00:07:19,587
+Mi-e atât de rușine, Claire.
+
+151
+00:07:20,007 --> 00:07:22,814
+Leo începe școala luni. Ți-a făcut o felicitare.
+
+152
+00:07:23,314 --> 00:07:25,120
+Și apoi vine al doilea val.
+
+153
+00:07:25,120 --> 00:07:27,801
+FBI avertizează că victimele sunt vizate din nou,
+
+154
+00:07:27,801 --> 00:07:31,471
+de servicii false de recuperare care promit să aducă banii înapoi,
+
+155
+00:07:31,471 --> 00:07:32,462
+pentru încă o taxă.
+
+156
+00:07:32,802 --> 00:07:38,304
+În 2025, peste un milion de plângeri au ajuns la Centrul FBI pentru Plângeri privind Criminalitatea pe Internet.
+
+157
+00:07:38,644 --> 00:07:43,442
+Persoanele de peste 60 de ani au raportat pierderi de peste 7,5 miliarde de dolari.
+
+158
+00:07:43,442 --> 00:07:46,196
+În medie, aproximativ 38.500 de dolari fiecare.
+
+159
+00:07:48,836 --> 00:07:50,511
+Te-am găsit, mamă.
+
+160
+00:07:51,011 --> 00:07:54,300
+Leo se cațără pe brațul fotoliului ei, cum făcea înainte.
+
+161
+00:07:54,720 --> 00:07:55,439
+Îmi pare rău.
+
+162
+00:07:55,859 --> 00:07:57,738
+Să nu-ți pară. Vii acasă cu noi.
+
+163
+00:07:58,158 --> 00:07:59,927
+Am pierdut tot, Claire.
+
+164
+00:08:00,347 --> 00:08:01,787
+Pe noi nu ne-ai pierdut, mamă.
+
+165
+00:08:02,287 --> 00:08:04,619
+Ruth întoarce telefonul cu fața în jos.
+
+166
+00:08:04,619 --> 00:08:06,048
+Leo o ia de mână.
+
+167
+00:08:06,388 --> 00:08:09,840
+Pe ecran, cifra e aceeași dintotdeauna.
+
+168
+00:08:09,840 --> 00:08:10,154
+Zero.
+
+169
+00:08:10,494 --> 00:08:15,444
+În 2025, americanii au raportat pierderi de 929 de milioane de dolari din escrocherii sentimentale.
+
+170
+00:08:15,444 --> 00:08:19,176
+Și acestea sunt doar pierderile raportate.
+
+171
+00:08:19,516 --> 00:08:23,610
+584 de milioane au fost pierdute de persoane de peste 60 de ani.
+
+172
+00:08:23,950 --> 00:08:26,721
+Ruth nu e o singură femeie. E mii de femei.
+
+173
+00:08:27,061 --> 00:08:30,901
+Dacă cineva pe care nu l-ai întâlnit niciodată te învață să investești, oprește-te.
+
+174
+00:08:30,901 --> 00:08:32,701
+Și sună pe cineva pe care chiar l-ai întâlnit.
+
+175
+00:08:33,041 --> 00:08:37,818
+Dacă ți s-a întâmplat deja ție sau cuiva drag, raportează la ic3.gov.
+
+176
+00:08:37,818 --> 00:08:40,206
+Și spune cuiva. Acolo se oprește.
+
+177
+00:08:40,546 --> 00:08:41,786
+Aici a fost Siphon Files.
